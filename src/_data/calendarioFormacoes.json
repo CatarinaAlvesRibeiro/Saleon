@@ -1,0 +1,31 @@
+{
+  "_nota": "Calendário de formações agendadas (por semestre). Fonte: Calendário Formação S1 2027, SALE.ON.",
+  "semestre": "S1 2027",
+  "grupos": [
+    {
+      "titulo": "",
+      "datas": [
+        { "data": "18 jan.", "titulo": "Calecim Discovery", "local": "Carcavelos" },
+        { "data": "25 jan.", "titulo": "Glynt Pro Workshop", "local": "Carcavelos" },
+        { "data": "15 fev.", "titulo": "O&M PRO Workshop, Clean Color", "local": "" },
+        { "data": "8 mar.", "titulo": "Corte / Penteados", "local": "Carcavelos" }
+      ]
+    },
+    {
+      "titulo": "The Quick Balayage Tour · GLYNT",
+      "datas": [
+        { "data": "12 abr.", "titulo": "The Quick Balayage Tour", "local": "Leiria" },
+        { "data": "19 abr.", "titulo": "The Quick Balayage Tour", "local": "Norte" },
+        { "data": "26 abr.", "titulo": "The Quick Balayage Tour", "local": "Lisboa" }
+      ]
+    },
+    {
+      "titulo": "",
+      "datas": [
+        { "data": "17 mai.", "titulo": "Workshop Corte Especial · Cacheados", "local": "" },
+        { "data": "21 jun.", "titulo": "O&M PRO Workshop, Clean Color", "local": "Leiria" }
+      ]
+    }
+  ],
+  "emailInscricao": "ricardo.ferreira@saleon.pt"
+}
