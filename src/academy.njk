@@ -35,10 +35,16 @@ permalink: /academy/
     {% for g in calendarioFormacoes.grupos %}
     {% if g.titulo %}<h3 class="grupo-titulo">{{ g.titulo }}</h3>{% endif %}
     <ul class="lista-visto lista-calendario">
-      {% for d in g.datas %}<li><strong>{{ d.data }}</strong> — {{ d.titulo }}{% if d.local %}, {{ d.local }}{% endif %}</li>{% endfor %}
+      {% for d in g.datas %}
+      {% set assunto %}Inscrição - {{ d.titulo }} ({{ d.data }}{% if d.local %}, {{ d.local }}{% endif %}){% endset %}
+      <li class="lista-calendario__item">
+        <span><strong>{{ d.data }}</strong> — {{ d.titulo }}{% if d.local %}, {{ d.local }}{% endif %}</span>
+        <a class="botao botao--mini botao--claro" href="mailto:{{ calendarioFormacoes.emailInscricao }}?subject={{ assunto | urlencode }}">Inscrever-me</a>
+      </li>
+      {% endfor %}
     </ul>
     {% endfor %}
-    <div class="botoes"><a class="botao botao--claro" href="mailto:{{ calendarioFormacoes.emailInscricao }}?subject=Inscri%C3%A7%C3%A3o%20-%20Calend%C3%A1rio%20de%20Forma%C3%A7%C3%A3o%20{{ calendarioFormacoes.semestre | urlencode }}">Inscrever-me numa formação</a></div>
+    <p class="pequeno">Dúvidas sobre o calendário? Escreve para <a href="mailto:{{ calendarioFormacoes.emailInscricao }}">{{ calendarioFormacoes.emailInscricao }}</a>.</p>
   </div>
 </section>
 {% endblock %}

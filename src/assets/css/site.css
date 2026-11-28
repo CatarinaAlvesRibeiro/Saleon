@@ -113,6 +113,9 @@ p { margin: 0 0 1em; }
 .lista-visto li { padding: 14px 18px 14px 48px; background: rgba(255,255,255,.07); border-radius: 10px; position: relative; }
 .lista-visto li::before { content: ""; position: absolute; left: 18px; top: 50%; width: 14px; height: 8px; border-left: 2px solid var(--cobre-claro); border-bottom: 2px solid var(--cobre-claro); transform: translateY(-70%) rotate(-45deg); }
 .lista-linhas { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 24px; }
+.lista-calendario__item { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.botao.botao--mini { padding: 8px 18px; font-size: .82rem; flex: none; }
+@media (max-width: 560px) { .lista-calendario__item { flex-direction: column; align-items: flex-start; } }
 .lista-linhas li { break-inside: avoid; display: flex; justify-content: space-between; border-bottom: 1px solid var(--linha); padding: 8px 0; }
 .lista-linhas a { text-decoration: none; font-weight: 600; }
 .lista-linhas a:hover { color: var(--cobre); }
