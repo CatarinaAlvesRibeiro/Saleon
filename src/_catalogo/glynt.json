@@ -1103,5 +1103,27 @@
       "A GLYNT é cara?",
       "A GLYNT é premium em qualidade e resultados, mas acessível face à qualidade que demonstra. É uma das melhores opções para rentabilizar o serviço e a revenda no salão."
     ]
+  ],
+  "ferramentasDigitais": [
+    {
+      "titulo": "Digital Mixing Corner",
+      "descricao": "Página central da GLYNT com acesso às calculadoras de fórmulas SHADOWS® e Liquid Colour Gloss.",
+      "url": "https://www.glynt.com/en/professionals/services-digital-tools/digital-mixing-corner"
+    },
+    {
+      "titulo": "SHADOWS® Formula Assistant",
+      "descricao": "Sugere a fórmula de coloração SHADOWS® mais indicada a partir do tom desejado, da base natural e da percentagem de brancos.",
+      "url": "https://www.glynt.com/en/professionals/shadows-formula-assistant/"
+    },
+    {
+      "titulo": "SHADOWS® Formula Calculator",
+      "descricao": "Calcula as gramagens exatas de cada componente para preparar a mistura de coloração SHADOWS®.",
+      "url": "https://www.glynt.com/professionals/shadows-mengenrechner/"
+    },
+    {
+      "titulo": "SHADOWS® Liquid Colour Gloss Calculator",
+      "descricao": "Calcula as gramagens exatas para preparar a mistura de glossing SHADOWS® Liquid Colour Gloss.",
+      "url": "https://www.glynt.com/professionals/shadows-liquids-mengenrechner/"
+    }
   ]
 }

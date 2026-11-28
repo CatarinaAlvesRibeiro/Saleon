@@ -118,6 +118,25 @@ permalink: "{{ marca.url }}"
 </section>
 
 
+{% if marca.ferramentasDigitais %}
+<section class="secao secao--bege" id="ferramentas">
+  <div class="envolve">
+    <p class="sobretitulo">Ferramentas digitais {{ marca.nomeCurto }}</p>
+    <h2>Calculadoras e assistentes de cor</h2>
+    <p class="texto-longo">Ferramentas oficiais da {{ marca.nomeCurto }} para o dia a dia do salão. Abrem no site da marca, em inglês — ainda não têm versão em português.</p>
+    <div class="grelha grelha--ferramentas">
+      {% for f in marca.ferramentasDigitais %}
+      <article class="ferramenta-cartao">
+        <h3>{{ f.titulo }}</h3>
+        <p>{{ f.descricao }}</p>
+        <a class="botao botao--contorno-escuro" href="{{ f.url }}" target="_blank" rel="noopener">Abrir ferramenta ↗</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% set nm = marca.nomeCurto %}
 {% set perguntas = [
   ["Onde comprar " + nm + " em Portugal?", ("Na loja online SALE.ON, com envio para todo o país. Os salões podem também pedir condições profissionais." if marca.loja else ("A SALE.ON é o distribuidor exclusivo da " + nm + " em Portugal. Pede um orçamento à medida." if marca.orcamento else "A " + nm + " é uma marca profissional, vendida em salões. A SALE.ON, distribuidor exclusivo em Portugal, indica-te o salão mais perto e fornece os profissionais."))],

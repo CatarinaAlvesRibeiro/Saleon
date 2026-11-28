@@ -141,6 +141,10 @@ p { margin: 0 0 1em; }
 .grelha--linhas { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin-bottom: 32px; }
 .grelha--produtos { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin-top: 36px; }
 .grelha--loja { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); margin-top: 28px; }
+.grelha--ferramentas { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 24px; }
+.ferramenta-cartao { background: var(--branco); border: 1px solid var(--linha); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.ferramenta-cartao h3 { margin: 0; font-size: 1.05rem; }
+.ferramenta-cartao p { margin: 0; color: var(--tinta-suave); font-size: .92rem; flex: 1; }
 .grupo-titulo { font-family: var(--sans); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; color: var(--tinta-suave); margin: 28px 0 14px; }
 .marca-cartao { --c: var(--tinta); display: flex; flex-direction: column; gap: 8px; background: var(--c); color: var(--papel); text-decoration: none; border-radius: var(--raio); padding: 26px 22px; min-height: 300px; transition: transform .15s; }
 .marca-cartao:hover { transform: translateY(-4px); }
