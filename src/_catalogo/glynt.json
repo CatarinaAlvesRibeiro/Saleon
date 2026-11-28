@@ -51,7 +51,7 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo hidratante para todos os tipos de cabelo."
+          "descricao": "Shampoo hidratante com extrato de algas e aloé vera, suave para lavagens frequentes e indicado para todos os tipos de cabelo."
         },
         {
           "nome": "HYDRO Conditioner",
@@ -59,14 +59,14 @@
             "200 ml",
             "1000 ml"
           ],
-          "descricao": "Condicionador hidratante para todos os tipos de cabelo."
+          "descricao": "Condicionador com algas ricas em proteínas e minerais; suaviza e dá brilho. Tempo de atuação: 2 a 5 minutos."
         },
         {
           "nome": "HYDRO Care Spray",
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Spray hidratante sem enxaguamento, para todos os tipos de cabelo."
+          "descricao": "Spray sem enxaguamento com aloé vera; reforça a hidratação, facilita o desembaraçar e devolve brilho ao cabelo."
         },
         {
           "nome": "HYDRO Shot",
@@ -74,7 +74,7 @@
             "50 ml"
           ],
           "uso": "Salão",
-          "descricao": "Tratamento intensivo HYDRO para aplicação no salão."
+          "descricao": "Espuma de tratamento intensivo para aplicar antes do corte no salão; fica no cabelo durante o corte, sem enxaguar, para hidratação extra."
         }
       ]
     },
@@ -95,14 +95,14 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo que dá corpo e volume ao cabelo fino."
+          "descricao": "Shampoo que limpa o cabelo fino de resíduos e, com extrato de bambu, devolve elasticidade e corpo."
         },
         {
           "nome": "VOLUME Conditioner",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Condicionador leve que dá corpo e volume ao cabelo fino."
+          "descricao": "Condicionador com extrato de bambu e vitamina B5 que fortalece e dá mais volume ao cabelo fino. Tempo de atuação: 2 a 5 minutos."
         },
         {
           "nome": "VOLUME Energy Spray",
@@ -110,7 +110,7 @@
             "30 ml",
             "100 ml"
           ],
-          "descricao": "Spray de volume sem peso para cabelo fino."
+          "descricao": "Spray com queratina líquida que, com o calor do secador, envolve o cabelo e cria volume duradouro, mais forte e brilhante."
         },
         {
           "nome": "VOLUME Shot",
@@ -118,7 +118,7 @@
             "50 ml"
           ],
           "uso": "Salão",
-          "descricao": "Tratamento intensivo VOLUME para aplicação no salão."
+          "descricao": "Espuma de tratamento intensivo para o corte no salão; fortalece o cabelo fino e dá-lhe energia e volume."
         }
       ]
     },
@@ -138,21 +138,21 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo para cabelo pintado."
+          "descricao": "Shampoo com fito-queratina e magnólia que suaviza a cutícula de cabelo pintado ou com madeixas, deixando-o liso e brilhante."
         },
         {
           "nome": "REVITAL Mask",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Máscara que cuida e protege o cabelo pintado."
+          "descricao": "Máscara concentrada de magnólia e fito-queratina que repara a estrutura do cabelo pintado e prolonga a cor. Deixar atuar 5 a 10 minutos, idealmente com calor."
         },
         {
           "nome": "REVITAL Care Spray",
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Spray sem enxaguamento que cuida e protege o cabelo pintado."
+          "descricao": "Spray selador pós-coloração com magnólia e fito-queratina; fecha a cutícula, facilita a escovagem e intensifica o brilho da cor."
         },
         {
           "nome": "REVITAL Shot",
@@ -160,7 +160,7 @@
             "50 ml"
           ],
           "uso": "Salão",
-          "descricao": "Tratamento intensivo REVITAL para aplicação no salão."
+          "descricao": "Espuma de tratamento intensivo para o corte no salão; deixa o cabelo pintado radiante e fácil de pentear."
         }
       ]
     },
@@ -180,28 +180,28 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo alisante para cabelo forte e seco."
+          "descricao": "Shampoo nutritivo com óleos de macadâmia e jojoba prensados a frio, para cabelo seco, espesso ou com tendência a quebrar."
         },
         {
           "nome": "NUTRI Mask",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Máscara alisante para cabelo forte e seco."
+          "descricao": "Máscara intensiva com óleo de jojoba que protege o cabelo danificado da perda de humidade e deixa sensação sedosa imediata. Deixar atuar 5 a 10 minutos, idealmente com calor."
         },
         {
           "nome": "NUTRI Elixir",
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Óleo capilar para cabelo forte e seco."
+          "descricao": "Óleo capilar multiusos (pré-shampoo, pós-lavagem ou só nas pontas) que nutre, protege do calor do secador e dá brilho. Muito concentrado; usar em pequena quantidade."
         },
         {
           "nome": "NUTRI Shine Spray",
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Spray de brilho e suavidade para cabelo forte e seco."
+          "descricao": "Óleo capilar em spray, leve e sem peso, que dá brilho e suavidade extraordinários graças ao óleo de jojoba."
         }
       ]
     },
@@ -223,14 +223,14 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo refrescante e vitalizante para todos os tipos de cabelo."
+          "descricao": "Shampoo de limpeza profunda com chá verde e cafeína; estimula a circulação do couro cabeludo e fortalece o cabelo."
         },
         {
           "nome": "REFRESH Body Wash",
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Gel de banho refrescante e vitalizante."
+          "descricao": "Gel de banho refrescante com chá verde e gengibre; estimula a circulação e deixa a pele com sensação de frescura."
         }
       ]
     },
@@ -249,21 +249,21 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo prateado para cabelo loiro, branco e grisalho."
+          "descricao": "Shampoo matizador que neutraliza reflexos amarelos em cabelo branco, loiro ou grisalho, sem pesar. Deixar atuar cerca de 3 minutos."
         },
         {
           "nome": "ICE BLOND Mask",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Máscara anti-amarelo para cabelo loiro, branco e grisalho."
+          "descricao": "Máscara matizadora intensiva para todos os tons loiros e cabelo branco ou grisalho; prolonga o efeito gelado. Deixar atuar cerca de 10 minutos."
         },
         {
           "nome": "ICE BLOND Fluid",
           "tamanhos": [
             "125 ml"
           ],
-          "descricao": "Fluido anti-amarelo com proteção térmica."
+          "descricao": "Fluido leve de acabamento com pigmentos matizadores e proteção térmica; neutraliza tons amarelos e dá brilho e lisura ao cabelo descolorado."
         }
       ]
     },
@@ -283,35 +283,35 @@
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Shampoo de proteção e regeneração para o cabelo no verão."
+          "descricao": "Shampoo com pantenol e agave que limpa areia e sal do cabelo e dá um impulso de hidratação no verão."
         },
         {
           "nome": "SUN Mask",
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Máscara de proteção e regeneração para o cabelo no verão."
+          "descricao": "Máscara reparadora com açúcar de agave que melhora a estrutura do cabelo castigado pelo sol, devolvendo vitalidade e elasticidade."
         },
         {
           "nome": "SUN Care Spray",
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Spray de proteção e regeneração para o cabelo no verão."
+          "descricao": "Spray protetor com pantenol, ideal para a praia; protege da exposição solar, sal e vento, e facilita a escovagem."
         },
         {
           "nome": "SUN Care Set",
           "tamanhos": [
             "3 x 100 ml"
           ],
-          "descricao": "Os três essenciais de verão num só conjunto."
+          "descricao": "Conjunto SUN para o cuidado completo do cabelo no verão."
         },
         {
           "nome": "SUN Scalp Protect Spray FPS 15",
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Spray de proteção solar para o couro cabeludo e o risco do cabelo, com fator de proteção 15."
+          "descricao": "Spray protetor para o couro cabeludo com filtros UVA/UVB e FPS 15, leve e não oleoso; ideal para a risca e zonas mais expostas ao sol."
         }
       ]
     },
@@ -328,7 +328,7 @@
           "tamanhos": [
             "40 g"
           ],
-          "descricao": "Shampoo em pó anidro para todos os tipos de cabelo."
+          "descricao": "Primeiro shampoo GLYNT sem água, em pó, com extrato de centáurea; sem conservantes e em embalagem 100% papel. Ativa-se com água nas mãos até formar espuma cremosa."
         }
       ]
     },
@@ -350,14 +350,14 @@
           "tamanhos": [
             "250 ml"
           ],
-          "descricao": "Shampoo anticaspa para todos os tipos de cabelo."
+          "descricao": "Shampoo suave que reduz o excesso de sebo e combate caspa e irritações do couro cabeludo."
         },
         {
           "nome": "DERMA E.F.A. Lotion",
           "tamanhos": [
             "50 ml"
           ],
-          "descricao": "Loção que acalma o couro cabeludo."
+          "descricao": "Loção de massagem com óleo de semente de uva e lecitina; alivia a tensão do couro cabeludo e pode proteger durante tratamentos de cor."
         },
         {
           "nome": "DERMA Ginkgo Energeticum",
@@ -365,14 +365,14 @@
             "30 ml",
             "100 ml"
           ],
-          "descricao": "Tónico que favorece um cabelo forte e cheio."
+          "descricao": "Tónico energizante com ginkgo biloba e biotina que estimula a irrigação da raiz, prevenindo irritação e queda."
         },
         {
           "nome": "DERMA Tonic",
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Tratamento anticaspa para couro cabeludo irritado."
+          "descricao": "Tónico com ácido salicílico e octopirox contra a caspa, e zinco contra a vermelhidão; aplica-se sem enxaguar."
         }
       ]
     },
@@ -389,7 +389,7 @@
           "tamanhos": [
             "Uso profissional"
           ],
-          "descricao": "Tratamento intensivo no salão que estabiliza, fortalece e suaviza a fibra capilar.",
+          "descricao": "Tratamento de rejuvenescimento capilar com microproteína: o passo 1 junta-se à mistura de cor/descoloração (ou aplica-se isolado), o passo 2 é a emulsão de microproteína aplicada depois de enxaguar a cor.",
           "uso": "Salão"
         },
         {
@@ -397,14 +397,14 @@
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Manutenção em casa, com os mesmos ativos em menor concentração, para prolongar o tratamento do salão."
+          "descricao": "Emulsão complementar para uso em casa que prolonga o efeito de rejuvenescimento do tratamento TRIJUVEN© feito em salão."
         },
         {
           "nome": "TRIJUVEN© Smoothing Water",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Cuidado rápido de 10 segundos para cabelo danificado."
+          "descricao": "Fluido de ação rápida (10 segundos) que dá brilho e maciez imediatos a qualquer tipo de cabelo, com efeito antifrisado."
         }
       ]
     },
@@ -421,21 +421,21 @@
           "tamanhos": [
             "125 ml"
           ],
-          "descricao": "Creme anti-frizz alisante com proteção térmica."
+          "descricao": "Creme alisador antifrisado que dá brilho sedoso; protege do calor antes da chapa ou secador, ou usa-se como acabamento leve."
         },
         {
           "nome": "BREEZE Smoothing Spray",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Spray de proteção térmica para brilho sedoso e pentear fácil."
+          "descricao": "Spray alisador antifrisado e antiestático, ideal para cabelo ondulado ou espesso; protege do calor do secador ou de ferramentas de calor."
         },
         {
           "nome": "KONA Wax Stick",
           "tamanhos": [
             "25 g"
           ],
-          "descricao": "Cera em stick para uma fixação rápida e precisa."
+          "descricao": "Stick de cera compacta para controlar rapidamente fios rebeldes, com aplicação precisa a partir da raiz."
         }
       ]
     },
@@ -452,14 +452,14 @@
           "tamanhos": [
             "100 ml"
           ],
-          "descricao": "Gel modelador com acabamento brilhante nacarado."
+          "descricao": "Gel modelador extra-forte com efeito perolado brilhante; ideal para looks molhados e riscas bem definidas."
         },
         {
           "nome": "SPIDER Cream",
           "tamanhos": [
             "85 ml"
           ],
-          "descricao": "Creme modelador elástico, fixação média."
+          "descricao": "Creme moldável elástico que dá fixação leve e realça a textura em cabelo curto a médio."
         },
         {
           "nome": "GRACE Texture Paste",
@@ -467,28 +467,28 @@
             "20 ml",
             "85 ml"
           ],
-          "descricao": "Pasta para looks mate e com textura."
+          "descricao": "Pasta texturizante fosca que dá volume e definição com fixação controlada; remodela-se ao longo do dia."
         },
         {
           "nome": "STEELER Pomade",
           "tamanhos": [
             "85 ml"
           ],
-          "descricao": "Pomada com brilho e fixação extra forte."
+          "descricao": "Pomada à base de água, com fixação extra-forte e acabamento brilhante; funciona também em cabelo húmido."
         },
         {
           "nome": "JELLY Extreme Styler",
           "tamanhos": [
             "125 ml"
           ],
-          "descricao": "Gel com brilho e fixação extra forte."
+          "descricao": "Fluido de design reflexivo com fixação extra-forte, ideal para riscas marcadas, undercuts e looks molhados."
         },
         {
           "nome": "MAT Modeler",
           "tamanhos": [
             "85 ml"
           ],
-          "descricao": "Cera que dá volume com efeito mate."
+          "descricao": "Cera de volume extra-forte com sílica e cera de abelha; dá volume mesmo a cabelo fino, com acabamento fosco."
         }
       ]
     },
@@ -505,42 +505,42 @@
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Shampoo seco em spray."
+          "descricao": "Shampoo seco que refresca o cabelo em segundos; as partículas absorvem resíduos e o gengibre reforça o efeito refrescante."
         },
         {
           "nome": "NEVIS Dry Shampoo Foam",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Shampoo seco em espuma."
+          "descricao": "Espuma seca com amido de arroz e pantenol; desengordura suavemente e dá volume sem deixar resíduos."
         },
         {
           "nome": "YUMA Volume Powder",
           "tamanhos": [
             "6 g"
           ],
-          "descricao": "Pó de volume para cabelo com textura."
+          "descricao": "Pó texturizante que dá corpo ao cabelo fino e aligeira o cabelo espesso, para um acabamento moderno e volume instantâneo."
         },
         {
           "nome": "KHAMSIN Invisible Spray",
           "tamanhos": [
             "300 ml"
           ],
-          "descricao": "Spray de volume para corpo e estrutura naturais."
+          "descricao": "Spray transparente que cria volume e estrutura sem pesar, com acabamento sedoso e matificado."
         },
         {
           "nome": "VENICE Sea Salt Spray",
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Spray de sal marinho para mais aderência e textura."
+          "descricao": "Spray com sal marinho real para ondas de praia e texturas desfeitas instantâneas."
         },
         {
           "nome": "BORA Paste",
           "tamanhos": [
             "85 ml"
           ],
-          "descricao": "Pasta mate para looks naturais com textura."
+          "descricao": "Pasta em pó que dá volume texturizado e efeito fosco ao cabelo fino, ideal para comprimentos curtos a pelo queixo."
         }
       ]
     },
@@ -557,21 +557,21 @@
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Gel líquido de brilho para ondas e caracóis generosos."
+          "descricao": "Gel-spray de brilho para caracóis e ondas com mais definição e elasticidade; ideal antes do uso de ferro de encaracolar."
         },
         {
           "nome": "DEFINE Curl Cream",
           "tamanhos": [
             "125 ml"
           ],
-          "descricao": "Creme para caracóis definidos e suaves."
+          "descricao": "Creme que define caracóis muito frisados sem os endurecer, deixando-os macios, brilhantes e bem definidos."
         },
         {
           "nome": "CARIBBEAN Spray Wax",
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Cera em spray para caracóis."
+          "descricao": "Cera em spray que define caracóis, acalma ondas naturais e controla cabelo rebelde."
         }
       ]
     },
@@ -588,35 +588,35 @@
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Espuma para volume na raiz."
+          "descricao": "Espuma volumizadora para a raiz, com efeito imediato em cabelo seco ou toalha-seco."
         },
         {
           "nome": "VELVET Mousse Soft",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Espuma de fixação flexível e natural."
+          "descricao": "Mousse de fixação flexível e natural com condicionador integrado; ideal para cabelo espesso ou mais difícil de controlar."
         },
         {
           "nome": "VELVET Mousse Strong",
           "tamanhos": [
             "200 ml"
           ],
-          "descricao": "Espuma de fixação forte e corpo extra."
+          "descricao": "Mousse de fixação forte que dá volume na raiz sem apelmaçar, ideal para cabelo fino."
         },
         {
           "nome": "ALPHA Setting Lotion",
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Fixador de brushing para elasticidade e força."
+          "descricao": "Loção clássica de brushing que dá elasticidade e força, seca rapidamente e não deixa resíduos; base ideal para rolos."
         },
         {
           "nome": "VITA Blowdry Cream",
           "tamanhos": [
             "125 ml"
           ],
-          "descricao": "Creme de brushing para hidratação, corpo e brilho."
+          "descricao": "Creme de brushing hidratante que combina cuidado e volume, com acabamento natural e sem apelmaçar."
         }
       ]
     },
@@ -633,28 +633,28 @@
           "tamanhos": [
             "300 ml"
           ],
-          "descricao": "Laca de fixação natural e com movimento."
+          "descricao": "Spray de fixação natural e dinâmica que dá estabilidade, corpo e brilho; seca em segundos sem deixar resíduos."
         },
         {
           "nome": "VENTO Texture Spray",
           "tamanhos": [
             "300 ml"
           ],
-          "descricao": "Laca de fixação forte e estrutura."
+          "descricao": "Spray de fixação forte para criar textura e fixar o look final, com pulverização fina e perfume subtil."
         },
         {
           "nome": "MISTRAL Build up Spray",
           "tamanhos": [
             "300 ml"
           ],
-          "descricao": "Laca de fixação extra forte."
+          "descricao": "Spray de fixação extra-forte para dar volume na raiz; ideal para updos e penteados volumosos."
         },
         {
           "nome": "SCIROCCO Lac Spray",
           "tamanhos": [
             "150 ml"
           ],
-          "descricao": "Laca de bomba para modelação elástica."
+          "descricao": "Spray pump de fixação firme e brilho intenso, sem propulsor (reutilizável); ideal para destacar secções do cabelo."
         }
       ]
     },
