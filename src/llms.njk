@@ -9,7 +9,7 @@ eleventyExcludeFromCollections: true
 Factos principais:
 - Empresa: SALE.ON, fundada em 2023 por Ricardo Ferreira e Francisco Vieira.
 - Morada: {{ site.morada.rua }}, {{ site.morada.codigoPostal }} {{ site.morada.localidade }}, Portugal.
-- Contacto: {% for c in site.contactos %}{{ c.nome | safe }}, {{ c.telefone }}, {{ c.email }}{% if not loop.last %}; {% endif %}{% endfor %}.
+- Contacto: {{ site.emailGeral }}{% for c in site.contactos %}, {{ c.telefone }}{% endfor %}.
 - Língua do site: português de Portugal.
 - GLYNT e O&M são marcas profissionais vendidas através de salões. CALECIM® e Graham Hill têm loja online em {{ "/loja/" | absoluto(site.url) }}.
 - A O&M CØR.color é uma coloração sem amoníaco, sem PPD e sem resorcinol.

@@ -31,9 +31,7 @@ permalink: /contacto/
     <div class="texto-longo">
       <h2>SALE.ON</h2>
       <address>{{ site.morada.rua }}<br>{{ site.morada.codigoPostal }} {{ site.morada.localidade }}</address>
-      {% for c in site.contactos %}
-      <p><strong>{{ c.nome }}</strong><br><a href="mailto:{{ c.email }}">{{ c.email }}</a><br><a href="tel:{{ c.telefone | replace(' ', '') }}">{{ c.telefone }}</a></p>
-      {% endfor %}
+      <p><a href="mailto:{{ site.emailGeral }}">{{ site.emailGeral }}</a></p>
       <p><a href="{{ site.social.instagram }}" rel="noopener">Instagram SALE.ON</a> · <a href="{{ site.social.instagramAcademy }}" rel="noopener">SALE.ON Academy</a></p>
       <p class="pequeno">Encerrado de 24 de dezembro a 4 de janeiro.</p>
     </div>

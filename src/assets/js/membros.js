@@ -57,8 +57,28 @@
   $("[data-pedir-link]").addEventListener("submit", async (e) => {
     e.preventDefault();
     const f = e.target, btn = f.querySelector("button"), estado = $("[data-pedir-link-estado]");
-    const email = new FormData(f).get("email");
-    btn.disabled = true; btn.textContent = "A enviar…";
+    const dados = new FormData(f);
+    const email = dados.get("email"), codigo = String(dados.get("codigo") || "").trim();
+    btn.disabled = true; btn.textContent = codigo ? "A entrar…" : "A enviar…";
+    if (codigo) {
+      try {
+        const r = await fetch("/.netlify/functions/entrar-codigo", {
+          method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, codigo }),
+        });
+        const d = await r.json();
+        if (d.ok) {
+          gravarSessao(d.sessao); membro = { email: d.email, salao: d.salao, sessao: d.sessao };
+          $("[data-sessao-invalida]").hidden = true; estado.hidden = true; f.reset(); mostrar(); window.scrollTo(0, 0);
+        } else {
+          estado.hidden = false; estado.textContent = d.erro || "Email ou código de acesso incorretos.";
+        }
+      } catch {
+        estado.hidden = false; estado.textContent = "Não foi possível entrar agora. Tenta de novo.";
+      } finally {
+        btn.disabled = false; btn.textContent = "Entrar";
+      }
+      return;
+    }
     try {
       const r = await fetch("/.netlify/functions/pedir-acesso-membro", {
         method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email }),
@@ -69,7 +89,7 @@
     } catch {
       estado.hidden = false; estado.textContent = "Não foi possível enviar o pedido agora. Tenta de novo.";
     } finally {
-      btn.disabled = false; btn.textContent = "Enviar link de acesso";
+      btn.disabled = false; btn.textContent = "Entrar";
     }
   });
 

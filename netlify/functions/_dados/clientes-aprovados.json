@@ -1,9 +1,10 @@
 {
-  "_nota": "Lista de salões/barbearias com acesso aprovado à área de membro. A SALE.ON acrescenta uma entrada por cada pedido aprovado em /area-cliente/#acesso. O email é comparado em minúsculas.",
+  "_nota": "Lista de salões/barbearias com acesso aprovado à área de membro. A SALE.ON acrescenta uma entrada por cada pedido aprovado em /area-cliente/#acesso. O email é comparado em minúsculas. Para entrar com código: gerar com 'node scripts/gerar-codigo.mjs', colar o codigoHash aqui e enviar o código ao cliente.",
   "clientes": [
     {
       "email": "catarina.ribeiro@brainding.pt",
-      "salao": "SALE.ON (teste)"
+      "salao": "SALE.ON (teste)",
+      "codigoHash": "a31c3048a59740178b2ae0283f2a8328:a95c0c66326d534fef85d4b3a833f7b169cfc8faa7fecc54ab42ea35ac86ac28"
     }
   ]
 }

@@ -173,3 +173,16 @@ if (ajuda) {
   const medir = () => { const r = lista.getBoundingClientRect(); const p = Math.min(1, Math.max(0, (window.innerHeight * 0.72 - r.top) / r.height)); lista.style.setProperty("--progresso", (p * 100).toFixed(1) + "%"); };
   window.addEventListener("scroll", medir, { passive: true }); window.addEventListener("resize", medir); medir();
 })();
+
+// Academy: "Inscrever-me" escolhe a formação no formulário da própria página, sem recarregar.
+document.querySelectorAll("a[data-formacao]").forEach((a) => {
+  a.addEventListener("click", (e) => {
+    const sel = document.querySelector('#inscricao select[name="formacao"]');
+    if (!sel) return;
+    e.preventDefault();
+    sel.value = a.dataset.formacao;
+    document.getElementById("inscricao").scrollIntoView({ behavior: "smooth", block: "start" });
+    history.replaceState(null, "", "#inscricao");
+    setTimeout(() => document.querySelector('#inscricao input[name="nome"]')?.focus({ preventScroll: true }), 500);
+  });
+});

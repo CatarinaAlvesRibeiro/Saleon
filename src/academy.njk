@@ -36,15 +36,40 @@ permalink: /academy/
     {% if g.titulo %}<h3 class="grupo-titulo">{{ g.titulo }}</h3>{% endif %}
     <ul class="lista-visto lista-calendario">
       {% for d in g.datas %}
-      {% set assunto %}Inscrição - {{ d.titulo }} ({{ d.data }}{% if d.local %}, {{ d.local }}{% endif %}){% endset %}
+      {% set rotulo = d.data + " · " + d.titulo + ((", " + d.local) if d.local else "") %}
       <li class="lista-calendario__item">
         <span><strong>{{ d.data }}</strong> — {{ d.titulo }}{% if d.local %}, {{ d.local }}{% endif %}</span>
-        <a class="botao botao--mini botao--claro" href="mailto:{{ calendarioFormacoes.emailInscricao }}?subject={{ assunto | urlencode }}">Inscrever-me</a>
+        <a class="botao botao--mini botao--claro" href="/academy/?formacao={{ rotulo | urlencode }}#inscricao" data-formacao="{{ rotulo }}">Inscrever-me</a>
       </li>
       {% endfor %}
     </ul>
     {% endfor %}
-    <p class="pequeno">Dúvidas sobre o calendário? Escreve para <a href="mailto:{{ calendarioFormacoes.emailInscricao }}">{{ calendarioFormacoes.emailInscricao }}</a>.</p>
+  </div>
+</section>
+<section class="secao" id="inscricao">
+  <div class="envolve formulario-envolve">
+    <h2>Inscrição numa formação</h2>
+    <p>Escolhe a formação e deixa os teus dados. A SALE.ON confirma a inscrição e envia-te os detalhes.</p>
+    <form name="inscricao-formacao" method="POST" action="/obrigado/" data-netlify="true" netlify-honeypot="bot-field" class="formulario" data-prefill>
+      <input type="hidden" name="form-name" value="inscricao-formacao">
+      <p class="escondido"><label>Não preencher <input name="bot-field"></label></p>
+      <label>Formação
+        <select name="formacao" data-param="formacao" required>
+          <option value="">Escolhe uma formação</option>
+          {% for g in calendarioFormacoes.grupos %}{% for d in g.datas %}{% set rotulo = d.data + " · " + d.titulo + ((", " + d.local) if d.local else "") %}
+          <option value="{{ rotulo }}">{{ rotulo }}</option>{% endfor %}{% endfor %}
+        </select>
+      </label>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>Salão ou barbearia<input name="salao" autocomplete="organization"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Telemóvel<input type="tel" name="telefone" required autocomplete="tel"></label>
+      <label>Número de participantes<input type="number" name="participantes" min="1" value="1"></label>
+      <label>Observações<textarea name="mensagem" rows="3"></textarea></label>
+      <label class="caixa"><input type="checkbox" name="consentimento" required> Aceito a <a href="/privacidade/">política de privacidade</a>.</label>
+      <button class="botao" type="submit">Enviar inscrição</button>
+    </form>
+    <p class="pequeno">Dúvidas sobre o calendário? Escreve para <a href="mailto:{{ site.emailGeral }}">{{ site.emailGeral }}</a>.</p>
   </div>
 </section>
 {% endblock %}

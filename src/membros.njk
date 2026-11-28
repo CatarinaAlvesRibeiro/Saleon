@@ -19,11 +19,12 @@ eleventyExcludeFromCollections: true
     </div>
     <form class="formulario" data-pedir-link>
       <label>Email<input type="email" name="email" required autocomplete="email" placeholder="o-teu-email@salao.pt"></label>
-      <button class="botao" type="submit">Enviar link de acesso</button>
-      <p class="pequeno">Enviamos-te uma ligação de entrada por email, válida 15 minutos. Sem palavra-passe.</p>
+      <label>Código de acesso<input name="codigo" autocomplete="one-time-code" placeholder="XXXX-XXXX" autocapitalize="characters" spellcheck="false"></label>
+      <button class="botao" type="submit">Entrar</button>
+      <p class="pequeno">O código de acesso é enviado pela SALE.ON quando o teu acesso é aprovado. Sem código? Deixa o campo em branco e enviamos-te um link de entrada por email.</p>
     </form>
     <p class="pequeno" data-pedir-link-estado hidden></p>
-    <p class="pequeno" data-sessao-invalida hidden>A tua sessão expirou ou foi terminada. Pede um novo link de acesso acima.</p>
+    <p class="pequeno" data-sessao-invalida hidden>A tua sessão expirou ou foi terminada. Entra outra vez acima.</p>
   </div>
 </section>
 
