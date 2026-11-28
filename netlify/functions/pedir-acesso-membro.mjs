@@ -59,7 +59,14 @@ export default async (req) => {
     await loja.setJSON(token, { email: cliente.email, salao: cliente.salao, criado: Date.now() }, { metadata: { expira: Date.now() + 15 * 60 * 1000 } });
     const origem = new URL(req.url).origin;
     const link = `${origem}/.netlify/functions/entrar-membro?t=${token}`;
-    await enviarEmail(cliente.email, link);
+    const envio = await enviarEmail(cliente.email, link);
+    // TEMPORÁRIO (remover depois do teste): sem RESEND_API_KEY configurada não há
+    // forma de enviar o email, por isso devolvemos aqui o link para a Catarina
+    // conseguir testar a área de membro agora. Isto só expõe o link de acesso de
+    // clientes já aprovados e apenas enquanto a chave de email não estiver configurada.
+    if (!envio.enviado && envio.motivo === "sem-chave") {
+      return new Response(JSON.stringify({ ...MENSAGEM_OK, debugLink: link }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }
   }
 
   return new Response(JSON.stringify(MENSAGEM_OK), { status: 200, headers: { "Content-Type": "application/json" } });
