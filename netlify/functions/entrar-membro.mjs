@@ -14,17 +14,19 @@ export default async (req) => {
   if (!token) return Response.redirect(`${destino}?erro=1`, 302);
 
   const login = getStore({ name: "membro-login-tokens", consistency: "strong" });
-  const { value, metadata } = await login.getWithMetadata(token, { type: "json" }).catch(() => ({ value: null, metadata: null }));
+  const resultado = await login.getWithMetadata(token, { type: "json" }).catch(() => null);
+  const data = resultado?.data;
+  const metadata = resultado?.metadata;
 
-  if (!value || !metadata || Date.now() > metadata.expira) {
-    if (value) await login.delete(token).catch(() => {});
+  if (!data || !metadata || Date.now() > metadata.expira) {
+    if (data) await login.delete(token).catch(() => {});
     return Response.redirect(`${destino}?erro=expirado`, 302);
   }
   await login.delete(token).catch(() => {}); // uso único
 
   const sessaoToken = gerarToken();
   const sessoes = getStore({ name: "membro-sessoes", consistency: "strong" });
-  await sessoes.setJSON(sessaoToken, { email: value.email, salao: value.salao, criado: Date.now() });
+  await sessoes.setJSON(sessaoToken, { email: data.email, salao: data.salao, criado: Date.now() });
 
   return Response.redirect(`${destino}#sessao=${sessaoToken}`, 302);
 };
