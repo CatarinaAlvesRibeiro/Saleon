@@ -147,9 +147,10 @@
   {
     "slug": "ferramentas",
     "nome": "Ferramentas e acessórios",
-    "pergunta": "Pincéis, taças, escovas, máquinas e capas",
+    "pergunta": "Secadores, pincéis, taças, escovas, máquinas e capas",
     "descricao": "Tudo o que o profissional usa à volta do serviço: taças, pincéis, balanças, escovas, máquinas, capas e aventais.",
     "linhas": [
+      "glynt/ferramentas",
       "original-mineral/acessorios",
       "graham-hill/acessorios",
       "pahi/acessorios",

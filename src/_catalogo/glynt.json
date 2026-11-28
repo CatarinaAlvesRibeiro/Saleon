@@ -1073,6 +1073,24 @@
           "uso": "Salão"
         }
       ]
+    },
+    {
+      "slug": "ferramentas",
+      "nome": "Ferramentas",
+      "grupo": "Ferramentas",
+      "subtitulo": "Secadores profissionais para o salão",
+      "descricao": "Ferramentas elétricas profissionais com a assinatura GLYNT, para um brushing rápido, leve e com brilho.",
+      "ingredientes": [],
+      "produtos": [
+        {
+          "nome": "Gamma+ XCELL Secador",
+          "tamanhos": [
+            "1 unidade"
+          ],
+          "uso": "Salão",
+          "descricao": "Secador profissional ultraleve (290 g) com motor digital de 110.000 rpm e apenas 1400 a 1600 W. Tecnologia de iões contra a eletricidade estática, 12 combinações de temperatura e velocidade com ecrã LED, 4 bocais e difusor incluídos."
+        }
+      ]
     }
   ],
   "montra": [
