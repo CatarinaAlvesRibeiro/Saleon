@@ -1,7 +1,20 @@
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const EXT = ["webp", "jpg", "jpeg", "png", "avif"];
+
+// Acrescenta ?v=<hash do conteúdo> ao caminho público de uma imagem, para que
+// substituir uma foto (mesmo com o mesmo nome de ficheiro) mude o URL e evite
+// que browsers/CDN continuem a mostrar a versão antiga em cache.
+function comVersao(relPublico, caminhoDisco) {
+  try {
+    const hash = crypto.createHash("md5").update(fs.readFileSync(caminhoDisco)).digest("hex").slice(0, 8);
+    return `${relPublico}?v=${hash}`;
+  } catch {
+    return relPublico;
+  }
+}
 
 export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
@@ -12,14 +25,16 @@ export default function (eleventyConfig) {
   // Imagem de cena do produto (resultado, tom): src/assets/img/produtos/<marca>/cena/<slug>.webp
   eleventyConfig.addFilter("imagemCena", (produto) => {
     const rel = `assets/img/produtos/${produto.marcaSlug}/cena/${produto.slug}.webp`;
-    return fs.existsSync(path.join("src", rel)) ? `/${rel}` : "";
+    const abs = path.join("src", rel);
+    return fs.existsSync(abs) ? comVersao(`/${rel}`, abs) : "";
   });
   eleventyConfig.addFilter("comCena", (lista) => (lista || []).filter((p) => fs.existsSync(path.join("src", `assets/img/produtos/${p.marcaSlug}/cena/${p.slug}.webp`))));
 
   eleventyConfig.addFilter("imagemProduto", (produto) => {
     for (const ext of EXT) {
       const rel = `assets/img/produtos/${produto.marcaSlug}/${produto.slug}.${ext}`;
-      if (fs.existsSync(path.join("src", rel))) return `/${rel}`;
+      const abs = path.join("src", rel);
+      if (fs.existsSync(abs)) return comVersao(`/${rel}`, abs);
     }
     return "";
   });
@@ -28,7 +43,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("imagemMarca", (nome) => {
     for (const ext of EXT) {
       const rel = `assets/img/marcas/${nome}.${ext}`;
-      if (fs.existsSync(path.join("src", rel))) return `/${rel}`;
+      const abs = path.join("src", rel);
+      if (fs.existsSync(abs)) return comVersao(`/${rel}`, abs);
     }
     return "";
   });
@@ -37,7 +53,8 @@ export default function (eleventyConfig) {
   const procura = (pasta, nome, exts) => {
     for (const ext of exts) {
       const rel = `assets/img/${pasta}/${nome}.${ext}`;
-      if (fs.existsSync(path.join("src", rel))) return `/${rel}`;
+      const abs = path.join("src", rel);
+      if (fs.existsSync(abs)) return comVersao(`/${rel}`, abs);
     }
     return "";
   };

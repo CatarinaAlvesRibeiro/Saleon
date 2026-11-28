@@ -2,15 +2,31 @@
 // e prepara as listas usadas para gerar as páginas de marca, linha e produto.
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
 const dir = path.join(aqui, "..", "_catalogo");
 const raizImg = path.join(aqui, "..", "assets", "img", "produtos");
 const EXT = ["webp", "jpg", "jpeg", "png"];
+
+// Acrescenta um parâmetro ?v=<hash> ao caminho da imagem, calculado a partir do
+// conteúdo do ficheiro. Isto garante que, sempre que uma foto é substituída
+// (mesmo mantendo o mesmo nome de ficheiro), o URL muda e os browsers/CDN
+// deixam de servir a versão antiga em cache.
+function comVersao(relPublico, caminhoAbsoluto) {
+  try {
+    const hash = crypto.createHash("md5").update(fs.readFileSync(caminhoAbsoluto)).digest("hex").slice(0, 8);
+    return `${relPublico}?v=${hash}`;
+  } catch {
+    return relPublico;
+  }
+}
+
 function imagemDe(marcaSlug, slug) {
   for (const e of EXT) {
-    if (fs.existsSync(path.join(raizImg, marcaSlug, `${slug}.${e}`))) return `/assets/img/produtos/${marcaSlug}/${slug}.${e}`;
+    const abs = path.join(raizImg, marcaSlug, `${slug}.${e}`);
+    if (fs.existsSync(abs)) return comVersao(`/assets/img/produtos/${marcaSlug}/${slug}.${e}`, abs);
   }
   return "";
 }
