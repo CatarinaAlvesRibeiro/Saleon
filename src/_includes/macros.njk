@@ -33,6 +33,7 @@
     <span class="cartao__nome">{{ p.nome }}</span>
     <span class="cartao__desc">{{ p.descricao }}</span>
     {% if p.tamanhos.length %}<span class="cartao__tam">{{ p.tamanhos | join(" · ") }}</span>{% endif %}
+    {% if p.preco %}<span class="cartao__preco">{{ p.preco | euro }}</span>{% endif %}
     {% if p.uso == "Salão" %}<span class="selo">Uso profissional</span>{% endif %}
   </span>
 </a>

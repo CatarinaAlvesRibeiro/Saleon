@@ -39,14 +39,14 @@ permalink: "{{ item.produto.url }}"
         {% if linha.ingredientes.length %}<p><strong>Ingredientes-chave da linha:</strong> {{ linha.ingredientes | join(", ") }}</p>{% endif %}
 
         <div class="produto__acoes">
-          {% if marca.loja %}
+          {% if marca.loja or p.preco %}
             {% if p.precos and p.precos.length > 1 %}<ul class="precos">{% for x in p.precos %}<li><span>{{ x.tamanho }}</span><strong>{{ x.preco | euro }}</strong></li>{% endfor %}</ul>{% elif p.preco %}<p class="preco">{{ p.preco | euro }}</p>{% endif %}
             {% if p.stripe and p.preco %}
               <a class="botao botao--grande" href="{{ p.stripe }}" rel="noopener">Comprar agora</a>
               <p class="pequeno">Pagamento seguro com Stripe. Envio para Portugal continental e ilhas.</p>
             {% else %}
               <a class="botao botao--grande" href="mailto:{{ site.emailLoja }}?subject={{ ('Encomenda ' + p.nome) | urlencode }}">Encomendar por email</a>
-              <p class="pequeno">Pagamento online disponível em breve.</p>
+              <p class="pequeno">A SALE.ON confirma disponibilidade e envio por email.</p>
             {% endif %}
           {% elif marca.orcamento %}
             <a class="botao botao--grande" href="/contacto/?assunto={{ ('Orçamento ' + marca.nomeCurto + ' ' + p.nome) | urlencode }}">Pedir orçamento</a>

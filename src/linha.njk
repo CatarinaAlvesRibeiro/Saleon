@@ -35,6 +35,7 @@ permalink: "{{ item.linha.url }}"
       <p class="lead">{{ linha.descricao }}</p>
       {% if linha.ingredientes.length %}<p><strong>Ingredientes-chave:</strong> {{ linha.ingredientes | join(", ") }}</p>{% endif %}
       {% if linha.profissional %}<p class="selo selo--grande">Exclusivo para profissionais</p>{% endif %}
+      {% if linha.produtos | selectattr("preco") | list | length %}<p class="pequeno">Preços de referência para clientes SALE.ON. Pedido de compra por email: escolhe o produto e clica em “Encomendar por email”.</p>{% endif %}
     </div>
     <div class="grelha grelha--produtos">
       {% for p in linha.produtos %}{{ m.cartao(p, marca) }}{% endfor %}

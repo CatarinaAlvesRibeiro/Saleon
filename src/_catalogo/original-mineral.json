@@ -757,7 +757,7 @@
       "nome": "Escovas e acessórios",
       "grupo": "Acessórios",
       "subtitulo": "Ferramentas",
-      "descricao": "Escovas e pentes O&M.",
+      "descricao": "Escovas, pentes e ferramentas de salão O&M, com pedido de compra diretamente por email.",
       "ingredientes": [],
       "produtos": [
         {
@@ -787,7 +787,8 @@
             "Unidade"
           ],
           "descricao": "Pulverizador de névoa contínua O&M.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 12
         },
         {
           "nome": "Sectioning Clips",
@@ -795,7 +796,8 @@
             "Unidade"
           ],
           "descricao": "Pack de molas de secção para cortar e colorir.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 11
         },
         {
           "nome": "Tail Comb",
@@ -803,7 +805,8 @@
             "Unidade"
           ],
           "descricao": "Pente de cauda para secções precisas.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 10
         },
         {
           "nome": "Cutting Comb",
@@ -811,7 +814,8 @@
             "Unidade"
           ],
           "descricao": "Pente de corte.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 10
         },
         {
           "nome": "Tint Bowl Small",
@@ -819,7 +823,8 @@
             "Unidade"
           ],
           "descricao": "Taça de coloração pequena.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 4.5
         },
         {
           "nome": "Tint Bowl Large",
@@ -827,7 +832,8 @@
             "Unidade"
           ],
           "descricao": "Taça de coloração grande, com pega.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 6.5
         },
         {
           "nome": "Tint Brush Small",
@@ -843,7 +849,8 @@
             "Unidade"
           ],
           "descricao": "Pincel de coloração médio.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 4.9
         },
         {
           "nome": "Tint Brush Large",
@@ -851,7 +858,8 @@
             "Unidade"
           ],
           "descricao": "Pincel de coloração grande.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 6.5
         },
         {
           "nome": "Silicone Tint Brush",
@@ -859,7 +867,8 @@
             "Unidade"
           ],
           "descricao": "Pincel de coloração em silicone.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 6.5
         },
         {
           "nome": "Balayage Brush",
@@ -875,7 +884,8 @@
             "Unidade"
           ],
           "descricao": "Pincel de coloração largo, para aplicações rápidas.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 6.9
         },
         {
           "nome": "Applicator Bottle",
@@ -883,7 +893,8 @@
             "Unidade"
           ],
           "descricao": "Frasco aplicador com bico.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 6.5
         },
         {
           "nome": "Colour Whisk",
@@ -891,7 +902,8 @@
             "Unidade"
           ],
           "descricao": "Batedor para misturar a cor.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 4.5
         },
         {
           "nome": "Colour Scale",
@@ -899,7 +911,8 @@
             "Unidade"
           ],
           "descricao": "Balança digital para pesar fórmulas de cor.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 95
         },
         {
           "nome": "CØR Key",
@@ -907,7 +920,8 @@
             "Unidade"
           ],
           "descricao": "Chave para espremer bisnagas de cor até ao fim.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 4.5
         },
         {
           "nome": "Colour Cape",
@@ -915,7 +929,8 @@
             "Unidade"
           ],
           "descricao": "Capa de coloração O&M.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 29.9
         },
         {
           "nome": "Cutting Cape",
@@ -923,7 +938,8 @@
             "Unidade"
           ],
           "descricao": "Capa de corte O&M.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 24
         },
         {
           "nome": "Apron",
@@ -931,7 +947,8 @@
             "Unidade"
           ],
           "descricao": "Avental O&M.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 21
         },
         {
           "nome": "CØR.color Colour Chart",
@@ -939,7 +956,105 @@
             "Unidade"
           ],
           "descricao": "Carta de cores CØR.color.",
-          "uso": "Salão"
+          "uso": "Salão",
+          "preco": 186
+        },
+        {
+          "nome": "Comb Wide Tooth",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Pente de dentes largos.",
+          "uso": "Salão",
+          "preco": 9
+        },
+        {
+          "nome": "Flexible Brush",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Escova flexível para desembaraçar sem puxar.",
+          "uso": "Salão",
+          "preco": 9
+        },
+        {
+          "nome": "Setting Clips",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Molas de fixação para secagem e styling.",
+          "uso": "Salão",
+          "preco": 9
+        },
+        {
+          "nome": "Tint Bowl Large Rectangle",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Taça de coloração grande, formato retangular.",
+          "uso": "Salão",
+          "preco": 6.5
+        },
+        {
+          "nome": "Large Grey Bag",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Saco cinzento para transporte de produtos e ferramentas.",
+          "uso": "Salão",
+          "preco": 2
+        },
+        {
+          "nome": "Small Pink Bag",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Saco rosa pequeno para transporte de produtos.",
+          "uso": "Salão",
+          "preco": 1.5
+        },
+        {
+          "nome": "CLEAN.liquid Swatch Chart",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Carta de cores e madeixas CLEAN.liquid, para consulta em salão. Stock limitado.",
+          "uso": "Salão",
+          "preco": 125
+        },
+        {
+          "nome": "ORIGINAL.pigment Shade Chart",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Carta de tons ORIGINAL.pigment, para consulta em salão. Stock limitado.",
+          "uso": "Salão",
+          "preco": 95
+        },
+        {
+          "nome": "Turban Hair Wrap",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Turbante para secagem e proteção do cabelo. Stock limitado.",
+          "preco": 40
+        },
+        {
+          "nome": "Shine Shots Dispenser",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Dispensador de salão para as ampolas Shine Shots. Stock limitado.",
+          "uso": "Salão",
+          "preco": 65
+        },
+        {
+          "nome": "Tote Bag",
+          "tamanhos": [
+            "Unidade"
+          ],
+          "descricao": "Tote bag O&M.",
+          "preco": 21
         }
       ]
     }
