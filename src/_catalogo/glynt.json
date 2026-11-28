@@ -1126,22 +1126,61 @@
     {
       "titulo": "Digital Mixing Corner",
       "descricao": "Página central da GLYNT com acesso às calculadoras de fórmulas SHADOWS® e Liquid Colour Gloss.",
-      "url": "https://www.glynt.com/en/professionals/services-digital-tools/digital-mixing-corner"
+      "url": "https://www.glynt.com/en/professionals/services-digital-tools/digital-mixing-corner",
+      "icone": "mistura"
     },
     {
       "titulo": "SHADOWS® Formula Assistant",
       "descricao": "Sugere a fórmula de coloração SHADOWS® mais indicada a partir do tom desejado, da base natural e da percentagem de brancos.",
-      "url": "https://www.glynt.com/en/professionals/shadows-formula-assistant/"
+      "url": "https://www.glynt.com/en/professionals/shadows-formula-assistant/",
+      "icone": "assistente"
     },
     {
       "titulo": "SHADOWS® Formula Calculator",
       "descricao": "Calcula as gramagens exatas de cada componente para preparar a mistura de coloração SHADOWS®.",
-      "url": "https://www.glynt.com/professionals/shadows-mengenrechner/"
+      "url": "https://www.glynt.com/professionals/shadows-mengenrechner/",
+      "icone": "balanca"
     },
     {
       "titulo": "SHADOWS® Liquid Colour Gloss Calculator",
       "descricao": "Calcula as gramagens exatas para preparar a mistura de glossing SHADOWS® Liquid Colour Gloss.",
-      "url": "https://www.glynt.com/professionals/shadows-liquids-mengenrechner/"
+      "url": "https://www.glynt.com/professionals/shadows-liquids-mengenrechner/",
+      "icone": "gota"
+    }
+  ],
+  "selos": [
+    {
+      "icone": "glynt-vegan",
+      "titulo": "Vegan",
+      "texto": "Com poucas exceções, as fórmulas GLYNT são vegan."
+    },
+    {
+      "icone": "glynt-dermatologico",
+      "titulo": "Dermatologicamente testado",
+      "texto": "Fórmulas testadas e classificadas como muito bem toleradas."
+    },
+    {
+      "icone": "glynt-saloes",
+      "titulo": "Escolha n.º 1 dos salões",
+      "texto": "Vendida só em salões, por mais de 15.000 cabeleireiros."
+    }
+  ],
+  "descricaoGrupos": {
+    "Cuidado capilar": "Shampoos, condicionadores, máscaras e tratamentos para cada tipo de cabelo e couro cabeludo.",
+    "Styling": "Fixação, textura, volume, caracóis e acabamento.",
+    "Coloração profissional": "Coloração SHADOWS, tonalizantes MANGALA, oxidantes e descolorantes.",
+    "Pele": "Cuidado do corpo, pele sensível e autobronzeadores.",
+    "Técnico": "Ondulação permanente.",
+    "Ferramentas": "Secadores profissionais."
+  },
+  "catalogos": [
+    {
+      "titulo": "Catálogo Haircare & Styling 2026",
+      "descricao": "Todas as linhas de cuidado e styling, com ingredientes, modo de uso e benefícios de cada produto.",
+      "ficheiro": "/assets/catalogos/glynt-haircare-styling-2026-en.pdf",
+      "idioma": "Inglês",
+      "paginas": 72,
+      "tamanho": "11 MB"
     }
   ]
 }

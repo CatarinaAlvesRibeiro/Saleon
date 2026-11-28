@@ -1106,5 +1106,11 @@
       "titulo": "Reciclável",
       "texto": "Embalagens recicláveis."
     }
-  ]
+  ],
+  "descricaoGrupos": {
+    "Coloração profissional": "CØR.color, CØR.restore, descolorantes, CLEAN.liquid, CLEAN.tone e ORIGINAL.pigment.",
+    "Cuidado capilar": "Shampoos, condicionadores, linha PS e máscaras de tratamento.",
+    "Styling": "Sprays, cremes, pós, pastas e ceras para todos os looks.",
+    "Acessórios": "Pincéis, taças, escovas, pentes e materiais de salão."
+  }
 }

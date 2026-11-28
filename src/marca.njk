@@ -17,6 +17,7 @@ permalink: "{{ marca.url }}"
 </script>
 {{ m.schemaMigalhas([{nome: "Marcas", url: "/marcas/"}, {nome: marca.nomeCurto, url: marca.url}], site.url) }}
 {% endblock %}
+{% macro iconeFerramenta(nome) %}{% set ic = {"mistura": '<path d="M5 10h14l-1.5 8.5a2 2 0 0 1-2 1.5h-7a2 2 0 0 1-2-1.5z"/><path d="M14 10l4-7"/><path d="M8 14h8"/>', "assistente": '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>', "balanca": '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M8 9h8"/><circle cx="12" cy="14.5" r="2.5"/>', "gota": '<path d="M12 3.5c3.5 4.4 6 7.7 6 10.8a6 6 0 0 1-12 0c0-3.1 2.5-6.4 6-10.8z"/><path d="M9 14.5a3 3 0 0 0 3 3"/>'} %}<svg class="ferramenta-cartao__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ (ic[nome] or ic["mistura"]) | safe }}</svg>{% endmacro %}
 {% block conteudo %}
 {% set lg = marca.slug | logo %}{% set fotoMarca = marca.slug | foto %}
 <section class="abertura abertura--marca" style="--c: {{ marca.cor }}">
@@ -99,8 +100,27 @@ permalink: "{{ marca.url }}"
 <section class="secao" id="gama">
   <div class="envolve">
     <h2>A gama {{ marca.nomeCurto }}</h2>
+    {% if marca.grupos.length > 1 %}
+    <p class="texto-longo">Não conheces a {{ marca.nomeCurto }}? Começa pela categoria.</p>
+    <div class="grelha grelha--grupos">
+      {% for g in marca.grupos %}
+      {% set nProd = 0 %}{% for l in g.linhas %}{% set nProd = nProd + l.produtos.length %}{% endfor %}
+      {% set fg = ("grupo-" + marca.slug + "-" + (g.nome | slugify)) | foto %}
+      {% if not fg %}{% for l in g.linhas %}{% if not fg %}{% set fg = ("linha-" + marca.slug + "-" + l.slug) | foto %}{% endif %}{% endfor %}{% endif %}
+      {% if not fg %}{% for l in g.linhas %}{% for p in l.produtos %}{% if not fg and p.img %}{% set fg = p.img %}{% endif %}{% endfor %}{% endfor %}{% endif %}
+      <a class="grupo-cartao" href="#grupo-{{ g.nome | slugify }}">
+        {% if fg %}<img src="{{ fg }}" alt="" loading="lazy">{% endif %}
+        <span class="grupo-cartao__texto">
+          <span class="grupo-cartao__nome">{{ g.nome }}</span>
+          {% if marca.descricaoGrupos and marca.descricaoGrupos[g.nome] %}<span class="grupo-cartao__desc">{{ marca.descricaoGrupos[g.nome] }}</span>{% endif %}
+          <span class="grupo-cartao__n">{{ g.linhas.length }} {{ "linha" if g.linhas.length == 1 else "linhas" }} · {{ nProd }} {{ "produto" if nProd == 1 else "produtos" }}</span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
     {% for g in marca.grupos %}
-    <h3 class="grupo-titulo">{{ g.nome }}</h3>
+    <h3 class="grupo-titulo" id="grupo-{{ g.nome | slugify }}">{{ g.nome }}</h3>
     <div class="grelha grelha--linhas">
       {% for l in g.linhas %}
       <a class="linha-cartao" href="{{ l.url }}" style="--c: {{ marca.cor }}">
@@ -118,6 +138,26 @@ permalink: "{{ marca.url }}"
 </section>
 
 
+{% if marca.catalogos %}
+<section class="secao" id="catalogos">
+  <div class="envolve">
+    <p class="sobretitulo">Catálogos {{ marca.nomeCurto }}</p>
+    <h2>Conhece a gama em detalhe</h2>
+    <div class="grelha grelha--ferramentas">
+      {% for cat in marca.catalogos %}
+      <article class="ferramenta-cartao">
+        <svg class="ferramenta-cartao__icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 10.5h6"/></svg>
+        <h3>{{ cat.titulo }}</h3>
+        <p>{{ cat.descricao }}</p>
+        <p class="pequeno">PDF · {{ cat.paginas }} páginas · {{ cat.tamanho }}{% if cat.idioma %} · {{ cat.idioma }}{% endif %}</p>
+        <div class="botoes"><a class="botao botao--contorno-escuro" href="{{ cat.ficheiro }}" target="_blank" rel="noopener">Ver catálogo</a><a class="ligacao" href="{{ cat.ficheiro }}" download>Descarregar</a></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% if marca.ferramentasDigitais %}
 <section class="secao secao--bege" id="ferramentas">
   <div class="envolve">
@@ -127,6 +167,7 @@ permalink: "{{ marca.url }}"
     <div class="grelha grelha--ferramentas">
       {% for f in marca.ferramentasDigitais %}
       <article class="ferramenta-cartao">
+        {{ iconeFerramenta(f.icone) }}
         <h3>{{ f.titulo }}</h3>
         <p>{{ f.descricao }}</p>
         <a class="botao botao--contorno-escuro" href="{{ f.url }}" target="_blank" rel="noopener">Abrir ferramenta ↗</a>
