@@ -78,9 +78,9 @@ eleventyExcludeFromCollections: true
 <section class="secao secao--clara" id="campanhas">
   <div class="envolve">
     <div class="secao__topo"><div><p class="num">02</p><p class="sobretitulo">Campanhas</p><h2>Reservado aos clientes SALE.ON</h2></div></div>
-    <div class="videos">
+    <div class="campanhas-membro">
       {% for c in membros.campanhas %}
-      <article class="video"><div class="video__corpo"><p class="sobretitulo">{{ c.marca }}{% if c.ate %} · até {{ c.ate }}{% endif %}</p><h3>{{ c.titulo }}</h3><p>{{ c.texto }}</p>{% if c.ligacao %}<a class="ligacao" href="{{ c.ligacao }}">Ver os produtos</a>{% endif %}</div></article>
+      <article class="campanha-membro">{% if c.imagem %}<a class="campanha-membro__img" href="{{ c.ligacao or c.imagem }}"><img src="{{ c.imagem }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" width="1558" height="570" loading="lazy"></a>{% endif %}<div class="video__corpo"><p class="sobretitulo">{{ c.marca }}{% if c.ate %} · até {{ c.ate }}{% endif %}</p><h3>{{ c.titulo }}</h3><p>{{ c.texto }}</p><p class="campanha-membro__acoes">{% if c.ligacao %}<a class="ligacao" href="{{ c.ligacao }}">Ver os produtos</a>{% endif %}{% if c.descarregar %}<a class="ligacao" href="{{ c.descarregar }}" download>Descarregar imagem</a>{% endif %}</p></div></article>
       {% endfor %}
     </div>
   </div>

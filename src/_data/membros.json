@@ -1,21 +1,35 @@
 {
- "_nota": "Conteúdo da área de membro. Campanhas e materiais marcados com exemplo=true são exemplos para a demonstração.",
+ "_nota": "Conteúdo da área de membro. Campanhas com popup=true aparecem também no pop-up da página inicial. Materiais marcados com exemplo=true são exemplos.",
  "campanhas": [
   {
-   "titulo": "Campanha de exemplo: cor de inverno",
-   "marca": "O&M",
-   "texto": "Exemplo de campanha. Aqui entra a descrição, as condições e as datas.",
-   "ate": "2026-12-31",
-   "ligacao": "/marcas/original-mineral/cor-color/",
-   "exemplo": true
+   "titulo": "Cabelo fino? Volume total!",
+   "marca": "GLYNT",
+   "texto": "VOLUME Energy Spray: volume para cabelo fino, com bambu e queratina, e efeito de longa duração.",
+   "imagem": "/assets/img/campanhas/glynt-campanha-volume-pt.webp",
+   "descarregar": "/assets/img/campanhas/glynt-campanha-volume-pt.jpg",
+   "alt": "Campanha GLYNT VOLUME Energy Spray: Cabelo fino? Volume total! Efeito de longa duração.",
+   "ligacao": "/marcas/glynt/volume/",
+   "popup": true
   },
   {
-   "titulo": "Campanha de exemplo: MANGALA",
+   "titulo": "O teu look. A tua fixação.",
    "marca": "GLYNT",
-   "texto": "Exemplo de campanha. Aqui entra a descrição, as condições e as datas.",
-   "ate": "2026-12-31",
-   "ligacao": "/marcas/glynt/mangala/",
-   "exemplo": true
+   "texto": "Quatro sprays de acabamento, de flexível a extra forte: MERAK, VENTO, MISTRAL e SCIROCCO.",
+   "imagem": "/assets/img/campanhas/glynt-campanha-sprays-pt.webp",
+   "descarregar": "/assets/img/campanhas/glynt-campanha-sprays-pt.jpg",
+   "alt": "Campanha GLYNT SPRAYS: O teu look. A tua fixação. De flexível a extra forte.",
+   "ligacao": "/marcas/glynt/sprays/",
+   "popup": true
+  },
+  {
+   "titulo": "Mate ou brilhante? Tu decides!",
+   "marca": "GLYNT",
+   "texto": "Seis produtos de styling para todos os acabamentos: PEARL, SPIDER, GRACE, STEELER, JELLY e MAT.",
+   "imagem": "/assets/img/campanhas/glynt-campanha-styling-pt.webp",
+   "descarregar": "/assets/img/campanhas/glynt-campanha-styling-pt.jpg",
+   "alt": "Campanha GLYNT STYLE EFFECT: Mate ou brilhante? Tu decides! Styling para cada look.",
+   "ligacao": "/marcas/glynt/style-effect/",
+   "popup": true
   }
  ],
  "materiais": [

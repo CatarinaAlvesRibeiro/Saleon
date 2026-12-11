@@ -19,6 +19,25 @@ permalink: /
 </script>
 {% endblock %}
 {% block conteudo %}
+{% set campanhasPopup = membros.campanhas | selectattr("popup") %}
+{% if campanhasPopup.length %}
+<div class="popup-campanha" data-popup-campanha data-chave="{% for c in campanhasPopup %}{{ c.titulo | slugify }}{% endfor %}" hidden>
+  <div class="popup-campanha__fundo" data-fechar></div>
+  <div class="popup-campanha__caixa" role="dialog" aria-modal="true" aria-label="Campanhas GLYNT">
+    <button type="button" class="popup-campanha__fechar" data-fechar aria-label="Fechar">&times;</button>
+    <div class="popup-campanha__slides">
+      {% for c in campanhasPopup %}
+      <a class="popup-campanha__slide{% if loop.first %} ativo{% endif %}" href="{{ c.ligacao }}" data-slide><img src="{{ c.imagem }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" width="1558" height="570"{% if not loop.first %} loading="lazy"{% endif %}></a>
+      {% endfor %}
+    </div>
+    <div class="popup-campanha__rodape">
+      <div class="popup-campanha__pontos">{% for c in campanhasPopup %}<button type="button" data-ponto="{{ loop.index0 }}" aria-label="Campanha {{ loop.index }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>
+      <a class="botao botao--mini" href="{{ campanhasPopup[0].ligacao }}" data-popup-ligacao>Ver os produtos</a>
+    </div>
+  </div>
+</div>
+{% endif %}
+
 {% set glynt = catalogo.marcas | marcaPorSlug("glynt") %}
 {% set om = catalogo.marcas | marcaPorSlug("original-mineral") %}
 {% set cal = catalogo.marcas | marcaPorSlug("calecim") %}
