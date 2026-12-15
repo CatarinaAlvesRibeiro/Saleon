@@ -9,7 +9,7 @@
 /graham-hill           /marcas/graham-hill/        301
 /grahamhill            /marcas/graham-hill/        301
 /calecim               /marcas/calecim/            301
-/pahi                  /marcas/pahi/               301
+/pahi                  /marcas/takumi-pahi/        301
 /comfortel             /marcas/                    301
 /acessorios            /marcas/                    301
 /produtos              /marcas/                    301
@@ -29,3 +29,24 @@
 
 /marcas/original-mineral/color-talent/   /marcas/original-mineral/   302
 /marcas/glynt/shadows/shadows-brilliant-eyes-oxydant/   /marcas/glynt/shadows/   301
+
+/takumi  /marcas/takumi-pahi/  301
+/marcas/pahi  /marcas/takumi-pahi/  301
+/marcas/pahi/  /marcas/takumi-pahi/  301
+/marcas/takumi  /marcas/takumi-pahi/  301
+/marcas/takumi/  /marcas/takumi-pahi/  301
+/marcas/pahi/vita-head-spa/*  /marcas/takumi-pahi/pahi-vita-head-spa/:splat  301
+/marcas/pahi/cadeiras-de-corte/*  /marcas/takumi-pahi/pahi-cadeiras-de-corte/:splat  301
+/marcas/pahi/lavatorios/*  /marcas/takumi-pahi/pahi-lavatorios/:splat  301
+/marcas/pahi/toucadores/*  /marcas/takumi-pahi/pahi-toucadores/:splat  301
+/marcas/pahi/rececoes/*  /marcas/takumi-pahi/pahi-rececoes/:splat  301
+/marcas/pahi/sala-de-espera/*  /marcas/takumi-pahi/pahi-sala-de-espera/:splat  301
+/marcas/pahi/manicure-pedicure/*  /marcas/takumi-pahi/pahi-manicure-pedicure/:splat  301
+/marcas/pahi/acessorios/*  /marcas/takumi-pahi/pahi-acessorios/:splat  301
+/marcas/takumi/cadeiras-de-styling/*  /marcas/takumi-pahi/takumi-cadeiras-de-styling/:splat  301
+/marcas/takumi/sofas-de-espera/*  /marcas/takumi-pahi/takumi-sofas-de-espera/:splat  301
+/marcas/takumi/lavatorios/*  /marcas/takumi-pahi/takumi-lavatorios/:splat  301
+/marcas/takumi/toucadores/*  /marcas/takumi-pahi/takumi-toucadores/:splat  301
+/marcas/takumi/mobiliario-de-apoio/*  /marcas/takumi-pahi/takumi-mobiliario-de-apoio/:splat  301
+/marcas/takumi/acessorios/*  /marcas/takumi-pahi/takumi-acessorios/:splat  301
+/marcas/takumi/bases/*  /marcas/takumi-pahi/takumi-bases/:splat  301

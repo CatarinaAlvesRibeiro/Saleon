@@ -153,9 +153,9 @@
       "glynt/ferramentas",
       "original-mineral/acessorios",
       "graham-hill/acessorios",
-      "pahi/acessorios",
-      "takumi/acessorios",
-      "takumi/bases"
+      "takumi-pahi/pahi-acessorios",
+      "takumi-pahi/takumi-acessorios",
+      "takumi-pahi/takumi-bases"
     ],
     "montra": [
       "original-mineral/acessorios/tint-bowl-large",
@@ -169,18 +169,18 @@
     "pergunta": "Cadeiras, lavatórios, toucadores e receções",
     "descricao": "Mobiliário PAHI e TAKUMI para montar ou renovar o salão, com orçamento à medida.",
     "linhas": [
-      "pahi/vita-head-spa",
-      "pahi/cadeiras-de-corte",
-      "pahi/lavatorios",
-      "pahi/toucadores",
-      "pahi/rececoes",
-      "pahi/sala-de-espera",
-      "pahi/manicure-pedicure",
-      "takumi/cadeiras-de-styling",
-      "takumi/sofas-de-espera",
-      "takumi/lavatorios",
-      "takumi/toucadores",
-      "takumi/mobiliario-de-apoio"
+      "takumi-pahi/pahi-vita-head-spa",
+      "takumi-pahi/pahi-cadeiras-de-corte",
+      "takumi-pahi/pahi-lavatorios",
+      "takumi-pahi/pahi-toucadores",
+      "takumi-pahi/pahi-rececoes",
+      "takumi-pahi/pahi-sala-de-espera",
+      "takumi-pahi/pahi-manicure-pedicure",
+      "takumi-pahi/takumi-cadeiras-de-styling",
+      "takumi-pahi/takumi-sofas-de-espera",
+      "takumi-pahi/takumi-lavatorios",
+      "takumi-pahi/takumi-toucadores",
+      "takumi-pahi/takumi-mobiliario-de-apoio"
     ],
     "montra": []
   }
