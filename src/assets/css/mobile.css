@@ -1,0 +1,41 @@
+/* Só telemóvel: este ficheiro é carregado com media="(max-width: 760px)", por isso não toca no computador. */
+
+/* 1. Barra de navegação em baixo */
+.tabs-mobile { display: grid !important; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; grid-template-columns: repeat(5, 1fr); padding: 8px 6px calc(8px + env(safe-area-inset-bottom)); background: rgba(28,26,31,.95); border-top: 1px solid rgba(250,248,245,.12); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.tabs-mobile a { display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 48px; justify-content: center; font: 600 11px/1.1 "Arimo", Arial, sans-serif; color: #FAF8F5; opacity: .72; text-decoration: none; }
+.tabs-mobile a.ativo { opacity: 1; color: #E8A48F; }
+.tabs-mobile svg { width: 23px; height: 23px; }
+.tabs-mobile__cliente span { width: 44px; height: 30px; border-radius: 999px; display: grid; place-items: center; background: #A8432C; color: #fff; }
+.tabs-mobile__cliente span svg { width: 19px; height: 19px; }
+.tabs-mobile a.tabs-mobile__cliente { opacity: 1; }
+body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+body.pg-capa .tabs-mobile { display: none !important; }   /* a home tem a sua barra */
+body.pg-capa { padding-bottom: 0; }
+
+/* 2. Sem botões a flutuar por cima do conteúdo */
+.ajuda__botao, .whatsapp { display: none !important; }
+.ajuda { bottom: calc(80px + env(safe-area-inset-bottom)) !important; }
+.topo__wa { display: grid !important; place-items: center; width: 42px; height: 42px; margin-left: auto; margin-right: 8px; border-radius: 50%; border: 1px solid var(--linha, #E3DCD2); color: inherit; }
+.topo__wa svg { width: 20px; height: 20px; }
+.rodape__ajuda-mobile { display: flex !important; gap: 10px; flex-wrap: wrap; margin-bottom: 28px; }
+.rodape__ajuda-mobile button, .rodape__ajuda-mobile a { flex: 1; min-height: 48px; display: grid; place-items: center; padding: 10px 14px; border-radius: 14px; border: 1px solid rgba(255,255,255,.3); background: transparent; color: inherit; font: 600 14px/1.2 "Arimo", Arial, sans-serif; text-decoration: none; cursor: pointer; }
+
+/* 3. Páginas mais curtas: grelhas em duas colunas, sem descrições longas */
+.grelha--linhas, .grelha--produtos, .grelha--loja, .grelha--grupos { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+.grelha--produtos { margin-top: 20px; }
+.cartao__corpo { padding: 10px 12px 14px; gap: 4px; }
+.cartao__nome { font-size: 14px; }
+.cartao__desc, .linha-cartao__sub { display: none; }
+.cartao__tam { font-size: 12.5px; }
+.linha-cartao { padding: 14px !important; gap: 4px !important; }
+.linha-cartao__nome { font-size: 15px !important; }
+.loja-item__corpo { padding: 12px; gap: 6px; }
+.loja-item__corpo h3 { font-size: 14.5px; }
+.loja-item__corpo p { font-size: 13px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.loja-item .preco { font-size: 1.15rem; }
+.loja-item .botao { align-self: stretch; text-align: center; padding: 11px 10px; font-size: 13px; }
+.mais-escondido { display: none !important; }
+.ver-mais-mobile { grid-column: 1 / -1; min-height: 48px; margin-top: 4px; border-radius: 14px; border: 1px solid var(--tinta, #1C1A1F); background: transparent; color: var(--tinta, #1C1A1F); font: 700 13px/1 "Arimo", Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
+
+/* 4. Logótipo da marca mais contido no topo da página */
+.abertura__logo { max-height: 64px; width: auto; max-width: 75%; }

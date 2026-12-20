@@ -98,6 +98,23 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("produtoPorUrl", (lista, url) => lista.find((x) => x.produto.url === url));
   eleventyConfig.addFilter("marcaPorSlug", (marcas, slug) => marcas.find((m) => m.slug === slug));
   eleventyConfig.addFilter("primeiraLetra", (s) => String(s || "").trim().charAt(0));
+  // Telemóvel: imagens mais leves. Junta srcset às <img> que têm versões reduzidas (scripts/variantes.mjs).
+  // sizes termina em 9999px, por isso no computador o browser escolhe sempre o ficheiro original.
+  const imagensMobile = (() => { try { return JSON.parse(fs.readFileSync("src/_data/imagensMobile.json", "utf8")); } catch { return {}; } })();
+  eleventyConfig.addTransform("srcsetMobile", function (conteudo) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return conteudo;
+    return conteudo.replace(/<img\b[^>]*>/g, (tag) => {
+      if (/\ssrcset=/.test(tag)) return tag;
+      const m = tag.match(/\ssrc="(\/assets\/img\/[^"?]+)(\?[^"]*)?"/);
+      if (!m) return tag;
+      const info = imagensMobile[m[1]];
+      if (!info) return tag;
+      const base = m[1].replace(/\.(webp|jpe?g|png)$/i, "");
+      const lista = info.v.map((w) => `${base}-m${w}.webp${m[2] || ""} ${w}w`).concat(`${m[1]}${m[2] || ""} ${info.w}w`).join(", ");
+      const pequeno = /class="[^"]*(cartao|loja-item|grupo-cartao|marca__foto|b-marca|hm-marca|hm-cat|campanha)/.test(tag) ? "50vw" : "100vw";
+      return tag.replace(/<img\b/, `<img srcset="${lista}" sizes="(max-width: 760px) ${pequeno}, 9999px"`);
+    });
+  });
   eleventyConfig.addGlobalData("versao", () => Date.now().toString(36));
   eleventyConfig.addGlobalData("ano", () => new Date().getFullYear());
   eleventyConfig.addGlobalData("dataBuild", () => new Date().toISOString().slice(0, 10));

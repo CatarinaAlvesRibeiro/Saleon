@@ -4,7 +4,8 @@
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
-    "imagens": "node scripts/imagens.mjs"
+    "imagens": "node scripts/imagens.mjs",
+    "variantes": "node scripts/variantes.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.0.0",
