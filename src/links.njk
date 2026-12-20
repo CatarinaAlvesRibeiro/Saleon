@@ -20,64 +20,10 @@ eleventyExcludeFromCollections: true
 <meta name="theme-color" content="#1C1A1F">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-@font-face { font-family: "Arimo"; src: url(/assets/fonts/arimo-latin-wght-normal.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
-@font-face { font-family: "Cormorant"; src: url(/assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
-:root { --tinta: #1C1A1F; --papel: #FAF8F5; --areia: #F1ECE5; --cobre: #A8432C; --cobre-claro: #E8A48F; --raio: 22px; }
-* { box-sizing: border-box; }
-html, body { margin: 0; }
-body { font-family: "Arimo", Arial, sans-serif; color: var(--papel); background: var(--tinta); -webkit-font-smoothing: antialiased; min-height: 100vh; }
-a { color: inherit; text-decoration: none; }
-.fundo { position: fixed; inset: 0; z-index: -1; background: url("{{ 'equipa-mobile' | foto }}") center top / cover no-repeat; filter: blur(18px) brightness(.45) saturate(1.1); transform: scale(1.1); }
-.pagina { max-width: 520px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top)) 18px calc(40px + env(safe-area-inset-bottom)); }
-.topo { text-align: center; padding: 6px 0 22px; }
-.topo__logo { width: 150px; height: auto; display: block; margin: 0 auto 14px; }
-.topo h1 { font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 500; font-size: 26px; line-height: 1.2; margin: 0 0 6px; color: var(--cobre-claro); }
-.topo p { margin: 0; font-size: 14.5px; line-height: 1.5; color: rgba(250,248,245,.82); }
-.redes { display: flex; justify-content: center; gap: 12px; margin-top: 16px; }
-.redes a { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.22); }
-.redes svg { width: 21px; height: 21px; }
-.botao { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 18px; margin: 0 0 12px; border-radius: var(--raio); background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.2); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-weight: 600; font-size: 16px; transition: transform .15s ease, background .15s ease; }
-.botao:active { transform: scale(.98); }
-.botao:hover { background: rgba(250,248,245,.18); }
-.botao__icone { flex: 0 0 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(250,248,245,.14); }
-.botao__icone svg { width: 20px; height: 20px; }
-.botao__texto { flex: 1; }
-.botao__texto small { display: block; font-weight: 400; font-size: 13px; opacity: .78; margin-top: 2px; }
-.botao__seta { opacity: .6; font-size: 20px; }
-.botao--destaque { background: var(--cobre); border-color: var(--cobre); }
-.botao--destaque:hover { background: #95391f; }
-.botao--destaque .botao__icone { background: rgba(255,255,255,.18); }
-.botao--claro { background: var(--papel); color: var(--tinta); border-color: var(--papel); }
-.botao--claro .botao__icone { background: var(--areia); }
-.titulo { font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; text-align: center; margin: 30px 0 14px; color: var(--cobre-claro); font-weight: 700; }
-.campanhas { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -18px 12px; padding: 0 18px 6px; scrollbar-width: none; }
-.campanhas::-webkit-scrollbar { display: none; }
-.campanhas a { flex: 0 0 88%; scroll-snap-align: center; border-radius: var(--raio); overflow: hidden; background: #000; }
-.campanhas img { display: block; width: 100%; height: auto; aspect-ratio: 1558/570; object-fit: cover; }
-.dica { text-align: center; font-size: 12.5px; opacity: .65; margin: 0 0 4px; }
-.marcas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.marca { position: relative; aspect-ratio: 1; border-radius: var(--raio); overflow: hidden; background: #2a2730; }
-.marca img.marca__foto { width: 100%; height: 100%; object-fit: cover; display: block; }
-.marca::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.7)); }
-.marca__logo { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 1; height: 30px; display: flex; align-items: flex-end; }
-.marca__logo img { max-height: 24px; max-width: 72%; width: auto; }
-.marca__logo span { font-weight: 700; letter-spacing: .08em; font-size: 14px; }
-.marca--larga { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
-.formacoes { list-style: none; margin: 0 0 12px; padding: 0; border-radius: var(--raio); background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.2); overflow: hidden; }
-.formacoes li a { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid rgba(250,248,245,.14); }
-.formacoes li:last-child a { border-bottom: 0; }
-.formacoes__data { flex: 0 0 58px; text-align: center; font-weight: 700; font-size: 14px; color: var(--cobre-claro); text-transform: uppercase; }
-.formacoes__nome { flex: 1; font-size: 15px; line-height: 1.3; }
-.formacoes__nome small { display: block; opacity: .7; font-size: 12.5px; }
-.formacoes__ir { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 7px 10px; border-radius: 999px; background: var(--papel); color: var(--tinta); }
-.rodape { text-align: center; margin-top: 34px; font-size: 12.5px; line-height: 1.6; opacity: .7; }
-.rodape a { text-decoration: underline; }
-@media (prefers-reduced-motion: reduce) { .botao { transition: none; } }
-</style>
+<link rel="stylesheet" href="/assets/css/app.css?v={{ versao }}">
 </head>
 <body>
-<div class="fundo" aria-hidden="true"></div>
+<div class="fundo" aria-hidden="true" style="--fundo-img: url('{{ 'equipa-mobile' | foto }}')"></div>
 <main class="pagina">
 
   <header class="topo">

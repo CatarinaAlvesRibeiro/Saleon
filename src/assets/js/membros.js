@@ -111,7 +111,7 @@
     for (const x of itens) for (const u of (sugestoes[x.u] || [])) if (!na.has(u)) urls.add(u);
     const rec = [...urls].map((u) => produtos.find((p) => p.u === u)).filter(Boolean);
     $("[data-recomenda]").hidden = rec.length === 0;
-    $("[data-recomenda-lista]").innerHTML = rec.slice(0, 4).map((p) => linha(p, `<button type="button" class="botao botao--pequeno" data-juntar="${p.u}">Juntar</button>`)).join("");
+    $("[data-recomenda-lista]").innerHTML = rec.slice(0, 4).map((p) => linha(p, `<button type="button" class="juntar" data-juntar="${p.u}">Juntar</button>`)).join("");
   };
   const alertas = () => {
     const a = [];
@@ -126,7 +126,7 @@
   });
   let espera; $("[data-procura]").addEventListener("input", (e) => { clearTimeout(espera); espera = setTimeout(() => {
     const q = norm(e.target.value).split(/\s+/).filter((w) => w.length > 1);
-    $("[data-resultados]").innerHTML = q.length ? produtos.filter((p) => q.every((w) => norm(p.n + " " + p.m + " " + p.l).includes(w))).slice(0, 6).map((p) => linha(p, `<button type="button" class="botao botao--pequeno" data-juntar="${p.u}">Juntar</button>`)).join("") || `<li class="lista-vazia">Sem resultados.</li>` : "";
+    $("[data-resultados]").innerHTML = q.length ? produtos.filter((p) => q.every((w) => norm(p.n + " " + p.m + " " + p.l).includes(w))).slice(0, 6).map((p) => linha(p, `<button type="button" class="juntar" data-juntar="${p.u}">Juntar</button>`)).join("") || `<li class="vazio">Sem resultados.</li>` : "";
   }, 180); });
   $("[data-encomenda]").addEventListener("submit", (e) => {
     e.preventDefault(); const f = e.target;

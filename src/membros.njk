@@ -2,116 +2,172 @@
 permalink: /membros/
 eleventyExcludeFromCollections: true
 ---
-{% extends "base.njk" %}
-{% set titulo %}Área de membro | SALE.ON{% endset %}
-{% set descricao %}Área reservada aos salões e barbearias clientes da SALE.ON.{% endset %}
-{% block classe %}pg-membros{% endblock %}
-{% block schema %}<meta name="robots" content="noindex, nofollow">{% endblock %}
-{% block conteudo %}
+{#- Área de cliente em formato "app", no mesmo estilo da página de links. Os atributos data-* são usados por membros.js. -#}
+{%- set wa = "https://wa.me/" + site.whatsapp + "?text=" + ("Olá SALE.ON, escrevo da área de cliente." | urlencode) -%}
+{%- set proximas = calendarioFormacoes.grupos | datasFormacoes(3) -%}
+{%- macro icone(nome) -%}
+{%- if nome == "lista" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg>
+{%- elif nome == "campanha" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1Z"/><path d="M17 9a4 4 0 0 1 0 6M19.5 6.5a8 8 0 0 1 0 11"/></svg>
+{%- elif nome == "formacao" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>
+{%- elif nome == "tutorial" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/></svg>
+{%- elif nome == "material" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+{%- elif nome == "fatura" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6"/></svg>
+{%- elif nome == "whatsapp" -%}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12Z"/></svg>
+{%- endif -%}
+{%- endmacro -%}
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Área de cliente | SALE.ON</title>
+<meta name="description" content="Área reservada aos salões e barbearias clientes da SALE.ON.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1C1A1F">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/app.css?v={{ versao }}">
+</head>
+<body class="app-membro">
+<div class="fundo" aria-hidden="true" style="--fundo-img: url('{{ 'equipa-mobile' | foto }}')"></div>
+<main class="pagina">
 
-<section class="secao membro-entrada" data-entrada>
-  <div class="envolve porta__grelha">
-    <div>
-      <p class="sobretitulo">Área de membro</p>
-      <h1>Entra na tua área SALE.ON.</h1>
-      <p class="lead">Campanhas, tutoriais, materiais e encomendas, reservados aos salões clientes.</p>
-      <p>Ainda não tens acesso? <a href="/area-cliente/#acesso">Pede acesso</a>.</p>
-    </div>
-    <form class="formulario" data-pedir-link>
-      <label>Email<input type="email" name="email" required autocomplete="email" placeholder="o-teu-email@salao.pt"></label>
+  {# ---------- Entrar ---------- #}
+  <section data-entrada>
+    <header class="topo">
+      <a href="/links/"><img class="topo__logo" src="{{ 'saleon-branco' | logo }}" alt="SALE.ON" width="150" height="40"></a>
+      <h1>Área de cliente</h1>
+      <p>Encomendas, campanhas, formações e materiais do teu salão, num só sítio.</p>
+    </header>
+
+    <form class="cartao formulario-app" data-pedir-link>
+      <label>Email<input type="email" name="email" required autocomplete="email" inputmode="email" placeholder="o-teu-email@salao.pt"></label>
       <label>Código de acesso<input name="codigo" autocomplete="one-time-code" placeholder="XXXX-XXXX" autocapitalize="characters" spellcheck="false"></label>
-      <button class="botao" type="submit">Entrar</button>
-      <p class="pequeno">O código de acesso é enviado pela SALE.ON quando o teu acesso é aprovado. Sem código? Deixa o campo em branco e enviamos-te um link de entrada por email.</p>
+      <button class="botao-cheio" type="submit">Entrar</button>
+      <p class="nota">Sem código? Deixa o campo em branco e enviamos-te um link de entrada por email.</p>
+      <p class="aviso" data-pedir-link-estado hidden></p>
+      <p class="aviso" data-sessao-invalida hidden>A tua sessão terminou. Entra outra vez.</p>
     </form>
-    <p class="pequeno" data-pedir-link-estado hidden></p>
-    <p class="pequeno" data-sessao-invalida hidden>A tua sessão expirou ou foi terminada. Entra outra vez acima.</p>
-  </div>
-</section>
 
-<div data-area hidden>
-<section class="heroi heroi--linha membro-topo">
-  <div class="envolve">
-    <p class="sobretitulo">Área de membro</p>
-    <h1>Olá, <span data-salao></span>.</h1>
-    <p class="heroi__lead">O que precisas hoje?</p>
-    <nav class="membro-nav" aria-label="Área de membro">
-      <a href="#lista">A minha lista</a><a href="#campanhas">Campanhas</a><a href="#tutoriais">Tutoriais</a><a href="#materiais">Materiais</a><a href="#historico">Encomendas</a>
-      <button type="button" class="ligacao" data-sair>Sair</button>
+    <a class="botao" href="/area-cliente/#acesso">
+      <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="8" r="4"/><path d="M3 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg></span>
+      <span class="botao__texto">Ainda não és cliente?<small>Pede acesso profissional para o teu salão</small></span><span class="botao__seta">›</span>
+    </a>
+    <a class="botao" href="{{ wa }}">
+      <span class="botao__icone">{{ icone("whatsapp") }}</span>
+      <span class="botao__texto">Precisas de ajuda para entrar?<small>Fala connosco no WhatsApp</small></span><span class="botao__seta">›</span>
+    </a>
+  </section>
+
+  {# ---------- Área ---------- #}
+  <div data-area hidden>
+    <header class="barra">
+      <a href="/links/"><img src="{{ 'saleon-branco' | logo }}" alt="SALE.ON" width="96" height="26"></a>
+      <button type="button" class="barra__sair" data-sair>Sair</button>
+    </header>
+
+    <div class="ola">
+      <p class="ola__sobre">Área de cliente</p>
+      <h1>Olá, <span data-salao></span>.</h1>
+      <p class="ola__sub">O que precisas hoje?</p>
+    </div>
+
+    <div class="alerta" data-alertas hidden><ul data-alertas-lista></ul></div>
+
+    <nav class="atalhos" aria-label="Atalhos">
+      <a href="#lista"><span>{{ icone("lista") }}</span>Encomendar</a>
+      <a href="#campanhas"><span>{{ icone("campanha") }}</span>Campanhas</a>
+      <a href="#formacoes"><span>{{ icone("formacao") }}</span>Formações</a>
+      <a href="#tutoriais"><span>{{ icone("tutorial") }}</span>Tutoriais</a>
+      <a href="#materiais"><span>{{ icone("material") }}</span>Materiais</a>
+      <a href="#faturas"><span>{{ icone("fatura") }}</span>Faturas</a>
     </nav>
-  </div>
-</section>
 
-<section class="secao membro-alertas" data-alertas hidden>
-  <div class="envolve"><ul class="alertas" data-alertas-lista></ul></div>
-</section>
-
-<section class="secao" id="lista">
-  <div class="envolve">
-    <div class="secao__topo"><div><p class="num">01</p><p class="sobretitulo">A minha lista</p><h2>Regista o que precisas. Encomenda depois.</h2></div><p>Vai juntando produtos ao longo da semana. Quando a lista estiver pronta, envia a encomenda de uma vez.</p></div>
-    <div class="lista-grelha">
-      <div>
-        <label class="lista-procura"><span class="escondido">Procurar produto</span><input type="search" data-procura placeholder="Procurar produto para juntar à lista" autocomplete="off"></label>
-        <ul class="lista-resultados" data-resultados></ul>
-        <div data-recomenda hidden>
-          <p class="sobretitulo">Se encomendas isto, vais querer</p>
-          <ul class="lista-resultados" data-recomenda-lista></ul>
-        </div>
+    <section class="bloco" id="lista">
+      <h2 class="bloco__titulo"><span>{{ icone("lista") }}</span>A minha encomenda</h2>
+      <p class="bloco__texto">Junta produtos ao longo da semana e envia tudo de uma vez.</p>
+      <label class="procura"><span class="escondido">Procurar produto</span><input type="search" data-procura placeholder="Procurar produto…" autocomplete="off"></label>
+      <ul class="produtos" data-resultados></ul>
+      <div data-recomenda hidden>
+        <p class="bloco__sub">Quem encomenda isto, costuma juntar</p>
+        <ul class="produtos" data-recomenda-lista></ul>
       </div>
-      <div class="lista-caixa">
-        <h3>Lista de encomenda</h3>
-        <p class="lista-vazia" data-vazia>A lista está vazia. Procura um produto e junta-o.</p>
-        <ul class="lista-itens" data-itens></ul>
+      <div class="cesto">
+        <p class="bloco__sub">Lista de encomenda</p>
+        <p class="vazio" data-vazia>A lista está vazia. Procura um produto e junta-o.</p>
+        <ul class="produtos produtos--cesto" data-itens></ul>
         <form name="encomenda-membro" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-encomenda hidden>
           <input type="hidden" name="form-name" value="encomenda-membro">
           <p class="escondido"><label>Não preencher <input name="bot-field"></label></p>
           <input type="hidden" name="salao"><input type="hidden" name="email"><input type="hidden" name="lista">
-          <label>Nota para a SALE.ON (opcional)<textarea name="nota" rows="2"></textarea></label>
-          <button class="botao" type="submit">Enviar encomenda</button>
-          <p class="pequeno">A SALE.ON confirma a encomenda, os preços e a entrega por email.</p>
+          <label class="campo">Nota para a SALE.ON (opcional)<textarea name="nota" rows="2"></textarea></label>
+          <button class="botao-cheio" type="submit">Enviar encomenda</button>
+          <p class="nota">A SALE.ON confirma a encomenda, os preços e a entrega por email.</p>
         </form>
-        <p class="lista-ok" data-ok hidden>Encomenda enviada. Entramos em contacto para confirmar.</p>
+        <p class="aviso aviso--ok" data-ok hidden>Encomenda enviada. Entramos em contacto para confirmar.</p>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section class="secao secao--clara" id="campanhas">
-  <div class="envolve">
-    <div class="secao__topo"><div><p class="num">02</p><p class="sobretitulo">Campanhas</p><h2>Reservado aos clientes SALE.ON</h2></div></div>
-    <div class="campanhas-membro">
-      {% for c in membros.campanhas %}
-      <article class="campanha-membro">{% if c.imagem %}<a class="campanha-membro__img" href="{{ c.ligacao or c.imagem }}"><img src="{{ c.imagem }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" width="1558" height="570" loading="lazy"></a>{% endif %}<div class="video__corpo"><p class="sobretitulo">{{ c.marca }}{% if c.ate %} · até {{ c.ate }}{% endif %}</p><h3>{{ c.titulo }}</h3><p>{{ c.texto }}</p><p class="campanha-membro__acoes">{% if c.ligacao %}<a class="ligacao" href="{{ c.ligacao }}">Ver os produtos</a>{% endif %}{% if c.descarregar %}<a class="ligacao" href="{{ c.descarregar }}" download>Descarregar imagem</a>{% endif %}</p></div></article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+    <section class="bloco" id="campanhas">
+      <h2 class="bloco__titulo"><span>{{ icone("campanha") }}</span>Campanhas</h2>
+      <p class="bloco__texto">Reservadas aos clientes SALE.ON. Descarrega as imagens para as tuas redes e ecrãs.</p>
+      <div class="campanhas">
+        {% for c in membros.campanhas %}
+        <figure class="campanha">
+          <a href="{{ c.ligacao or c.imagem }}"><img src="{{ (c.cartao or c.imagem) }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" loading="lazy"></a>
+          <figcaption>
+            <p class="campanha__marca">{{ c.marca }}{% if c.ate %} · até {{ c.ate }}{% endif %}</p>
+            <strong>{{ c.tituloA or c.titulo }} {% if c.tituloB %}<em>{{ c.tituloB }}</em>{% endif %}</strong>
+            <span class="campanha__acoes">{% if c.ligacao %}<a href="{{ c.ligacao }}">Produtos</a>{% endif %}{% if c.descarregar %}<a href="{{ c.descarregar }}" download>Descarregar</a>{% endif %}</span>
+          </figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
 
-<section class="secao" id="tutoriais">
-  <div class="envolve">
-    <div class="secao__topo"><div><p class="num">03</p><p class="sobretitulo">Tutoriais</p><h2>Técnicas e aplicação dos produtos</h2></div><p><a href="/aprender/">Ver todos os tutoriais</a></p></div>
-    <div class="videos">
-      {% for v in videos.videos | limitar_lista(4) %}
-      <article class="video"><div class="video__capa video__capa--breve"><span>{% if v.youtube or v.vimeo %}Ver vídeo{% else %}Em breve{% endif %}</span></div><div class="video__corpo"><p class="sobretitulo">{{ v.marca }} · {{ v.tema }}</p><h3>{{ v.titulo }}</h3><p>{{ v.resumo }}</p></div></article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+    <section class="bloco" id="formacoes">
+      <h2 class="bloco__titulo"><span>{{ icone("formacao") }}</span>Próximas formações</h2>
+      <ul class="formacoes">
+        {% for d in proximas %}{% set rotulo = d.data + " · " + d.titulo + ((", " + d.local) if d.local else "") %}
+        <li><a href="/academy/?formacao={{ rotulo | urlencode }}#inscricao"><span class="formacoes__data">{{ d.data }}</span><span class="formacoes__nome">{{ d.titulo }}{% if d.local %}<small>{{ d.local }}</small>{% endif %}</span><span class="formacoes__ir">Inscrever</span></a></li>
+        {% endfor %}
+      </ul>
+      <a class="mais" href="/academy/">Ver o calendário completo ›</a>
+    </section>
 
-<section class="secao secao--clara" id="materiais">
-  <div class="envolve">
-    <div class="secao__topo"><div><p class="num">04</p><p class="sobretitulo">Materiais</p><h2>Para comunicares no teu salão</h2></div></div>
-    <ul class="materiais">
-      {% for x in membros.materiais %}<li><span class="materiais__tipo">{{ x.tipo }}</span><strong>{{ x.titulo }}</strong>{% if x.ficheiro %}<a class="ligacao" href="{{ x.ficheiro }}" download>Descarregar</a>{% else %}<span class="pequeno">Em breve</span>{% endif %}</li>{% endfor %}
-    </ul>
-  </div>
-</section>
+    <section class="bloco" id="tutoriais">
+      <h2 class="bloco__titulo"><span>{{ icone("tutorial") }}</span>Tutoriais</h2>
+      <ul class="linhas">
+        {% for v in videos.videos | limitar_lista(4) %}
+        <li><a href="{{ v.ligacao or '/aprender/' }}"><span class="linhas__tag">{{ v.marca }}</span><span class="linhas__nome">{{ v.titulo }}<small>{% if v.youtube or v.vimeo %}Ver vídeo{% else %}Em breve{% endif %}</small></span><span class="botao__seta">›</span></a></li>
+        {% endfor %}
+      </ul>
+      <a class="mais" href="/aprender/">Ver todos os tutoriais ›</a>
+    </section>
 
-<section class="secao" id="historico">
-  <div class="envolve">
-    <div class="secao__topo"><div><p class="num">05</p><p class="sobretitulo">Encomendas</p><h2>Histórico de encomendas</h2></div></div>
-    <div class="breve-caixa"><p class="sobretitulo">Brevemente disponível</p><p>Aqui vais poder ver as tuas encomendas e faturas, repetir uma encomenda e receber sugestões com base no que compras.</p></div>
+    <section class="bloco" id="materiais">
+      <h2 class="bloco__titulo"><span>{{ icone("material") }}</span>Materiais para o salão</h2>
+      <ul class="linhas">
+        {% for x in membros.materiais %}
+        <li>{% if x.ficheiro %}<a href="{{ x.ficheiro }}" download>{% else %}<div>{% endif %}<span class="linhas__tag">{{ x.tipo }}</span><span class="linhas__nome">{{ x.titulo }}<small>{% if x.ficheiro %}Descarregar{% else %}Em breve{% endif %}</small></span>{% if x.ficheiro %}<span class="botao__seta">↓</span></a>{% else %}</div>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="bloco" id="faturas">
+      <h2 class="bloco__titulo"><span>{{ icone("fatura") }}</span>Encomendas e faturas</h2>
+      <p class="bloco__texto">Brevemente vais poder ver aqui as tuas encomendas e faturas e repetir uma encomenda com um toque.</p>
+      <a class="botao" href="{{ wa }}">
+        <span class="botao__icone">{{ icone("whatsapp") }}</span>
+        <span class="botao__texto">Pedir uma fatura ou 2.ª via<small>Respondemos pelo WhatsApp</small></span><span class="botao__seta">›</span>
+      </a>
+    </section>
+
+    <footer class="rodape">
+      <p>Dúvidas? <a href="{{ wa }}">WhatsApp</a> · <a href="mailto:{{ site.emailGeral }}">{{ site.emailGeral }}</a><br><a href="/">Ir para o website</a></p>
+    </footer>
   </div>
-</section>
-</div>
+</main>
 <script src="/assets/js/membros.js?v={{ versao }}" defer></script>
-{% endblock %}
+</body>
+</html>
