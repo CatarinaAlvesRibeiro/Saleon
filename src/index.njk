@@ -19,6 +19,8 @@ permalink: /
 </script>
 {% endblock %}
 {% block conteudo %}
+<link rel="stylesheet" href="/assets/css/home-mobile.css?v={{ versao }}">
+{% include "home-mobile.njk" %}
 {% include "popup-campanhas.njk" %}
 
 {% set glynt = catalogo.marcas | marcaPorSlug("glynt") %}

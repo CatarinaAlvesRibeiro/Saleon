@@ -1,0 +1,88 @@
+{#- Home para telemóvel (formato app). Só aparece em ecrãs até 760px; no computador a home fica igual. Gerado a partir de /previa/mobile-b/. -#}
+{%- set wa = "https://wa.me/" + site.whatsapp + "?text=" + ("Olá SALE.ON!" | urlencode) -%}
+{%- set campanhas = membros.campanhas | selectattr("popup") -%}
+{%- set proximas = calendarioFormacoes.grupos | datasFormacoes(3) -%}
+<div class="hm">
+
+<div class="hm-fundo" aria-hidden="true" style="--fundo-img: url('{{ 'equipa-mobile' | foto }}')"></div>
+
+<header class="hm-topo">
+  <a href="/"><img src="{{ 'saleon-branco' | logo }}" alt="SALE.ON" width="92" height="25"></a>
+  <div class="hm-topo__acoes">
+    <a href="/pesquisa/" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></a>
+    <a href="{{ wa }}" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12Z"/></svg></a>
+  </div>
+</header>
+
+<main class="hm-pagina">
+  <section class="hm-heroi">
+    <img src="{{ 'equipa-mobile' | foto }}" alt="Ricardo Ferreira e Francisco Vieira, fundadores da SALE.ON" fetchpriority="high">
+    <div class="hm-heroi__texto">
+      <p class="hm-heroi__sobre">Distribuidor exclusivo em Portugal</p>
+      <h1>Marcas profissionais <em>para o teu salão</em></h1>
+      <div class="hm-heroi__botoes"><a href="/marcas/">Ver marcas</a><a href="/academy/">Formações</a></div>
+    </div>
+  </section>
+
+  <section class="hm-secao">
+    <a class="hm-cliente" href="/membros/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      <span><strong>Área de cliente</strong><small>Encomendas, campanhas e materiais do teu salão</small></span>
+    </a>
+  </section>
+
+  <section class="hm-secao">
+    <div class="hm-secao__topo"><h2>Marcas</h2><a href="/marcas/">Ver todas</a></div>
+    <div class="hm-rolo">
+      {% for b in catalogo.marcas %}{% set fm = ("universo-" + b.slug) | foto or (b.slug | foto) %}{% set lg = (b.slug + "-branco") | logo %}
+      <a class="hm-marca" href="{{ b.url }}">{% if fm %}<img src="{{ fm }}" alt="" loading="lazy">{% endif %}<span>{% if lg %}<img src="{{ lg }}" alt="{{ b.nome }}">{% else %}{{ b.nomeCurto }}{% endif %}</span></a>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% if campanhas.length %}
+  <section class="hm-secao">
+    <div class="hm-secao__topo"><h2>Campanhas</h2></div>
+    <div class="hm-rolo">
+      {% for c in campanhas %}
+      <a class="hm-campanha" href="{{ c.ligacao }}"><img src="{{ c.cartao or c.imagem }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" loading="lazy"><div><p>{{ c.marca }}</p><strong>{{ c.tituloA or c.titulo }} {% if c.tituloB %}<em>{{ c.tituloB }}</em>{% endif %}</strong></div></a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="hm-secao">
+    <div class="hm-secao__topo"><h2>O que procuras?</h2><a href="/categorias/">Todas</a></div>
+    <div class="hm-cats">
+      {% for c in catalogo.categorias | limitar_lista(8) %}{% set fc = ("categoria-" + c.slug) | foto %}
+      <a class="hm-cat" href="{{ c.url }}">{% if fc %}<img src="{{ fc }}" alt="" loading="lazy">{% endif %}<strong>{{ c.nome }}{% if c.total %}<small>{{ c.total }} produtos</small>{% endif %}</strong></a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="hm-secao">
+    <div class="hm-secao__topo"><h2>Próximas formações</h2><a href="/academy/">Calendário</a></div>
+    <ul class="hm-formacoes">
+      {% for d in proximas %}{% set rotulo = d.data + " · " + d.titulo + ((", " + d.local) if d.local else "") %}
+      <li><a href="/academy/?formacao={{ rotulo | urlencode }}#inscricao"><span class="hm-formacoes__data">{{ d.data }}</span><span class="hm-formacoes__nome">{{ d.titulo }}{% if d.local %}<small>{{ d.local }}</small>{% endif %}</span><span class="hm-formacoes__ir">Inscrever</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="hm-secao">
+    <a class="hm-botao" href="/loja/"><span class="hm-botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span><span class="hm-botao__texto">Loja online<small>CALECIM® e Graham Hill para o público</small></span><span class="hm-botao__seta">›</span></a>
+    <a class="hm-botao" href="/sobre/"><span class="hm-botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="hm-botao__texto">Sobre a SALE.ON<small>Quem somos e como trabalhamos</small></span><span class="hm-botao__seta">›</span></a>
+    <a class="hm-botao" href="/contacto/"><span class="hm-botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></span><span class="hm-botao__texto">Contacto<small>{{ site.emailGeral }}</small></span><span class="hm-botao__seta">›</span></a>
+  </section>
+
+  <footer class="hm-rodape"><p>SALE.ON · Carcavelos<br><a href="https://www.instagram.com/saleon.portugal/">@saleon.portugal</a> · <a href="https://www.instagram.com/saleon.academy/">@saleon.academy</a></p></footer>
+</main>
+
+<nav class="hm-tabs" aria-label="Navegação">
+  <a class="ativo" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 11 9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9Z"/></svg>Início</a>
+  <a href="/marcas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>Marcas</a>
+  <a class="hm-tabs__cliente" href="/membros/"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:19px;height:19px"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>Cliente</a>
+  <a href="/academy/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Academy</a>
+  <a href="/loja/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Loja</a>
+</nav>
+</div>
