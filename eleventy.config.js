@@ -58,6 +58,8 @@ export default function (eleventyConfig) {
     }
     return "";
   };
+  // Achata os grupos do calendário de formações e devolve as primeiras n datas.
+  eleventyConfig.addFilter("datasFormacoes", (grupos, n = 3) => (grupos || []).flatMap((g) => g.datas || []).slice(0, n));
   eleventyConfig.addFilter("logo", (nome) => procura("logos", nome, ["svg", "png", "webp"]));
   // Fotografias de ambiente: src/assets/img/fotos/<nome>.jpg|webp (ex.: inicio, glynt)
   eleventyConfig.addFilter("foto", (nome) => procura("fotos", nome, ["webp", "jpg", "jpeg", "avif", "png"]));

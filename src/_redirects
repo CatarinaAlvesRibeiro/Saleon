@@ -50,3 +50,6 @@
 /marcas/takumi/mobiliario-de-apoio/*  /marcas/takumi-pahi/takumi-mobiliario-de-apoio/:splat  301
 /marcas/takumi/acessorios/*  /marcas/takumi-pahi/takumi-acessorios/:splat  301
 /marcas/takumi/bases/*  /marcas/takumi-pahi/takumi-bases/:splat  301
+
+/bio  /links/  301
+/linktree  /links/  301

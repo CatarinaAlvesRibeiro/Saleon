@@ -7,10 +7,12 @@ User-agent: *
 Allow: /
 Disallow: /obrigado/
 Disallow: /membros/
+Disallow: /links/
 
 {% for bot in ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Applebot", "Applebot-Extended", "Amazonbot", "DuckAssistBot", "CCBot", "meta-externalagent"] %}User-agent: {{ bot }}
 {% endfor %}Allow: /
 Disallow: /obrigado/
 Disallow: /membros/
+Disallow: /links/
 
 Sitemap: {{ "/sitemap.xml" | absoluto(site.url) }}

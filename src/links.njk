@@ -1,0 +1,151 @@
+---
+permalink: /links/
+eleventyExcludeFromCollections: true
+---
+{#- Página de links para a bio do Instagram (e para o Linktree). Pensada para telemóvel. -#}
+{%- set wa = "https://wa.me/" + site.whatsapp + "?text=" + ("Olá SALE.ON, cheguei através do Instagram." | urlencode) -%}
+{%- set campanhas = membros.campanhas | selectattr("popup") -%}
+{%- set proximas = calendarioFormacoes.grupos | datasFormacoes(3) -%}
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SALE.ON | Links</title>
+<meta name="description" content="Acesso rápido à SALE.ON: área de cliente, campanhas, marcas, formações e contacto.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="SALE.ON | Links">
+<meta property="og:description" content="Área de cliente, campanhas, marcas, formações e contacto.">
+<meta property="og:image" content="{{ site.ogImage | absoluto(site.url) }}">
+<meta name="theme-color" content="#1C1A1F">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Arimo"; src: url(/assets/fonts/arimo-latin-wght-normal.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Cormorant"; src: url(/assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+:root { --tinta: #1C1A1F; --papel: #FAF8F5; --areia: #F1ECE5; --cobre: #A8432C; --cobre-claro: #E8A48F; --raio: 22px; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: "Arimo", Arial, sans-serif; color: var(--papel); background: var(--tinta); -webkit-font-smoothing: antialiased; min-height: 100vh; }
+a { color: inherit; text-decoration: none; }
+.fundo { position: fixed; inset: 0; z-index: -1; background: url("{{ 'equipa-mobile' | foto }}") center top / cover no-repeat; filter: blur(18px) brightness(.45) saturate(1.1); transform: scale(1.1); }
+.pagina { max-width: 520px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top)) 18px calc(40px + env(safe-area-inset-bottom)); }
+.topo { text-align: center; padding: 6px 0 22px; }
+.topo__logo { width: 150px; height: auto; display: block; margin: 0 auto 14px; }
+.topo h1 { font-family: "Cormorant", Georgia, serif; font-style: italic; font-weight: 500; font-size: 26px; line-height: 1.2; margin: 0 0 6px; color: var(--cobre-claro); }
+.topo p { margin: 0; font-size: 14.5px; line-height: 1.5; color: rgba(250,248,245,.82); }
+.redes { display: flex; justify-content: center; gap: 12px; margin-top: 16px; }
+.redes a { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.22); }
+.redes svg { width: 21px; height: 21px; }
+.botao { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 18px; margin: 0 0 12px; border-radius: var(--raio); background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.2); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-weight: 600; font-size: 16px; transition: transform .15s ease, background .15s ease; }
+.botao:active { transform: scale(.98); }
+.botao:hover { background: rgba(250,248,245,.18); }
+.botao__icone { flex: 0 0 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(250,248,245,.14); }
+.botao__icone svg { width: 20px; height: 20px; }
+.botao__texto { flex: 1; }
+.botao__texto small { display: block; font-weight: 400; font-size: 13px; opacity: .78; margin-top: 2px; }
+.botao__seta { opacity: .6; font-size: 20px; }
+.botao--destaque { background: var(--cobre); border-color: var(--cobre); }
+.botao--destaque:hover { background: #95391f; }
+.botao--destaque .botao__icone { background: rgba(255,255,255,.18); }
+.botao--claro { background: var(--papel); color: var(--tinta); border-color: var(--papel); }
+.botao--claro .botao__icone { background: var(--areia); }
+.titulo { font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; text-align: center; margin: 30px 0 14px; color: var(--cobre-claro); font-weight: 700; }
+.campanhas { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -18px 12px; padding: 0 18px 6px; scrollbar-width: none; }
+.campanhas::-webkit-scrollbar { display: none; }
+.campanhas a { flex: 0 0 88%; scroll-snap-align: center; border-radius: var(--raio); overflow: hidden; background: #000; }
+.campanhas img { display: block; width: 100%; height: auto; aspect-ratio: 1558/570; object-fit: cover; }
+.dica { text-align: center; font-size: 12.5px; opacity: .65; margin: 0 0 4px; }
+.marcas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.marca { position: relative; aspect-ratio: 1; border-radius: var(--raio); overflow: hidden; background: #2a2730; }
+.marca img.marca__foto { width: 100%; height: 100%; object-fit: cover; display: block; }
+.marca::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.7)); }
+.marca__logo { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 1; height: 30px; display: flex; align-items: flex-end; }
+.marca__logo img { max-height: 24px; max-width: 72%; width: auto; }
+.marca__logo span { font-weight: 700; letter-spacing: .08em; font-size: 14px; }
+.marca--larga { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
+.formacoes { list-style: none; margin: 0 0 12px; padding: 0; border-radius: var(--raio); background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.2); overflow: hidden; }
+.formacoes li a { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid rgba(250,248,245,.14); }
+.formacoes li:last-child a { border-bottom: 0; }
+.formacoes__data { flex: 0 0 58px; text-align: center; font-weight: 700; font-size: 14px; color: var(--cobre-claro); text-transform: uppercase; }
+.formacoes__nome { flex: 1; font-size: 15px; line-height: 1.3; }
+.formacoes__nome small { display: block; opacity: .7; font-size: 12.5px; }
+.formacoes__ir { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 7px 10px; border-radius: 999px; background: var(--papel); color: var(--tinta); }
+.rodape { text-align: center; margin-top: 34px; font-size: 12.5px; line-height: 1.6; opacity: .7; }
+.rodape a { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .botao { transition: none; } }
+</style>
+</head>
+<body>
+<div class="fundo" aria-hidden="true"></div>
+<main class="pagina">
+
+  <header class="topo">
+    <img class="topo__logo" src="{{ 'saleon-branco' | logo }}" alt="SALE.ON" width="150" height="40">
+    <h1>Marcas profissionais para salões</h1>
+    <p>Distribuidor exclusivo em Portugal da GLYNT, O&amp;M, Graham Hill, CALECIM®, TAKUMI e PAHI.</p>
+    <nav class="redes" aria-label="Contactos rápidos">
+      <a href="{{ wa }}" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3Z"/></svg></a>
+      <a href="https://www.instagram.com/saleon.portugal/" aria-label="Instagram SALE.ON"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="mailto:{{ site.emailGeral }}" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></a>
+    </nav>
+  </header>
+
+  <a class="botao botao--destaque" href="/membros/">
+    <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+    <span class="botao__texto">Área de cliente<small>Entra com o teu email e código de acesso</small></span><span class="botao__seta">›</span>
+  </a>
+  <a class="botao" href="/area-cliente/#acesso">
+    <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="8" r="4"/><path d="M3 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg></span>
+    <span class="botao__texto">Ainda não és cliente?<small>Pede acesso profissional para o teu salão</small></span><span class="botao__seta">›</span>
+  </a>
+
+  {% if campanhas.length %}
+  <p class="titulo">Campanhas do mês</p>
+  <div class="campanhas">
+    {% for c in campanhas %}<a href="{{ c.ligacao }}"><img src="{{ c.imagem }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" width="1558" height="570"{% if not loop.first %} loading="lazy"{% endif %}></a>{% endfor %}
+  </div>
+  {% if campanhas.length > 1 %}<p class="dica">Desliza para ver mais</p>{% endif %}
+  {% endif %}
+
+  <p class="titulo">As nossas marcas</p>
+  <div class="marcas">
+    {% for b in catalogo.marcas %}{% set fu = ("universo-" + b.slug) | foto %}{% set fm = fu or (b.slug | foto) %}{% set lg = (b.slug + "-branco") | logo %}
+    <a class="marca{% if loop.last and (catalogo.marcas.length % 2) %} marca--larga{% endif %}" href="{{ b.url }}">
+      {% if fm %}<img class="marca__foto" src="{{ fm }}" alt="" loading="lazy">{% endif %}
+      <span class="marca__logo">{% if lg %}<img src="{{ lg }}" alt="{{ b.nome }}">{% else %}<span>{{ b.nomeCurto }}</span>{% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+
+  <p class="titulo">Próximas formações</p>
+  <ul class="formacoes">
+    {% for d in proximas %}{% set rotulo = d.data + " · " + d.titulo + ((", " + d.local) if d.local else "") %}
+    <li><a href="/academy/?formacao={{ rotulo | urlencode }}#inscricao"><span class="formacoes__data">{{ d.data }}</span><span class="formacoes__nome">{{ d.titulo }}{% if d.local %}<small>{{ d.local }}</small>{% endif %}</span><span class="formacoes__ir">Inscrever</span></a></li>
+    {% endfor %}
+  </ul>
+  <a class="botao" href="/academy/">
+    <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+    <span class="botao__texto">Calendário SALE.ON Academy<small>Todas as formações do semestre</small></span><span class="botao__seta">›</span>
+  </a>
+
+  <p class="titulo">Mais</p>
+  <a class="botao" href="/loja/">
+    <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
+    <span class="botao__texto">Loja online<small>CALECIM® e Graham Hill para o público</small></span><span class="botao__seta">›</span>
+  </a>
+  <a class="botao" href="{{ wa }}">
+    <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.2-4.6A8 8 0 1 1 21 12Z"/></svg></span>
+    <span class="botao__texto">Falar connosco no WhatsApp<small>Encomendas, orçamentos e dúvidas</small></span><span class="botao__seta">›</span>
+  </a>
+  <a class="botao botao--claro" href="/">
+    <span class="botao__icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+    <span class="botao__texto">Visitar o website</span><span class="botao__seta">›</span>
+  </a>
+
+  <footer class="rodape">
+    <p>SALE.ON · Carcavelos<br><a href="mailto:{{ site.emailGeral }}">{{ site.emailGeral }}</a> · <a href="https://www.instagram.com/saleon.academy/">@saleon.academy</a></p>
+  </footer>
+</main>
+</body>
+</html>
