@@ -1,0 +1,26 @@
+{% set campanhasPopup = membros.campanhas | selectattr("popup") %}
+{% if campanhasPopup.length %}
+<link rel="stylesheet" href="/assets/css/popup.css?v={{ versao }}">
+<div class="popup-campanha" data-popup-campanha data-chave="{% for c in campanhasPopup %}{{ c.titulo | slugify }}{% endfor %}" hidden>
+  <div class="popup-campanha__fundo" data-fechar></div>
+  <div class="popup-campanha__caixa" role="dialog" aria-modal="true" aria-label="Campanhas do mês">
+    <button type="button" class="popup-campanha__fechar" data-fechar aria-label="Fechar">&times;</button>
+    <div class="popup-campanha__slides">
+      {% for c in campanhasPopup %}
+      <div class="popup-campanha__slide{% if loop.first %} ativo{% endif %}" data-slide>
+        <div class="popup-campanha__foto"><img src="{{ c.cartao or c.imagem }}?v={{ versao }}" alt="{{ c.alt or c.titulo }}" width="760" height="570"{% if not loop.first %} loading="lazy"{% endif %}></div>
+        <div class="popup-campanha__corpo">
+          <p class="popup-campanha__sobre">{{ c.sobretitulo or c.marca }}</p>
+          <h2 class="popup-campanha__titulo">{{ c.tituloA or c.titulo }} {% if c.tituloB %}<em>{{ c.tituloB }}</em>{% endif %}</h2>
+          <p class="popup-campanha__texto">{{ c.popupTexto or c.texto }}</p>
+          <a class="popup-campanha__botao" href="{{ c.ligacao }}">Ver os produtos</a>
+          <a class="popup-campanha__botao popup-campanha__botao--contorno" href="/membros/">Entrar na área de cliente</a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% if campanhasPopup.length > 1 %}<div class="popup-campanha__pontos">{% for c in campanhasPopup %}<button type="button" data-ponto="{{ loop.index0 }}" aria-label="Campanha {{ loop.index }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>{% endif %}
+  </div>
+</div>
+<script src="/assets/js/popup.js?v={{ versao }}" defer></script>
+{% endif %}

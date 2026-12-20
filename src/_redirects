@@ -51,5 +51,7 @@
 /marcas/takumi/acessorios/*  /marcas/takumi-pahi/takumi-acessorios/:splat  301
 /marcas/takumi/bases/*  /marcas/takumi-pahi/takumi-bases/:splat  301
 
-/bio  /links/  301
-/linktree  /links/  301
+/bio  /link-mobile/  301
+/linktree  /link-mobile/  301
+/links  /link-mobile/  301
+/links/  /link-mobile/  301

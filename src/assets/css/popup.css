@@ -1,0 +1,27 @@
+@font-face { font-family: "Cormorant Garamond"; src: url(/assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
+/* Pop-up de campanhas (home e link mobile) */
+.popup-campanha { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 18px; }
+.popup-campanha[hidden] { display: none; }
+.popup-campanha__fundo { position: absolute; inset: 0; background: rgba(28, 26, 31, .72); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.popup-campanha__caixa { position: relative; width: min(430px, 100%); max-height: calc(100vh - 36px); overflow: auto; border-radius: 26px; background: var(--tinta); color: var(--papel); box-shadow: 0 24px 70px rgba(0,0,0,.45); animation: popupEntra .4s ease; }
+@keyframes popupEntra { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .popup-campanha__caixa { animation: none; } }
+.popup-campanha__fechar { position: absolute; top: 14px; left: 14px; z-index: 3; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.6); background: rgba(28,26,31,.35); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+.popup-campanha__slides { display: grid; }
+.popup-campanha__slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility .45s; }
+.popup-campanha__slide.ativo { opacity: 1; visibility: visible; }
+.popup-campanha__foto { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
+.popup-campanha__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.popup-campanha__foto::after { content: ""; position: absolute; inset: auto 0 0 0; height: 45%; background: linear-gradient(180deg, rgba(28,26,31,0), var(--tinta)); }
+.popup-campanha__corpo { padding: 0 26px 18px; margin-top: -26px; position: relative; }
+.popup-campanha__sobre { margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--cobre-claro); }
+.popup-campanha__titulo { font-size: 32px; line-height: 1.08; margin: 0 0 14px; color: var(--papel); }
+.popup-campanha__titulo em { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 500; font-size: 1.12em; color: var(--cobre-claro); }
+.popup-campanha__texto { margin: 0 0 20px; font-size: 15.5px; line-height: 1.55; color: rgba(250,248,245,.85); }
+.popup-campanha__botao { display: block; text-align: center; padding: 16px 18px; margin-bottom: 10px; border-radius: 14px; background: var(--cobre); color: #fff; font-weight: 700; font-size: 13.5px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; }
+.popup-campanha__botao:hover { background: #95391f; color: #fff; }
+.popup-campanha__botao--contorno { background: transparent; border: 1.5px solid rgba(250,248,245,.55); color: var(--papel); }
+.popup-campanha__botao--contorno:hover { background: rgba(250,248,245,.1); }
+.popup-campanha__pontos { display: flex; justify-content: center; gap: 8px; padding: 4px 0 20px; }
+.popup-campanha__pontos button { width: 9px; height: 9px; padding: 0; border-radius: 50%; border: 1px solid var(--papel); background: transparent; cursor: pointer; }
+.popup-campanha__pontos button[aria-current="true"] { background: var(--papel); }

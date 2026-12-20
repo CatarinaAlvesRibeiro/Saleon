@@ -1,8 +1,8 @@
 ---
-permalink: /links/
+permalink: /link-mobile/
 eleventyExcludeFromCollections: true
 ---
-{#- Página de links para a bio do Instagram (e para o Linktree). Pensada para telemóvel. -#}
+{#- Link mobile: página de links para a bio do Instagram (e para o Linktree). Pensada para telemóvel. -#}
 {%- set wa = "https://wa.me/" + site.whatsapp + "?text=" + ("Olá SALE.ON, cheguei através do Instagram." | urlencode) -%}
 {%- set campanhas = membros.campanhas | selectattr("popup") -%}
 {%- set proximas = calendarioFormacoes.grupos | datasFormacoes(3) -%}
@@ -11,10 +11,10 @@ eleventyExcludeFromCollections: true
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SALE.ON | Links</title>
+<title>SALE.ON | Link mobile</title>
 <meta name="description" content="Acesso rápido à SALE.ON: área de cliente, campanhas, marcas, formações e contacto.">
 <meta name="robots" content="noindex, follow">
-<meta property="og:title" content="SALE.ON | Links">
+<meta property="og:title" content="SALE.ON | Link mobile">
 <meta property="og:description" content="Área de cliente, campanhas, marcas, formações e contacto.">
 <meta property="og:image" content="{{ site.ogImage | absoluto(site.url) }}">
 <meta name="theme-color" content="#1C1A1F">
@@ -93,5 +93,6 @@ eleventyExcludeFromCollections: true
     <p>SALE.ON · Carcavelos<br><a href="mailto:{{ site.emailGeral }}">{{ site.emailGeral }}</a> · <a href="https://www.instagram.com/saleon.academy/">@saleon.academy</a></p>
   </footer>
 </main>
+{% include "popup-campanhas.njk" %}
 </body>
 </html>
