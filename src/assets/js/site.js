@@ -203,7 +203,7 @@ document.querySelectorAll("a[data-formacao]").forEach((a) => {
     pontos.forEach(function (p, n) { if (n === atual) p.setAttribute('aria-current', 'true'); else p.removeAttribute('aria-current'); });
     if (ligacao) ligacao.href = slides[atual].getAttribute('href');
   }
-  function rodar() { if (slides.length > 1) temporizador = setInterval(function () { mostrar(atual + 1); }, 5000); }
+  function rodar() { if (slides.length > 1) temporizador = setInterval(function () { mostrar(atual + 1); }, 8000); }
   function fechar() {
     popup.hidden = true; clearInterval(temporizador);
     try { localStorage.setItem(chave, '1'); } catch (e) {}
@@ -212,6 +212,7 @@ document.querySelectorAll("a[data-formacao]").forEach((a) => {
   }
   function tecla(e) { if (e.key === 'Escape') fechar(); }
   pontos.forEach(function (p) { p.addEventListener('click', function () { clearInterval(temporizador); mostrar(+p.getAttribute('data-ponto')); rodar(); }); });
+  var caixa = popup.querySelector('.popup-campanha__caixa'); if (caixa) caixa.addEventListener('pointerdown', function () { clearInterval(temporizador); });
   popup.querySelectorAll('[data-fechar]').forEach(function (b) { b.addEventListener('click', fechar); });
   popup.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { try { localStorage.setItem(chave, '1'); } catch (e) {} }); });
   setTimeout(function () {

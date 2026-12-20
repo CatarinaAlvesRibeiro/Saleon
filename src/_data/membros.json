@@ -9,7 +9,12 @@
    "descarregar": "/assets/img/campanhas/glynt-campanha-volume-pt.jpg",
    "alt": "Campanha GLYNT VOLUME Energy Spray: Cabelo fino? Volume total! Efeito de longa duração.",
    "ligacao": "/marcas/glynt/volume/",
-   "popup": true
+   "popup": true,
+   "cartao": "/assets/img/campanhas/glynt-campanha-volume-cartao.webp",
+   "sobretitulo": "Campanha GLYNT · Volume",
+   "tituloA": "Cabelo fino?",
+   "tituloB": "Volume total!",
+   "popupTexto": "O VOLUME Energy Spray dá corpo e volume ao cabelo fino, com bambu e queratina, e um efeito que dura o dia todo."
   },
   {
    "titulo": "O teu look. A tua fixação.",
@@ -19,7 +24,12 @@
    "descarregar": "/assets/img/campanhas/glynt-campanha-sprays-pt.jpg",
    "alt": "Campanha GLYNT SPRAYS: O teu look. A tua fixação. De flexível a extra forte.",
    "ligacao": "/marcas/glynt/sprays/",
-   "popup": true
+   "popup": true,
+   "cartao": "/assets/img/campanhas/glynt-campanha-sprays-cartao.webp",
+   "sobretitulo": "Campanha GLYNT · Sprays",
+   "tituloA": "O teu look.",
+   "tituloB": "A tua fixação.",
+   "popupTexto": "Quatro sprays de acabamento, de flexível a extra forte: MERAK, VENTO, MISTRAL e SCIROCCO. Um para cada estilo."
   },
   {
    "titulo": "Mate ou brilhante? Tu decides!",
@@ -29,7 +39,12 @@
    "descarregar": "/assets/img/campanhas/glynt-campanha-styling-pt.jpg",
    "alt": "Campanha GLYNT STYLE EFFECT: Mate ou brilhante? Tu decides! Styling para cada look.",
    "ligacao": "/marcas/glynt/style-effect/",
-   "popup": true
+   "popup": true,
+   "cartao": "/assets/img/campanhas/glynt-campanha-styling-cartao.webp",
+   "sobretitulo": "Campanha GLYNT · Style Effect",
+   "tituloA": "Mate ou brilhante?",
+   "tituloB": "Tu decides!",
+   "popupTexto": "PEARL, SPIDER, GRACE, STEELER, JELLY e MAT: seis produtos de styling para criar todos os acabamentos no salão."
   }
  ],
  "materiais": [
