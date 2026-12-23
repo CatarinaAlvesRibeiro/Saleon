@@ -1,11 +1,107 @@
 {
- "_nota": "Kits de introdução para novos clientes (fonte: cotações Odoo S02722 a S02727, dez. 2026). Sem preços no site: a equipa comercial envia a proposta. 'destaque' é uma frase curta opcional.",
+ "_nota": "Kits de introdução para novos clientes (fonte: cotações Odoo S02722 a S02727, dez. 2026). 'preco' com IVA e 'semIva' vêm das cotações; 'vantagem' e 'selo' são o argumento de venda; 'imagem' é a foto em fotos/.",
  "kits": [
-  {"slug": "glynt-color", "nome": "Welcome Box GLYNT Color", "marca": "GLYNT", "para": "Começar a colorir com GLYNT", "destaque": "20% de desconto nos tons do kit", "itens": ["10 tons SHADOWS: 5.0+, 6.0+, 7.0+, 8.0+, 6.7+, 7.3+, 7.4+, 8.7+, 5.3 e 6.1+", "6% Cream Oxydant 1 L"]},
-  {"slug": "glynt-care", "nome": "Welcome Box GLYNT Care", "marca": "GLYNT", "para": "Cuidado para cabelo pintado e seco", "itens": ["REVITAL Shampoo 250 ml, Mask 200 ml e Care Spray 150 ml", "NUTRI Shampoo 250 ml, Mask 200 ml e Elixir 100 ml", "TRIJUVEN Smoothing Water 200 ml"]},
-  {"slug": "glynt-scalp", "nome": "Welcome Box GLYNT Scalp", "marca": "GLYNT", "para": "Couro cabeludo, queda e volume", "itens": ["DERMA Shampoo 250 ml, Tonic 100 ml, E.F.A. Lotion 50 ml e Ginkgo Energeticum 100 ml", "REFRESH Shampoo 250 ml", "VOLUME Shampoo 250 ml, Conditioner 200 ml e Energy Spray 100 ml"]},
-  {"slug": "glynt-style", "nome": "Welcome Box GLYNT Style", "marca": "GLYNT", "para": "Experimentar toda a gama de styling", "itens": ["17 produtos de styling em tamanho de viagem: cremes, pastas, ceras, mousses, sprays texturizantes e lacas", "Inclui VITA, MAT, SPIDER, PEARL, MALIBU, BORA, VELVET, VENICE, CARIBBEAN, STEELER, DEFINE, BLIZZARD, MISTRAL, SCIROCCO, MERAK, VENTO e KHAMSIN"]},
-  {"slug": "platinum", "nome": "Welcome Box Platinum", "marca": "GLYNT", "para": "Descoloração com proteção do cabelo", "itens": ["PLATINUM Blond 500 g", "3% ULTRALIFT Developer 1 L", "6% Cream Oxydant 1 L", "TRIJUVEN Smoothing Water 200 ml"]},
-  {"slug": "magnum", "nome": "Welcome Box Magnum", "marca": "GLYNT", "para": "Descoloração de alto rendimento", "itens": ["MAGNUM Blond 450 g", "6% Cream Oxydant 1 L", "9% Cream Oxydant 1 L", "TRIJUVEN Smoothing Water 200 ml"]}
+  {
+   "slug": "glynt-color",
+   "nome": "Welcome Box GLYNT Color",
+   "marca": "GLYNT",
+   "para": "Começar a colorir com GLYNT",
+   "itens": [
+    "10 tons SHADOWS: 5.0+, 6.0+, 7.0+, 8.0+, 6.7+, 7.3+, 7.4+, 8.7+, 5.3 e 6.1+",
+    "6% Cream Oxydant 1 L"
+   ],
+   "cor": "#B5352E",
+   "preco": "106,08",
+   "semIva": "86,24",
+   "selo": "-20% em todo o kit",
+   "vantagem": "Poupas 26,52 € face ao preço profissional: 20% de desconto nos 10 tons SHADOWS e no oxidante. Os tons mais pedidos no salão, prontos para as primeiras clientes.",
+   "imagem": "kit-glynt-color"
+  },
+  {
+   "slug": "glynt-care",
+   "nome": "Welcome Box GLYNT Care",
+   "marca": "GLYNT",
+   "para": "Cuidado para cabelo pintado e seco",
+   "itens": [
+    "REVITAL Shampoo 250 ml, Mask 200 ml e Care Spray 150 ml",
+    "NUTRI Shampoo 250 ml, Mask 200 ml e Elixir 100 ml",
+    "TRIJUVEN Smoothing Water 200 ml"
+   ],
+   "cor": "#9C4A4F",
+   "preco": "100,61",
+   "semIva": "81,80",
+   "selo": "Pronto a vender",
+   "vantagem": "As linhas REVITAL e NUTRI completas: usas no lavatório e tens o mesmo produto para recomendar e vender à cliente no fim do serviço.",
+   "imagem": "kit-glynt-care"
+  },
+  {
+   "slug": "glynt-scalp",
+   "nome": "Welcome Box GLYNT Scalp",
+   "marca": "GLYNT",
+   "para": "Couro cabeludo, queda e volume",
+   "itens": [
+    "DERMA Shampoo 250 ml, Tonic 100 ml, E.F.A. Lotion 50 ml e Ginkgo Energeticum 100 ml",
+    "REFRESH Shampoo 250 ml",
+    "VOLUME Shampoo 250 ml, Conditioner 200 ml e Energy Spray 100 ml"
+   ],
+   "cor": "#6F6290",
+   "preco": "108,24",
+   "semIva": "88,00",
+   "selo": "Novo serviço",
+   "vantagem": "Tudo para lançar um tratamento de couro cabeludo no salão: a linha DERMA completa, mais REFRESH e VOLUME para fechar o ritual.",
+   "imagem": "kit-glynt-scalp"
+  },
+  {
+   "slug": "glynt-style",
+   "nome": "Welcome Box GLYNT Style",
+   "marca": "GLYNT",
+   "para": "Experimentar toda a gama de styling",
+   "itens": [
+    "17 produtos de styling em tamanho de viagem: cremes, pastas, ceras, mousses, sprays texturizantes e lacas",
+    "Inclui VITA, MAT, SPIDER, PEARL, MALIBU, BORA, VELVET, VENICE, CARIBBEAN, STEELER, DEFINE, BLIZZARD, MISTRAL, SCIROCCO, MERAK, VENTO e KHAMSIN"
+   ],
+   "cor": "#1E2433",
+   "preco": "62,73",
+   "semIva": "51,00",
+   "selo": "17 produtos",
+   "vantagem": "Os 17 produtos de styling GLYNT em tamanho de viagem, a 3 € cada: experimentas toda a gama na cadeira antes de investir em tamanho completo.",
+   "imagem": "kit-glynt-style"
+  },
+  {
+   "slug": "platinum",
+   "nome": "Welcome Box Platinum",
+   "marca": "GLYNT",
+   "para": "Descoloração com proteção do cabelo",
+   "itens": [
+    "PLATINUM Blond 500 g",
+    "3% ULTRALIFT Developer 1 L",
+    "6% Cream Oxydant 1 L",
+    "TRIJUVEN Smoothing Water 200 ml"
+   ],
+   "cor": "#2B3A9A",
+   "preco": "81,80",
+   "semIva": "66,50",
+   "selo": "Descoloração completa",
+   "vantagem": "Pó, revelador 3% e oxidante 6% para a primeira descoloração, com TRIJUVEN Smoothing Water para devolver brilho e suavidade ao cabelo no fim.",
+   "imagem": "kit-platinum"
+  },
+  {
+   "slug": "magnum",
+   "nome": "Welcome Box Magnum",
+   "marca": "GLYNT",
+   "para": "Descoloração de alto rendimento",
+   "itens": [
+    "MAGNUM Blond 450 g",
+    "6% Cream Oxydant 1 L",
+    "9% Cream Oxydant 1 L",
+    "TRIJUVEN Smoothing Water 200 ml"
+   ],
+   "cor": "#C2337A",
+   "preco": "79,34",
+   "semIva": "64,50",
+   "selo": "Alto rendimento",
+   "vantagem": "MAGNUM com oxidantes de 6% e 9% para clarear mais ou menos, e TRIJUVEN Smoothing Water para cuidar do cabelo depois da descoloração.",
+   "imagem": "kit-magnum"
+  }
  ]
 }

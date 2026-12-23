@@ -54,3 +54,5 @@ body.pg-capa { padding-bottom: 0; }
 .etiqueta-lateral { top: auto; bottom: calc(96px + env(safe-area-inset-bottom)); transform: none; padding: 12px 7px; font-size: 11px; gap: 6px; animation: none !important; }
 .etiqueta-lateral__mais { display: none; }
 .etiqueta-lateral span { background: none; padding: 0; }
+.kits { grid-template-columns: 1fr !important; }
+.kit { aspect-ratio: 4 / 5; }

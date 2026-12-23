@@ -208,3 +208,12 @@ document.querySelectorAll("a[data-formacao]").forEach((a) => {
   }
   sinal(); setInterval(sinal, 45000);
 })();
+
+// Welcome Boxes: no telemóvel (sem rato) abre/fecha o cartão com um toque no botão
+document.addEventListener("click", function (e) {
+  var b = e.target.closest(".kit__abrir");
+  if (!b) return;
+  var kit = b.closest(".kit");
+  var aberto = kit.classList.toggle("aberto");
+  b.setAttribute("aria-expanded", aberto ? "true" : "false");
+});

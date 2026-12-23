@@ -37,15 +37,30 @@ permalink: /profissionais/
   </div>
   <div class="envolve">
     <h3 class="grupo-titulo">Welcome Boxes</h3>
+    <p class="kits__intro">Seis kits para começares com a SALE.ON. Escolhe o teu e vê o que inclui e porque vale a pena.</p>
     <ul class="kits">
       {% for k in welcomeBoxes.kits %}
-      <li class="kit">
-        <p class="kit__marca">{{ k.marca }}</p>
-        <h4 class="kit__nome">{{ k.nome }}</h4>
-        <p class="kit__para">{{ k.para }}</p>
-        {% if k.destaque %}<p class="kit__destaque">{{ k.destaque }}</p>{% endif %}
-        <ul class="kit__itens">{% for i in k.itens %}<li>{{ i }}</li>{% endfor %}</ul>
-        <a class="botao botao--mini botao--claro" href="?campanha=primeira-encomenda&amp;marca={{ k.marca | urlencode }}&amp;kit={{ k.nome | urlencode }}#pedido" data-kit="{{ k.nome }}">Quero este kit</a>
+      <li class="kit" style="--c: {{ k.cor }}">
+        <img class="kit__foto" src="{{ k.imagem | foto }}" alt="{{ k.nome }}" width="800" height="1000" loading="lazy">
+        <span class="kit__selo">{{ k.selo }}</span>
+        <div class="kit__frente">
+          <p class="kit__marca">{{ k.marca }} · Welcome Box</p>
+          <h4 class="kit__nome">{{ k.nome | replace("Welcome Box ", "") }}</h4>
+          <p class="kit__para">{{ k.para }}</p>
+          <p class="kit__preco"><strong>{{ k.preco }} €</strong> <small>{{ k.semIva }} € + IVA</small></p>
+          <button type="button" class="kit__abrir" aria-expanded="false">Ver o que inclui</button>
+        </div>
+        <div class="kit__verso">
+          <button type="button" class="kit__abrir kit__fechar" aria-label="Fechar">×</button>
+          <p class="kit__marca">{{ k.nome }}</p>
+          <p class="kit__vantagem">{{ k.vantagem }}</p>
+          <p class="kit__inclui">Inclui</p>
+          <ul class="kit__itens">{% for i in k.itens %}<li>{{ i }}</li>{% endfor %}</ul>
+          <div class="kit__rodape">
+            <p class="kit__preco"><strong>{{ k.preco }} €</strong> <small>{{ k.semIva }} € + IVA</small></p>
+            <a class="kit__botao" href="?campanha=primeira-encomenda&amp;marca={{ k.marca | urlencode }}&amp;kit={{ k.nome | urlencode }}#pedido" data-kit="{{ k.nome }}">Quero este kit</a>
+          </div>
+        </div>
       </li>
       {% endfor %}
     </ul>
