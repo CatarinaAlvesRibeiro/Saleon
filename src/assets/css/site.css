@@ -1046,3 +1046,14 @@ body:not(.aprender-aberto) .video__capa--vimeo iframe { display: none; }
 @keyframes etiquetaEntra { from { transform: translate(100%, -50%); } to { transform: translate(0, -50%); } }
 .etiqueta-lateral__mais { font-style: normal; }
 .caixa-modelo { margin: 18px 0; padding: 18px 20px; border-radius: 14px; background: #F1ECE5; font-size: .95em; }
+
+/* Welcome Boxes (primeira encomenda) */
+.kits { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.kit { display: flex; flex-direction: column; gap: 6px; padding: 22px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); }
+.kit__marca { margin: 0; font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; color: #E8A48F; }
+.kit__nome { margin: 0; font-size: 19px; line-height: 1.2; }
+.kit__para { margin: 0; opacity: .8; font-size: .95em; }
+.kit__destaque { margin: 4px 0 0; align-self: flex-start; padding: 5px 10px; border-radius: 999px; background: #A8432C; color: #fff; font-size: 12.5px; font-weight: 700; }
+.kit__itens { margin: 8px 0 14px; padding-left: 18px; font-size: .9em; line-height: 1.5; opacity: .9; flex: 1; }
+.kit .botao { align-self: flex-start; }
+.ocupacao__texto--so { flex-basis: 100%; font-size: .85em; opacity: .75; }

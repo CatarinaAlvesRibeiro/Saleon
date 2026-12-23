@@ -1113,5 +1113,15 @@
   "Cuidado capilar": "Shampoos, condicionadores, linha PS e máscaras de tratamento.",
   "Styling": "Sprays, cremes, pós, pastas e ceras para todos os looks.",
   "Acessórios": "Pincéis, taças, escovas, pentes e materiais de salão."
- }
+ },
+ "catalogos": [
+  {
+   "titulo": "Guia da Cor O&M",
+   "descricao": "CØR.color, CLEAN.liquid, descolorantes e CØR.restore: tecnologia, carta de cores, proporções de mistura, tempos e técnicas de aplicação, em português.",
+   "ficheiro": "/assets/catalogos/om-guia-da-cor-pt.pdf",
+   "idioma": "Português",
+   "paginas": 56,
+   "tamanho": "4,4 MB"
+  }
+ ]
 }

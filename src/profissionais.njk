@@ -35,6 +35,21 @@ permalink: /profissionais/
     </div>
     <ul class="lista-visto">{% for pt in site.primeiraEncomenda.pontos %}<li>{{ pt }}</li>{% endfor %}</ul>
   </div>
+  <div class="envolve">
+    <h3 class="grupo-titulo">Welcome Boxes</h3>
+    <ul class="kits">
+      {% for k in welcomeBoxes.kits %}
+      <li class="kit">
+        <p class="kit__marca">{{ k.marca }}</p>
+        <h4 class="kit__nome">{{ k.nome }}</h4>
+        <p class="kit__para">{{ k.para }}</p>
+        {% if k.destaque %}<p class="kit__destaque">{{ k.destaque }}</p>{% endif %}
+        <ul class="kit__itens">{% for i in k.itens %}<li>{{ i }}</li>{% endfor %}</ul>
+        <a class="botao botao--mini botao--claro" href="?campanha=primeira-encomenda&amp;marca={{ k.marca | urlencode }}&amp;kit={{ k.nome | urlencode }}#pedido" data-kit="{{ k.nome }}">Quero este kit</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
 </section>
 {% endif %}
 <section class="secao secao--clara" id="pedido">
@@ -54,6 +69,7 @@ permalink: /profissionais/
         <legend>Marcas que te interessam</legend>
         {% for b in catalogo.marcas %}<label class="caixa"><input type="checkbox" name="marcas" value="{{ b.nomeCurto }}" data-marca="{{ b.nomeCurto }}"> {{ b.nomeCurto }}</label>{% endfor %}
       </fieldset>
+      <label>Welcome Box (opcional)<select name="kit" data-param="kit"><option value="">Ainda não sei, quero ajuda a escolher</option>{% for k in welcomeBoxes.kits %}<option>{{ k.nome }}</option>{% endfor %}</select></label>
       <label>Produto (opcional)<input name="produto" data-param="produto"></label>
       <label>Mensagem<textarea name="mensagem" rows="4"></textarea></label>
       <label class="caixa"><input type="checkbox" name="consentimento" required> Aceito a <a href="/privacidade/">política de privacidade</a>.</label>

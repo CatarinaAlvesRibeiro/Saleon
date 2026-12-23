@@ -42,6 +42,7 @@ permalink: /academy/
       <li class="lista-calendario__item">
         <span class="lista-calendario__texto"><span class="lista-calendario__data"><strong>{{ d.data }}</strong></span> <span class="lista-calendario__titulo">{{ d.titulo }}{% if d.local %}, {{ d.local }}{% endif %}</span>
           {% if d.gancho %}<span class="lista-calendario__gancho">{{ d.gancho }}</span>{% endif %}
+          {% if livres is null and d.vagas %}<span class="ocupacao__texto ocupacao__texto--so">Grupo limitado a {{ d.vagas }} pessoas</span>{% endif %}
           {% if livres is not null %}<span class="ocupacao{% if livres <= 4 %} ocupacao--quente{% endif %}"><span class="ocupacao__barra"><i style="width: {{ ((d.inscritos / d.vagas) * 100) | round }}%"></i></span><span class="ocupacao__texto">{% if livres <= 0 %}Esgotada · lista de espera{% else %}<b>{{ d.inscritos }}</b> já se inscreveram · {% if livres <= 4 %}só restam <b>{{ livres }}</b> {{ "vaga" if livres == 1 else "vagas" }}{% else %}{{ livres }} vagas livres de {{ d.vagas }}{% endif %}{% endif %}</span></span>{% endif %}
         </span>
         <a class="botao botao--mini botao--claro" href="/academy/?formacao={{ rotulo | urlencode }}#inscricao" data-formacao="{{ rotulo }}">{% if livres is not null and livres <= 0 %}Lista de espera{% else %}Inscrever-me{% endif %}</a>

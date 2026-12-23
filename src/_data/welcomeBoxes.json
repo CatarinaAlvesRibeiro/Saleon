@@ -1,0 +1,11 @@
+{
+ "_nota": "Kits de introdução para novos clientes (fonte: cotações Odoo S02722 a S02727, dez. 2026). Sem preços no site: a equipa comercial envia a proposta. 'destaque' é uma frase curta opcional.",
+ "kits": [
+  {"slug": "glynt-color", "nome": "Welcome Box GLYNT Color", "marca": "GLYNT", "para": "Começar a colorir com GLYNT", "destaque": "20% de desconto nos tons do kit", "itens": ["10 tons SHADOWS: 5.0+, 6.0+, 7.0+, 8.0+, 6.7+, 7.3+, 7.4+, 8.7+, 5.3 e 6.1+", "6% Cream Oxydant 1 L"]},
+  {"slug": "glynt-care", "nome": "Welcome Box GLYNT Care", "marca": "GLYNT", "para": "Cuidado para cabelo pintado e seco", "itens": ["REVITAL Shampoo 250 ml, Mask 200 ml e Care Spray 150 ml", "NUTRI Shampoo 250 ml, Mask 200 ml e Elixir 100 ml", "TRIJUVEN Smoothing Water 200 ml"]},
+  {"slug": "glynt-scalp", "nome": "Welcome Box GLYNT Scalp", "marca": "GLYNT", "para": "Couro cabeludo, queda e volume", "itens": ["DERMA Shampoo 250 ml, Tonic 100 ml, E.F.A. Lotion 50 ml e Ginkgo Energeticum 100 ml", "REFRESH Shampoo 250 ml", "VOLUME Shampoo 250 ml, Conditioner 200 ml e Energy Spray 100 ml"]},
+  {"slug": "glynt-style", "nome": "Welcome Box GLYNT Style", "marca": "GLYNT", "para": "Experimentar toda a gama de styling", "itens": ["17 produtos de styling em tamanho de viagem: cremes, pastas, ceras, mousses, sprays texturizantes e lacas", "Inclui VITA, MAT, SPIDER, PEARL, MALIBU, BORA, VELVET, VENICE, CARIBBEAN, STEELER, DEFINE, BLIZZARD, MISTRAL, SCIROCCO, MERAK, VENTO e KHAMSIN"]},
+  {"slug": "platinum", "nome": "Welcome Box Platinum", "marca": "GLYNT", "para": "Descoloração com proteção do cabelo", "itens": ["PLATINUM Blond 500 g", "3% ULTRALIFT Developer 1 L", "6% Cream Oxydant 1 L", "TRIJUVEN Smoothing Water 200 ml"]},
+  {"slug": "magnum", "nome": "Welcome Box Magnum", "marca": "GLYNT", "para": "Descoloração de alto rendimento", "itens": ["MAGNUM Blond 450 g", "6% Cream Oxydant 1 L", "9% Cream Oxydant 1 L", "TRIJUVEN Smoothing Water 200 ml"]}
+ ]
+}

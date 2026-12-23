@@ -1,5 +1,5 @@
 {
- "_nota": "Calendário de formações agendadas (por semestre). Fonte: Calendário Formação S1 2027, SALE.ON. Em cada data: \"gancho\" é a frase que cria a necessidade; \"vagas\" e \"inscritos\" são números reais (deixar vazio enquanto não se souber; a barra de ocupação só aparece com os dois preenchidos).",
+ "_nota": "Calendário de formações agendadas (por semestre). Fonte: Calendário Formação S1 2027, SALE.ON. Em cada data: \"gancho\" é a frase que cria a necessidade; \"vagas\" é sempre 15 e \"inscritos\" é o número real (deixar vazio enquanto não se souber; a barra de ocupação só aparece com os dois preenchidos).",
  "semestre": "S1 2027",
  "grupos": [
   {
@@ -10,7 +10,7 @@
      "titulo": "Calecim Discovery",
      "local": "Carcavelos",
      "gancho": "Junta ao teu salão um tratamento de couro cabeludo que os clientes procuram e voltam a marcar.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     },
     {
@@ -18,7 +18,7 @@
      "titulo": "Glynt Pro Workshop",
      "local": "Carcavelos",
      "gancho": "Tira mais rendimento de cada serviço de cor e tratamento, com produtos que o cliente quer levar para casa.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     },
     {
@@ -26,7 +26,7 @@
      "titulo": "O&M PRO Workshop, Clean Color",
      "local": "",
      "gancho": "Cor sem amoníaco, com menos odor e cobertura total: a técnica e a conversa certa com o cliente.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     },
     {
@@ -34,7 +34,7 @@
      "titulo": "Corte / Penteados",
      "local": "Carcavelos",
      "gancho": "Os cortes e penteados que os teus clientes vão pedir esta estação, prontos a fazer na segunda-feira.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     }
    ]
@@ -47,7 +47,7 @@
      "titulo": "The Quick Balayage Tour",
      "local": "Leiria",
      "gancho": "Balayage mais rápido, com acabamento de topo: mais tempo livre na agenda sem baixar o resultado.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     },
     {
@@ -55,7 +55,7 @@
      "titulo": "The Quick Balayage Tour",
      "local": "Norte",
      "gancho": "Balayage mais rápido, com acabamento de topo: mais tempo livre na agenda sem baixar o resultado.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     },
     {
@@ -63,7 +63,7 @@
      "titulo": "The Quick Balayage Tour",
      "local": "Lisboa",
      "gancho": "Balayage mais rápido, com acabamento de topo: mais tempo livre na agenda sem baixar o resultado.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     }
    ]
@@ -76,7 +76,7 @@
      "titulo": "Workshop Corte Especial · Cacheados",
      "local": "",
      "gancho": "Cabelo cacheado pede técnica própria. Aprende a cortá-lo e conquista quem o tem.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     },
     {
@@ -84,7 +84,7 @@
      "titulo": "O&M PRO Workshop, Clean Color",
      "local": "Leiria",
      "gancho": "Cor sem amoníaco, com menos odor e cobertura total: a técnica e a conversa certa com o cliente.",
-     "vagas": null,
+     "vagas": 15,
      "inscritos": null
     }
    ]

@@ -38,12 +38,12 @@
   "_nota": "Ativação para novos clientes. 'oferta' é a frase da etiqueta lateral e do título: substituir pela oferta concreta quando estiver decidida (ex.: desconto, oferta de produto, portes).",
   "ativa": true,
   "etiqueta": "1.ª encomenda",
-  "oferta": "Condições de boas-vindas na tua primeira encomenda",
+  "oferta": "Começa com um Welcome Box",
   "pontos": [
+   "Kits de introdução pensados para cada tipo de serviço: cor, cuidado, couro cabeludo, styling e descoloração",
    "Visita da nossa equipa comercial ao teu salão, para conheceres e testares os produtos",
    "Acompanhamento das primeiras colorações e ajuda a converter as tuas fórmulas",
-   "Proposta à medida antes de decidires, sem compromisso",
-   "Acesso à área de cliente para voltares a encomendar quando quiseres"
+   "Proposta à medida antes de decidires, sem compromisso"
   ]
  }
 }
