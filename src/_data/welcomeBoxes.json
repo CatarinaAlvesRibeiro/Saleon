@@ -1,5 +1,5 @@
 {
- "_nota": "Kits de introdução para novos clientes (fonte: cotações Odoo S02722 a S02727, dez. 2026). 'preco' com IVA e 'semIva' vêm das cotações; 'vantagem' e 'selo' são o argumento de venda; 'imagem' é a foto em fotos/.",
+ "_nota": "Kits de introdução para novos clientes (fonte: cotações Odoo S02722 a S02727, dez. 2026). Os PREÇOS não estão aqui: ficam em netlify/functions/_dados/precos-kits.json e só são enviados a clientes com sessão válida.",
  "kits": [
   {
    "slug": "glynt-color",
@@ -11,10 +11,8 @@
     "6% Cream Oxydant 1 L"
    ],
    "cor": "#B5352E",
-   "preco": "106,08",
-   "semIva": "86,24",
    "selo": "-20% em todo o kit",
-   "vantagem": "Poupas 26,52 € face ao preço profissional: 20% de desconto nos 10 tons SHADOWS e no oxidante. Os tons mais pedidos no salão, prontos para as primeiras clientes.",
+   "vantagem": "20% de desconto nos 10 tons SHADOWS e no oxidante. Os tons mais pedidos no salão, prontos para as primeiras clientes.",
    "imagem": "kit-glynt-color"
   },
   {
@@ -28,8 +26,6 @@
     "TRIJUVEN Smoothing Water 200 ml"
    ],
    "cor": "#9C4A4F",
-   "preco": "100,61",
-   "semIva": "81,80",
    "selo": "Pronto a vender",
    "vantagem": "As linhas REVITAL e NUTRI completas: usas no lavatório e tens o mesmo produto para recomendar e vender à cliente no fim do serviço.",
    "imagem": "kit-glynt-care"
@@ -45,8 +41,6 @@
     "VOLUME Shampoo 250 ml, Conditioner 200 ml e Energy Spray 100 ml"
    ],
    "cor": "#6F6290",
-   "preco": "108,24",
-   "semIva": "88,00",
    "selo": "Novo serviço",
    "vantagem": "Tudo para lançar um tratamento de couro cabeludo no salão: a linha DERMA completa, mais REFRESH e VOLUME para fechar o ritual.",
    "imagem": "kit-glynt-scalp"
@@ -61,8 +55,6 @@
     "Inclui VITA, MAT, SPIDER, PEARL, MALIBU, BORA, VELVET, VENICE, CARIBBEAN, STEELER, DEFINE, BLIZZARD, MISTRAL, SCIROCCO, MERAK, VENTO e KHAMSIN"
    ],
    "cor": "#1E2433",
-   "preco": "62,73",
-   "semIva": "51,00",
    "selo": "17 produtos",
    "vantagem": "Os 17 produtos de styling GLYNT em tamanho de viagem, a 3 € cada: experimentas toda a gama na cadeira antes de investir em tamanho completo.",
    "imagem": "kit-glynt-style"
@@ -79,8 +71,6 @@
     "TRIJUVEN Smoothing Water 200 ml"
    ],
    "cor": "#2B3A9A",
-   "preco": "81,80",
-   "semIva": "66,50",
    "selo": "Descoloração completa",
    "vantagem": "Pó, revelador 3% e oxidante 6% para a primeira descoloração, com TRIJUVEN Smoothing Water para devolver brilho e suavidade ao cabelo no fim.",
    "imagem": "kit-platinum"
@@ -97,8 +87,6 @@
     "TRIJUVEN Smoothing Water 200 ml"
    ],
    "cor": "#C2337A",
-   "preco": "79,34",
-   "semIva": "64,50",
    "selo": "Alto rendimento",
    "vantagem": "MAGNUM com oxidantes de 6% e 9% para clarear mais ou menos, e TRIJUVEN Smoothing Water para cuidar do cabelo depois da descoloração.",
    "imagem": "kit-magnum"

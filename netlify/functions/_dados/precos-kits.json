@@ -1,0 +1,29 @@
+{
+ "_nota": "Preços dos Welcome Boxes (cotações Odoo, dez. 2026). Só são devolvidos pela função kits-precos a clientes com sessão válida.",
+ "kits": {
+  "glynt-color": {
+   "preco": "106,08",
+   "semIva": "86,24"
+  },
+  "glynt-care": {
+   "preco": "100,61",
+   "semIva": "81,80"
+  },
+  "glynt-scalp": {
+   "preco": "108,24",
+   "semIva": "88,00"
+  },
+  "glynt-style": {
+   "preco": "62,73",
+   "semIva": "51,00"
+  },
+  "platinum": {
+   "preco": "81,80",
+   "semIva": "66,50"
+  },
+  "magnum": {
+   "preco": "79,34",
+   "semIva": "64,50"
+  }
+ }
+}

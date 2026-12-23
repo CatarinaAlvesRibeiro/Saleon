@@ -47,7 +47,7 @@ permalink: /profissionais/
           <p class="kit__marca">{{ k.marca }} · Welcome Box</p>
           <h4 class="kit__nome">{{ k.nome | replace("Welcome Box ", "") }}</h4>
           <p class="kit__para">{{ k.para }}</p>
-          <p class="kit__preco"><strong>{{ k.preco }} €</strong> <small>{{ k.semIva }} € + IVA</small></p>
+          <p class="kit__preco" data-preco-kit="{{ k.slug }}"><span class="kit__cadeado">Preço exclusivo para clientes</span></p>
           <button type="button" class="kit__abrir" aria-expanded="false">Ver o que inclui</button>
         </div>
         <div class="kit__verso">
@@ -57,7 +57,7 @@ permalink: /profissionais/
           <p class="kit__inclui">Inclui</p>
           <ul class="kit__itens">{% for i in k.itens %}<li>{{ i }}</li>{% endfor %}</ul>
           <div class="kit__rodape">
-            <p class="kit__preco"><strong>{{ k.preco }} €</strong> <small>{{ k.semIva }} € + IVA</small></p>
+            <p class="kit__preco" data-preco-kit="{{ k.slug }}"><a class="kit__cadeado" href="/membros/">Já és cliente? Entra para ver o preço</a></p>
             <a class="kit__botao" href="?campanha=primeira-encomenda&amp;marca={{ k.marca | urlencode }}&amp;kit={{ k.nome | urlencode }}#pedido" data-kit="{{ k.nome }}">Quero este kit</a>
           </div>
         </div>

@@ -217,3 +217,22 @@ document.addEventListener("click", function (e) {
   var aberto = kit.classList.toggle("aberto");
   b.setAttribute("aria-expanded", aberto ? "true" : "false");
 });
+
+// Welcome Boxes: preços só para clientes com sessão iniciada (pedidos ao servidor, não estão no HTML).
+(function () {
+  var alvos = document.querySelectorAll("[data-preco-kit]");
+  if (!alvos.length || !window.fetch) return;
+  var token = null;
+  try { token = JSON.parse(localStorage.getItem("saleon-sessao")); } catch (e) {}
+  if (!token) return;
+  fetch("/.netlify/functions/kits-precos?s=" + encodeURIComponent(token))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.ok) return;
+      alvos.forEach(function (el) {
+        var p = d.kits[el.getAttribute("data-preco-kit")];
+        if (!p) return;
+        el.innerHTML = "<strong>" + p.preco + " €</strong> <small>" + p.semIva + " € + IVA</small>";
+      });
+    }).catch(function () {});
+})();
