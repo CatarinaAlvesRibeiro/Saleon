@@ -1,1186 +1,1186 @@
 {
-  "slug": "glynt",
-  "nome": "GLYNT",
-  "ordem": 1,
-  "pais": "Alemanha",
-  "desde": "1954",
-  "cor": "#55575B",
-  "tagline": "Qualidade alemã de topo, a um preço que rentabiliza o salão.",
-  "resumo": "Marca profissional alemã, desde 1954. Cuidado, styling e coloração premium em qualidade e resultados, com um preço acessível face ao que entrega.",
-  "intro": [
-    "A GLYNT nasceu em Hamburgo, em 1954, pela mão da família Conzen, e continua hoje a ser uma empresa familiar alemã, com produção e investigação próprias em Tangstedt, no norte da Alemanha.",
-    "É uma marca com uma aposta clara no salão: produtos altamente premium em qualidade e em resultados, mas com um preço acessível face à qualidade que demonstram. Por isso é uma das melhores opções para rentabilizar o trabalho e a revenda no salão."
-  ],
-  "pilares": [
-    {
-      "titulo": "Origem alemã",
-      "texto": "Empresa familiar desde 1954, com produção e laboratório de I&D próprios na Alemanha."
-    },
-    {
-      "titulo": "Premium em resultados",
-      "texto": "Cuidado, styling e cor desenvolvidos para o uso profissional diário, com resultados visíveis."
-    },
-    {
-      "titulo": "Acessível face à qualidade",
-      "texto": "Um preço justo para o nível de qualidade, que deixa margem ao salão no serviço e na revenda."
-    },
-    {
-      "titulo": "Rentabiliza o salão",
-      "texto": "Sistema de cor SHADOWS com ferramentas digitais de fórmulas e quantidades, para criar mais tons com menos stock."
-    }
-  ],
-  "seo": {
-    "title": "GLYNT em Portugal | Marca profissional alemã de cuidado, styling e cor",
-    "description": "GLYNT, marca profissional alemã desde 1954: cuidado capilar, styling e coloração SHADOWS premium, acessível para o salão. Distribuição exclusiva SALE.ON em Portugal."
+ "slug": "glynt",
+ "nome": "GLYNT",
+ "ordem": 1,
+ "pais": "Alemanha",
+ "desde": "1954",
+ "cor": "#55575B",
+ "tagline": "Qualidade alemã de topo, a um preço que rentabiliza o salão.",
+ "resumo": "Marca profissional alemã, desde 1954. Cuidado, styling e coloração premium em qualidade e resultados, com um preço acessível face ao que entrega.",
+ "intro": [
+  "A GLYNT nasceu em Hamburgo, em 1954, pela mão da família Conzen, e continua hoje a ser uma empresa familiar alemã, com produção e investigação próprias em Tangstedt, no norte da Alemanha.",
+  "É uma marca com uma aposta clara no salão: produtos altamente premium em qualidade e em resultados, mas com um preço acessível face à qualidade que demonstram. Por isso é uma das melhores opções para rentabilizar o trabalho e a revenda no salão."
+ ],
+ "pilares": [
+  {
+   "titulo": "Origem alemã",
+   "texto": "Empresa familiar desde 1954, com produção e laboratório de I&D próprios na Alemanha."
   },
-  "fonte": "https://www.glynt.com",
-  "linhas": [
-    {
-      "slug": "hydro",
-      "nome": "HYDRO",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Hidratação para todos os tipos de cabelo",
-      "descricao": "Hidratação extra para qualquer tipo de cabelo, suave o suficiente para lavagens frequentes. Extrato de algas rico em minerais e aloé vera devolvem ao cabelo maciez, elasticidade e brilho.",
-      "ingredientes": [
-        "Extrato de algas",
-        "Aloé vera"
-      ],
-      "produtos": [
-        {
-          "nome": "HYDRO Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo hidratante com extrato de algas e aloé vera, suave para lavagens frequentes e indicado para todos os tipos de cabelo."
-        },
-        {
-          "nome": "HYDRO Conditioner",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Condicionador com algas ricas em proteínas e minerais; suaviza e dá brilho. Tempo de atuação: 2 a 5 minutos."
-        },
-        {
-          "nome": "HYDRO Care Spray",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Spray sem enxaguamento com aloé vera; reforça a hidratação, facilita o desembaraçar e devolve brilho ao cabelo."
-        },
-        {
-          "nome": "HYDRO Shot",
-          "tamanhos": [
-            "50 ml"
-          ],
-          "uso": "Salão",
-          "descricao": "Espuma de tratamento intensivo para aplicar antes do corte no salão; fica no cabelo durante o corte, sem enxaguar, para hidratação extra."
-        }
-      ]
-    },
-    {
-      "slug": "volume",
-      "nome": "VOLUME",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Corpo e volume para cabelo fino",
-      "descricao": "Cuidado leve para cabelo fino, que dá corpo, brilho e elasticidade sem pesar. Com extrato de bambu, vitamina B5 e queratina líquida.",
-      "ingredientes": [
-        "Extrato de bambu",
-        "Vitamina B5",
-        "Queratina líquida"
-      ],
-      "produtos": [
-        {
-          "nome": "VOLUME Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo que limpa o cabelo fino de resíduos e, com extrato de bambu, devolve elasticidade e corpo."
-        },
-        {
-          "nome": "VOLUME Conditioner",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Condicionador com extrato de bambu e vitamina B5 que fortalece e dá mais volume ao cabelo fino. Tempo de atuação: 2 a 5 minutos."
-        },
-        {
-          "nome": "VOLUME Energy Spray",
-          "tamanhos": [
-            "30 ml",
-            "100 ml"
-          ],
-          "descricao": "Spray com queratina líquida que, com o calor do secador, envolve o cabelo e cria volume duradouro, mais forte e brilhante."
-        },
-        {
-          "nome": "VOLUME Shot",
-          "tamanhos": [
-            "50 ml"
-          ],
-          "uso": "Salão",
-          "descricao": "Espuma de tratamento intensivo para o corte no salão; fortalece o cabelo fino e dá-lhe energia e volume."
-        }
-      ]
-    },
-    {
-      "slug": "revital",
-      "nome": "REVITAL",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Brilho e duração para cabelo pintado",
-      "descricao": "A coloração enfraquece as cadeias de queratina e a cor desvanece mais depressa. A REVITAL junta magnólia e fitoqueratina para reparar a fibra e a superfície do cabelo, com mais força, elasticidade e uma cor brilhante durante mais tempo.",
-      "ingredientes": [
-        "Magnólia",
-        "Fitoqueratina"
-      ],
-      "produtos": [
-        {
-          "nome": "REVITAL Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo com fito-queratina e magnólia que suaviza a cutícula de cabelo pintado ou com madeixas, deixando-o liso e brilhante."
-        },
-        {
-          "nome": "REVITAL Mask",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Máscara concentrada de magnólia e fito-queratina que repara a estrutura do cabelo pintado e prolonga a cor. Deixar atuar 5 a 10 minutos, idealmente com calor."
-        },
-        {
-          "nome": "REVITAL Care Spray",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Spray selador pós-coloração com magnólia e fito-queratina; fecha a cutícula, facilita a escovagem e intensifica o brilho da cor."
-        },
-        {
-          "nome": "REVITAL Shot",
-          "tamanhos": [
-            "50 ml"
-          ],
-          "uso": "Salão",
-          "descricao": "Espuma de tratamento intensivo para o corte no salão; deixa o cabelo pintado radiante e fácil de pentear."
-        }
-      ]
-    },
-    {
-      "slug": "nutri",
-      "nome": "NUTRI",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Brilho e elasticidade para cabelo seco",
-      "descricao": "Cuidado nutritivo para cabelo forte, seco ou quebradiço. Óleos de jojoba e de macadâmia prensados a frio, semelhantes aos lípidos naturais da pele e do cabelo, ajudam a reter a hidratação e dão um toque sedoso.",
-      "ingredientes": [
-        "Óleo de jojoba",
-        "Óleo de macadâmia"
-      ],
-      "produtos": [
-        {
-          "nome": "NUTRI Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo nutritivo com óleos de macadâmia e jojoba prensados a frio, para cabelo seco, espesso ou com tendência a quebrar."
-        },
-        {
-          "nome": "NUTRI Mask",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Máscara intensiva com óleo de jojoba que protege o cabelo danificado da perda de humidade e deixa sensação sedosa imediata. Deixar atuar 5 a 10 minutos, idealmente com calor."
-        },
-        {
-          "nome": "NUTRI Elixir",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Óleo capilar multiusos (pré-shampoo, pós-lavagem ou só nas pontas) que nutre, protege do calor do secador e dá brilho. Muito concentrado; usar em pequena quantidade."
-        },
-        {
-          "nome": "NUTRI Shine Spray",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Óleo capilar em spray, leve e sem peso, que dá brilho e suavidade extraordinários graças ao óleo de jojoba."
-        }
-      ]
-    },
-    {
-      "slug": "refresh",
-      "nome": "REFRESH",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Frescura e vitalidade para cabelo e corpo",
-      "descricao": "Frescura máxima para cabelo e corpo, com chá verde, mentol, gengibre e cafeína.",
-      "ingredientes": [
-        "Chá verde",
-        "Mentol",
-        "Gengibre",
-        "Cafeína"
-      ],
-      "produtos": [
-        {
-          "nome": "REFRESH Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo de limpeza profunda com chá verde e cafeína; estimula a circulação do couro cabeludo e fortalece o cabelo."
-        },
-        {
-          "nome": "REFRESH Body Wash",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Gel de banho refrescante com chá verde e gengibre; estimula a circulação e deixa a pele com sensação de frescura."
-        }
-      ]
-    },
-    {
-      "slug": "ice-blond",
-      "nome": "ICE BLOND",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Loiros frios, sem amarelo",
-      "descricao": "Neutraliza os tons amarelos e mantém o loiro claro e frio. Para cabelo descolorado ou naturalmente loiro, e também para cabelo branco e grisalho.",
-      "ingredientes": [
-        "Pigmentos violeta neutralizantes"
-      ],
-      "produtos": [
-        {
-          "nome": "ICE BLOND Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo matizador que neutraliza reflexos amarelos em cabelo branco, loiro ou grisalho, sem pesar. Deixar atuar cerca de 3 minutos."
-        },
-        {
-          "nome": "ICE BLOND Mask",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Máscara matizadora intensiva para todos os tons loiros e cabelo branco ou grisalho; prolonga o efeito gelado. Deixar atuar cerca de 10 minutos."
-        },
-        {
-          "nome": "ICE BLOND Fluid",
-          "tamanhos": [
-            "125 ml"
-          ],
-          "descricao": "Fluido leve de acabamento com pigmentos matizadores e proteção térmica; neutraliza tons amarelos e dá brilho e lisura ao cabelo descolorado."
-        }
-      ]
-    },
-    {
-      "slug": "sun",
-      "nome": "SUN",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Proteção e regeneração no verão",
-      "descricao": "Protege o cabelo do sol, do sal, do cloro e do vento, e devolve hidratação ao cabelo baço e desidratado. Com extrato de folha de agave e pantenol.",
-      "ingredientes": [
-        "Extrato de folha de agave",
-        "Pantenol"
-      ],
-      "produtos": [
-        {
-          "nome": "SUN Shampoo",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Shampoo com pantenol e agave que limpa areia e sal do cabelo e dá um impulso de hidratação no verão."
-        },
-        {
-          "nome": "SUN Mask",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Máscara reparadora com açúcar de agave que melhora a estrutura do cabelo castigado pelo sol, devolvendo vitalidade e elasticidade."
-        },
-        {
-          "nome": "SUN Care Spray",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Spray protetor com pantenol, ideal para a praia; protege da exposição solar, sal e vento, e facilita a escovagem."
-        },
-        {
-          "nome": "SUN Care Set",
-          "tamanhos": [
-            "3 x 100 ml"
-          ],
-          "descricao": "Conjunto SUN para o cuidado completo do cabelo no verão."
-        },
-        {
-          "nome": "SUN Scalp Protect Spray FPS 15",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Spray protetor para o couro cabeludo com filtros UVA/UVB e FPS 15, leve e não oleoso; ideal para a risca e zonas mais expostas ao sol."
-        }
-      ]
-    },
-    {
-      "slug": "pure",
-      "nome": "PURE",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Shampoo em pó, sem água e sem plástico",
-      "descricao": "Shampoo em pó sem água: ganha espuma cremosa no duche. Embalagem 100% em papel. 40 g equivalem a cerca de 250 ml de shampoo líquido.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "PURE Shampoo",
-          "tamanhos": [
-            "40 g"
-          ],
-          "descricao": "Primeiro shampoo GLYNT sem água, em pó, com extrato de centáurea; sem conservantes e em embalagem 100% papel. Ativa-se com água nas mãos até formar espuma cremosa."
-        }
-      ]
-    },
-    {
-      "slug": "derma",
-      "nome": "DERMA",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Equilíbrio do couro cabeludo",
-      "descricao": "Cuidado para couro cabeludo com comichão, descamação, secura ou oleosidade. Ingredientes calmantes e anticaspa ajudam o couro cabeludo a regular-se.",
-      "ingredientes": [
-        "Extrato de casca de salgueiro",
-        "Zinco",
-        "Ácido salicílico",
-        "Extrato de raiz de bardana"
-      ],
-      "produtos": [
-        {
-          "nome": "DERMA Shampoo",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Shampoo suave que reduz o excesso de sebo e combate caspa e irritações do couro cabeludo."
-        },
-        {
-          "nome": "DERMA E.F.A. Lotion",
-          "tamanhos": [
-            "50 ml"
-          ],
-          "descricao": "Loção de massagem com óleo de semente de uva e lecitina; alivia a tensão do couro cabeludo e pode proteger durante tratamentos de cor."
-        },
-        {
-          "nome": "DERMA Ginkgo Energeticum",
-          "tamanhos": [
-            "30 ml",
-            "100 ml"
-          ],
-          "descricao": "Tónico energizante com ginkgo biloba e biotina que estimula a irrigação da raiz, prevenindo irritação e queda."
-        },
-        {
-          "nome": "DERMA Tonic",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Tónico com ácido salicílico e octopirox contra a caspa, e zinco contra a vermelhidão; aplica-se sem enxaguar."
-        }
-      ]
-    },
-    {
-      "slug": "trijuven",
-      "nome": "TRIJUVEN©",
-      "grupo": "Cuidado capilar",
-      "subtitulo": "Terapia de rejuvenescimento capilar em 3 passos",
-      "descricao": "Terapia que reconstrói a fibra capilar por dentro e por fora, para cabelo envelhecido, danificado ou fragilizado pela cor e pelo calor. Os passos 1 e 2 são feitos no salão; o passo 3 prolonga o resultado em casa.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "TRIJUVEN© Step 1 & Step 2",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Tratamento de rejuvenescimento capilar com microproteína: o passo 1 junta-se à mistura de cor/descoloração (ou aplica-se isolado), o passo 2 é a emulsão de microproteína aplicada depois de enxaguar a cor.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TRIJUVEN© Step 3",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Emulsão complementar para uso em casa que prolonga o efeito de rejuvenescimento do tratamento TRIJUVEN© feito em salão."
-        },
-        {
-          "nome": "TRIJUVEN© Smoothing Water",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Fluido de ação rápida (10 segundos) que dá brilho e maciez imediatos a qualquer tipo de cabelo, com efeito antifrisado."
-        }
-      ]
-    },
-    {
-      "slug": "smooth",
-      "nome": "SMOOTH",
-      "grupo": "Styling",
-      "subtitulo": "Liso, sedoso e com brilho",
-      "descricao": "Para um acabamento liso e um brilho sedoso: protege do calor, suaviza, facilita o pentear e dá elasticidade.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "MALIBU Smoothing Cream",
-          "tamanhos": [
-            "125 ml"
-          ],
-          "descricao": "Creme alisador antifrisado que dá brilho sedoso; protege do calor antes da chapa ou secador, ou usa-se como acabamento leve."
-        },
-        {
-          "nome": "BREEZE Smoothing Spray",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Spray alisador antifrisado e antiestático, ideal para cabelo ondulado ou espesso; protege do calor do secador ou de ferramentas de calor."
-        },
-        {
-          "nome": "KONA Wax Stick",
-          "tamanhos": [
-            "25 g"
-          ],
-          "descricao": "Stick de cera compacta para controlar rapidamente fios rebeldes, com aplicação precisa a partir da raiz."
-        }
-      ]
-    },
-    {
-      "slug": "style-effect",
-      "nome": "STYLE EFFECT",
-      "grupo": "Styling",
-      "subtitulo": "Textura e forma para cada corte",
-      "descricao": "Produtos que realçam a textura e a forma de qualquer corte, com fixações de leve a forte e acabamentos de mate sedoso a brilho intenso.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "PEARL Gloss Gel",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Gel modelador extra-forte com efeito perolado brilhante; ideal para looks molhados e riscas bem definidas."
-        },
-        {
-          "nome": "SPIDER Cream",
-          "tamanhos": [
-            "85 ml"
-          ],
-          "descricao": "Creme moldável elástico que dá fixação leve e realça a textura em cabelo curto a médio."
-        },
-        {
-          "nome": "GRACE Texture Paste",
-          "tamanhos": [
-            "20 ml",
-            "85 ml"
-          ],
-          "descricao": "Pasta texturizante fosca que dá volume e definição com fixação controlada; remodela-se ao longo do dia."
-        },
-        {
-          "nome": "STEELER Pomade",
-          "tamanhos": [
-            "85 ml"
-          ],
-          "descricao": "Pomada à base de água, com fixação extra-forte e acabamento brilhante; funciona também em cabelo húmido."
-        },
-        {
-          "nome": "JELLY Extreme Styler",
-          "tamanhos": [
-            "125 ml"
-          ],
-          "descricao": "Fluido de design reflexivo com fixação extra-forte, ideal para riscas marcadas, undercuts e looks molhados."
-        },
-        {
-          "nome": "MAT Modeler",
-          "tamanhos": [
-            "85 ml"
-          ],
-          "descricao": "Cera de volume extra-forte com sílica e cera de abelha; dá volume mesmo a cabelo fino, com acabamento fosco."
-        }
-      ]
-    },
-    {
-      "slug": "dry-texture",
-      "nome": "DRY TEXTURE",
-      "grupo": "Styling",
-      "subtitulo": "Volume e textura com acabamento mate",
-      "descricao": "Para looks leves, arejados e naturais, com acabamento mate e empoado. Dão volume e aderência para um cabelo mais cheio e descontraído.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "BLIZZARD Dry Shampoo",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Shampoo seco que refresca o cabelo em segundos; as partículas absorvem resíduos e o gengibre reforça o efeito refrescante."
-        },
-        {
-          "nome": "NEVIS Dry Shampoo Foam",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Espuma seca com amido de arroz e pantenol; desengordura suavemente e dá volume sem deixar resíduos."
-        },
-        {
-          "nome": "YUMA Volume Powder",
-          "tamanhos": [
-            "6 g"
-          ],
-          "descricao": "Pó texturizante que dá corpo ao cabelo fino e aligeira o cabelo espesso, para um acabamento moderno e volume instantâneo."
-        },
-        {
-          "nome": "KHAMSIN Invisible Spray",
-          "tamanhos": [
-            "300 ml"
-          ],
-          "descricao": "Spray transparente que cria volume e estrutura sem pesar, com acabamento sedoso e matificado."
-        },
-        {
-          "nome": "VENICE Sea Salt Spray",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Spray com sal marinho real para ondas de praia e texturas desfeitas instantâneas."
-        },
-        {
-          "nome": "BORA Paste",
-          "tamanhos": [
-            "85 ml"
-          ],
-          "descricao": "Pasta em pó que dá volume texturizado e efeito fosco ao cabelo fino, ideal para comprimentos curtos a pelo queixo."
-        }
-      ]
-    },
-    {
-      "slug": "curls",
-      "nome": "CURLS",
-      "grupo": "Styling",
-      "subtitulo": "Definição para caracóis e ondas",
-      "descricao": "Para caracóis naturais e ondas modeladas: mais definição, elasticidade e brilho.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "ELASTIC Curl Spray",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Gel-spray de brilho para caracóis e ondas com mais definição e elasticidade; ideal antes do uso de ferro de encaracolar."
-        },
-        {
-          "nome": "DEFINE Curl Cream",
-          "tamanhos": [
-            "125 ml"
-          ],
-          "descricao": "Creme que define caracóis muito frisados sem os endurecer, deixando-os macios, brilhantes e bem definidos."
-        },
-        {
-          "nome": "CARIBBEAN Spray Wax",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Cera em spray que define caracóis, acalma ondas naturais e controla cabelo rebelde."
-        }
-      ]
-    },
-    {
-      "slug": "blowdry-airdry",
-      "nome": "BLOWDRY | AIRDRY",
-      "grupo": "Styling",
-      "subtitulo": "Para brushing, rolos e secagem ao ar",
-      "descricao": "Dão fixação, elasticidade e corpo; alguns reduzem o tempo de secagem. Para brushings expressivos ou looks suaves que secam ao ar.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "ROK Root Lifting Foam",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Espuma volumizadora para a raiz, com efeito imediato em cabelo seco ou toalha-seco."
-        },
-        {
-          "nome": "VELVET Mousse Soft",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Mousse de fixação flexível e natural com condicionador integrado; ideal para cabelo espesso ou mais difícil de controlar."
-        },
-        {
-          "nome": "VELVET Mousse Strong",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Mousse de fixação forte que dá volume na raiz sem apelmaçar, ideal para cabelo fino."
-        },
-        {
-          "nome": "ALPHA Setting Lotion",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Loção clássica de brushing que dá elasticidade e força, seca rapidamente e não deixa resíduos; base ideal para rolos."
-        },
-        {
-          "nome": "VITA Blowdry Cream",
-          "tamanhos": [
-            "125 ml"
-          ],
-          "descricao": "Creme de brushing hidratante que combina cuidado e volume, com acabamento natural e sem apelmaçar."
-        }
-      ]
-    },
-    {
-      "slug": "sprays",
-      "nome": "SPRAYS",
-      "grupo": "Styling",
-      "subtitulo": "Acabamento e fixação",
-      "descricao": "Lacas de acabamento para fixar o look final, dar textura, volume e brilho, da fixação leve à extra forte.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "MERAK Dynamic Spray",
-          "tamanhos": [
-            "300 ml"
-          ],
-          "descricao": "Spray de fixação natural e dinâmica que dá estabilidade, corpo e brilho; seca em segundos sem deixar resíduos."
-        },
-        {
-          "nome": "VENTO Texture Spray",
-          "tamanhos": [
-            "300 ml"
-          ],
-          "descricao": "Spray de fixação forte para criar textura e fixar o look final, com pulverização fina e perfume subtil."
-        },
-        {
-          "nome": "MISTRAL Build up Spray",
-          "tamanhos": [
-            "300 ml"
-          ],
-          "descricao": "Spray de fixação extra-forte para dar volume na raiz; ideal para updos e penteados volumosos."
-        },
-        {
-          "nome": "SCIROCCO Lac Spray",
-          "tamanhos": [
-            "150 ml"
-          ],
-          "descricao": "Spray pump de fixação firme e brilho intenso, sem propulsor (reutilizável); ideal para destacar secções do cabelo."
-        }
-      ]
-    },
-    {
-      "slug": "shadows",
-      "nome": "SHADOWS",
-      "grupo": "Coloração profissional",
-      "subtitulo": "Sistema de coloração profissional",
-      "descricao": "Sistema de coloração profissional GLYNT: colorações permanentes, tonalizações intensivas, gloss líquido e sistema de loiros. Com menos tubos cobre-se uma gama muito vasta de tons, o que reduz stock e desperdício. As ferramentas digitais SHADOWS (assistente de fórmulas e calculadora de quantidades) ajudam o colorista a criar tons à medida com rigor.",
-      "ingredientes": [],
-      "profissional": true,
-      "produtos": [
-        {
-          "nome": "SHADOWS Coloração Permanente",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Coloração em creme permanente, com cobertura uniforme e brilho intenso.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Soft Permanent",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Tonalização intensiva para reflexos e brilho com menor agressividade.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Mix Tones",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Tons de mistura para corrigir, intensificar ou criar nuances à medida.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Liquid Colour Gloss",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Gloss líquido que dá força de cor e brilho.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Brilliant Eyes",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Coloração para sobrancelhas e pestanas, em Black, Blue Black, Graphite, Brown e Light Brown.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Liquid Colour Gloss Clear Tone",
-          "tamanhos": [
-            "500 ml"
-          ],
-          "descricao": "Tom transparente do gloss líquido, para dar brilho e diluir a cor.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Liquid Colour Gloss Developer",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Revelador para o gloss líquido SHADOWS.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "Cream Oxydant 6%",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Oxidante em creme a 6% para a coloração SHADOWS.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "Cream Oxydant 9%",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Oxidante em creme a 9% para a coloração SHADOWS.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "Cream Oxydant 12%",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Oxidante em creme a 12% para a coloração SHADOWS.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Energizer 2%",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Ativador a 2% para a tonalização SHADOWS.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Colour Ex",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Remove manchas de coloração da pele.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS Thickener Additive",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Aditivo para engrossar a mistura de cor.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "SHADOWS pH Transformer Additive",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Aditivo que ajusta o pH da mistura de cor.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "MAGNUM BLOND",
-          "tamanhos": [
-            "450 g"
-          ],
-          "descricao": "Pó descolorante GLYNT.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "PLATINUM BLOND",
-          "tamanhos": [
-            "450 g"
-          ],
-          "descricao": "Pó descolorante GLYNT para loiros platinados.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "ULTRALIFT Developer 3%",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Revelador a 3% para descoloração.",
-          "uso": "Salão"
-        }
-      ]
-    },
-    {
-      "slug": "mangala",
-      "nome": "MANGALA",
-      "grupo": "Coloração profissional",
-      "subtitulo": "Tratamento tonalizante: cuidado e cor num só passo",
-      "descricao": "Refresca a cor entre visitas ao salão, intensifica um tom ou acrescenta uma nuance subtil. Aplica-se como um condicionador, depois do shampoo, durante 5 a 15 minutos. Não precisa de mistura. 11 tons, que o salão pode também combinar numa fórmula personalizada.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "MANGALA Snow",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Neutraliza o amarelo em loiros claros, com efeito prateado."
-        },
-        {
-          "nome": "MANGALA Platin Blond",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Brilho platinado frio em cabelos claros."
-        },
-        {
-          "nome": "MANGALA Beige Blond",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Reflexo bege suave no loiro."
-        },
-        {
-          "nome": "MANGALA Sun Blond",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Calor dourado e solar no loiro."
-        },
-        {
-          "nome": "MANGALA Rosegold",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Reflexo rose gold em cabelos claros."
-        },
-        {
-          "nome": "MANGALA Aurora",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Rosa pastel em cabelos claros; tom bago em cabelos escuros."
-        },
-        {
-          "nome": "MANGALA Copper",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Do loiro acobreado ao cobre intenso."
-        },
-        {
-          "nome": "MANGALA Fire Red",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Vermelho intenso e brilhante."
-        },
-        {
-          "nome": "MANGALA Cherry",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Cereja intenso com reflexos frios; bordeaux em tons escuros."
-        },
-        {
-          "nome": "MANGALA Brunette",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Intensifica os reflexos castanhos quentes."
-        },
-        {
-          "nome": "MANGALA Espresso",
-          "tamanhos": [
-            "200 ml",
-            "1000 ml"
-          ],
-          "descricao": "Castanho escuro frio e saturado, com brilho."
-        },
-        {
-          "nome": "MANGALA Stones Shampoo",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Shampoo de cuidado da cor da linha MANGALA."
-        }
-      ]
-    },
-    {
-      "slug": "sun-tan",
-      "nome": "SUN TAN",
-      "grupo": "Pele",
-      "subtitulo": "Bronzeado sem sol",
-      "descricao": "Um tom bronzeado durante todo o ano, sem exposição UV.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "SUN Face Tan Water",
-          "tamanhos": [
-            "30 ml"
-          ],
-          "descricao": "Autobronzeador para rosto, pescoço e decote."
-        },
-        {
-          "nome": "SUN Body Tan Mousse",
-          "tamanhos": [
-            "200 ml"
-          ],
-          "descricao": "Mousse autobronzeadora para o corpo."
-        }
-      ]
-    },
-    {
-      "slug": "sensitive",
-      "nome": "SENSITIVE",
-      "grupo": "Pele",
-      "subtitulo": "Cuidado para pele sensível",
-      "descricao": "Linha suave para pele sensível, com óleos de jojoba e de meadowfoam que protegem o manto ácido e a barreira da pele. Pensada também para as mãos de quem trabalha no salão.",
-      "ingredientes": [
-        "Óleo de jojoba",
-        "Óleo de meadowfoam"
-      ],
-      "produtos": [
-        {
-          "nome": "SENSITIVE Shower Gel",
-          "tamanhos": [
-            "250 ml"
-          ],
-          "descricao": "Gel de limpeza para pele seca e sensível."
-        },
-        {
-          "nome": "SENSITIVE Jojoba Fluid",
-          "tamanhos": [
-            "100 ml"
-          ],
-          "descricao": "Óleo para pele seca e sensível."
-        },
-        {
-          "nome": "SENSITIVE Hand & Nail Balm",
-          "tamanhos": [
-            "125 ml"
-          ],
-          "descricao": "Creme de mãos para mãos secas e sensíveis."
-        },
-        {
-          "nome": "SENSITIVE Eye Cream",
-          "tamanhos": [
-            "15 ml"
-          ],
-          "descricao": "Creme de olhos para pele seca e sensível."
-        }
-      ]
-    },
-    {
-      "slug": "ondulacao",
-      "nome": "Ondulação permanente",
-      "grupo": "Técnico",
-      "subtitulo": "BiPhas, TRI-PERM e TWISTER",
-      "descricao": "Sistemas GLYNT de ondulação permanente para o salão: BiPhas, TRI-PERM (versões soft para cabelo sensível) e TWISTER, para volume na raiz.",
-      "ingredientes": [],
-      "profissional": true,
-      "produtos": [
-        {
-          "nome": "BiPhas Basis 0+",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Loção de ondulação BiPhas para cabelo forte ou difícil de ondular.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "BiPhas Basis 1+",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Loção de ondulação BiPhas para cabelo normal.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "BiPhas Basis 2+",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Loção de ondulação BiPhas para cabelo poroso ou pintado.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "BiPhas Activator",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Ativador do sistema BiPhas.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "BiPhas Neutraliser",
-          "tamanhos": [
-            "500 ml"
-          ],
-          "descricao": "Fixador do sistema BiPhas.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TRI-PERM Soft 0 sensitive",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Ondulação suave TRI-PERM para cabelo natural resistente.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TRI-PERM Soft 1 sensitive",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Ondulação suave TRI-PERM para cabelo normal.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TRI-PERM Soft 2 sensitive",
-          "tamanhos": [
-            "Uso profissional"
-          ],
-          "descricao": "Ondulação suave TRI-PERM para cabelo pintado ou sensibilizado.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TRI-PERM Neutraliser",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Fixador do sistema TRI-PERM.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TWISTER Root Lift Gel",
-          "tamanhos": [
-            "500 ml"
-          ],
-          "descricao": "Gel para ondulação na raiz, para volume duradouro.",
-          "uso": "Salão"
-        },
-        {
-          "nome": "TWISTER Express Neutraliser",
-          "tamanhos": [
-            "1000 ml"
-          ],
-          "descricao": "Fixador rápido do sistema TWISTER.",
-          "uso": "Salão"
-        }
-      ]
-    },
-    {
-      "slug": "ferramentas",
-      "nome": "Ferramentas",
-      "grupo": "Ferramentas",
-      "subtitulo": "Secadores profissionais para o salão",
-      "descricao": "Ferramentas elétricas profissionais com a assinatura GLYNT, para um brushing rápido, leve e com brilho.",
-      "ingredientes": [],
-      "produtos": [
-        {
-          "nome": "Gamma+ XCELL Secador",
-          "tamanhos": [
-            "1 unidade"
-          ],
-          "uso": "Salão",
-          "descricao": "Secador profissional ultraleve (290 g) com motor digital de 110.000 rpm e apenas 1400 a 1600 W. Tecnologia de iões contra a eletricidade estática, 12 combinações de temperatura e velocidade com ecrã LED, 4 bocais e difusor incluídos."
-        }
-      ]
-    }
-  ],
-  "montra": [
-    "revital/revital-shampoo",
-    "hydro/hydro-conditioner",
-    "style-effect/pearl-gloss-gel",
-    "mangala/mangala-rosegold"
-  ],
-  "alternateName": [
-    "GLYNT Haircare",
-    "GLYNT Professional",
-    "Glynt"
-  ],
-  "pesquisas": [
-    "GLYNT Portugal",
-    "comprar GLYNT",
-    "distribuidor GLYNT Portugal",
-    "GLYNT SHADOWS",
-    "GLYNT MANGALA",
-    "produtos GLYNT para cabeleireiro"
-  ],
-  "faq": [
-    [
-      "De onde é a GLYNT?",
-      "A GLYNT é uma marca profissional alemã, criada em 1954, com cuidado capilar, styling e coloração SHADOWS para salões."
-    ],
-    [
-      "A GLYNT é cara?",
-      "A GLYNT é premium em qualidade e resultados, mas acessível face à qualidade que demonstra. É uma das melhores opções para rentabilizar o serviço e a revenda no salão."
-    ]
-  ],
-  "ferramentasDigitais": [
-    {
-      "titulo": "Digital Mixing Corner",
-      "descricao": "Página central da GLYNT com acesso às calculadoras de fórmulas SHADOWS® e Liquid Colour Gloss.",
-      "url": "https://www.glynt.com/en/professionals/services-digital-tools/digital-mixing-corner",
-      "icone": "mistura"
-    },
-    {
-      "titulo": "SHADOWS® Formula Assistant",
-      "descricao": "Sugere a fórmula de coloração SHADOWS® mais indicada a partir do tom desejado, da base natural e da percentagem de brancos.",
-      "url": "https://www.glynt.com/en/professionals/shadows-formula-assistant/",
-      "icone": "assistente"
-    },
-    {
-      "titulo": "SHADOWS® Formula Calculator",
-      "descricao": "Calcula as gramagens exatas de cada componente para preparar a mistura de coloração SHADOWS®.",
-      "url": "https://www.glynt.com/professionals/shadows-mengenrechner/",
-      "icone": "balanca"
-    },
-    {
-      "titulo": "SHADOWS® Liquid Colour Gloss Calculator",
-      "descricao": "Calcula as gramagens exatas para preparar a mistura de glossing SHADOWS® Liquid Colour Gloss.",
-      "url": "https://www.glynt.com/professionals/shadows-liquids-mengenrechner/",
-      "icone": "gota"
-    }
-  ],
-  "selos": [
-    {
-      "icone": "glynt-vegan",
-      "titulo": "Vegan",
-      "texto": "Com poucas exceções, as fórmulas GLYNT são vegan."
-    },
-    {
-      "icone": "glynt-dermatologico",
-      "titulo": "Dermatologicamente testado",
-      "texto": "Fórmulas testadas e classificadas como muito bem toleradas."
-    },
-    {
-      "icone": "glynt-saloes",
-      "titulo": "Escolha n.º 1 dos salões",
-      "texto": "Vendida só em salões, por mais de 15.000 cabeleireiros."
-    }
-  ],
-  "descricaoGrupos": {
-    "Cuidado capilar": "Shampoos, condicionadores, máscaras e tratamentos para cada tipo de cabelo e couro cabeludo.",
-    "Styling": "Fixação, textura, volume, caracóis e acabamento.",
-    "Coloração profissional": "Coloração SHADOWS, tonalizantes MANGALA, oxidantes e descolorantes.",
-    "Pele": "Cuidado do corpo, pele sensível e autobronzeadores.",
-    "Técnico": "Ondulação permanente.",
-    "Ferramentas": "Secadores profissionais."
+  {
+   "titulo": "Premium em resultados",
+   "texto": "Cuidado, styling e cor desenvolvidos para o uso profissional diário, com resultados visíveis."
   },
-  "catalogos": [
+  {
+   "titulo": "Acessível face à qualidade",
+   "texto": "Um preço justo para o nível de qualidade, que deixa margem ao salão no serviço e na revenda."
+  },
+  {
+   "titulo": "Rentabiliza o salão",
+   "texto": "Sistema de cor SHADOWS com ferramentas digitais de fórmulas e quantidades, para criar mais tons com menos stock."
+  }
+ ],
+ "seo": {
+  "title": "GLYNT em Portugal | Marca profissional alemã de cuidado, styling e cor",
+  "description": "GLYNT, marca profissional alemã desde 1954: cuidado capilar, styling e coloração SHADOWS premium, acessível para o salão. Distribuição exclusiva SALE.ON em Portugal."
+ },
+ "fonte": "https://www.glynt.com",
+ "linhas": [
+  {
+   "slug": "hydro",
+   "nome": "HYDRO",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Hidratação para todos os tipos de cabelo",
+   "descricao": "Hidratação extra para qualquer tipo de cabelo, suave o suficiente para lavagens frequentes. Extrato de algas rico em minerais e aloé vera devolvem ao cabelo maciez, elasticidade e brilho.",
+   "ingredientes": [
+    "Extrato de algas",
+    "Aloé vera"
+   ],
+   "produtos": [
     {
-      "titulo": "Catálogo Haircare & Styling 2026",
-      "descricao": "Todas as linhas de cuidado e styling, com ingredientes, modo de uso e benefícios de cada produto.",
-      "ficheiro": "/assets/catalogos/glynt-haircare-styling-2026-en.pdf",
-      "idioma": "Inglês",
-      "paginas": 72,
-      "tamanho": "11 MB"
+     "nome": "HYDRO Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo hidratante com extrato de algas e aloé vera, suave para lavagens frequentes e indicado para todos os tipos de cabelo."
+    },
+    {
+     "nome": "HYDRO Conditioner",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Condicionador com algas ricas em proteínas e minerais; suaviza e dá brilho. Tempo de atuação: 2 a 5 minutos."
+    },
+    {
+     "nome": "HYDRO Care Spray",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Spray sem enxaguamento com aloé vera; reforça a hidratação, facilita o desembaraçar e devolve brilho ao cabelo."
+    },
+    {
+     "nome": "HYDRO Shot",
+     "tamanhos": [
+      "50 ml"
+     ],
+     "uso": "Salão",
+     "descricao": "Espuma de tratamento intensivo para aplicar antes do corte no salão; fica no cabelo durante o corte, sem enxaguar, para hidratação extra."
     }
+   ]
+  },
+  {
+   "slug": "volume",
+   "nome": "VOLUME",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Corpo e volume para cabelo fino",
+   "descricao": "Cuidado leve para cabelo fino, que dá corpo, brilho e elasticidade sem pesar. Com extrato de bambu, vitamina B5 e queratina líquida.",
+   "ingredientes": [
+    "Extrato de bambu",
+    "Vitamina B5",
+    "Queratina líquida"
+   ],
+   "produtos": [
+    {
+     "nome": "VOLUME Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo que limpa o cabelo fino de resíduos e, com extrato de bambu, devolve elasticidade e corpo."
+    },
+    {
+     "nome": "VOLUME Conditioner",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Condicionador com extrato de bambu e vitamina B5 que fortalece e dá mais volume ao cabelo fino. Tempo de atuação: 2 a 5 minutos."
+    },
+    {
+     "nome": "VOLUME Energy Spray",
+     "tamanhos": [
+      "30 ml",
+      "100 ml"
+     ],
+     "descricao": "Spray com queratina líquida que, com o calor do secador, envolve o cabelo e cria volume duradouro, mais forte e brilhante."
+    },
+    {
+     "nome": "VOLUME Shot",
+     "tamanhos": [
+      "50 ml"
+     ],
+     "uso": "Salão",
+     "descricao": "Espuma de tratamento intensivo para o corte no salão; fortalece o cabelo fino e dá-lhe energia e volume."
+    }
+   ]
+  },
+  {
+   "slug": "revital",
+   "nome": "REVITAL",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Brilho e duração para cabelo pintado",
+   "descricao": "A coloração enfraquece as cadeias de queratina e a cor desvanece mais depressa. A REVITAL junta magnólia e fitoqueratina para reparar a fibra e a superfície do cabelo, com mais força, elasticidade e uma cor brilhante durante mais tempo.",
+   "ingredientes": [
+    "Magnólia",
+    "Fitoqueratina"
+   ],
+   "produtos": [
+    {
+     "nome": "REVITAL Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo com fito-queratina e magnólia que suaviza a cutícula de cabelo pintado ou com madeixas, deixando-o liso e brilhante."
+    },
+    {
+     "nome": "REVITAL Mask",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Máscara concentrada de magnólia e fito-queratina que repara a estrutura do cabelo pintado e prolonga a cor. Deixar atuar 5 a 10 minutos, idealmente com calor."
+    },
+    {
+     "nome": "REVITAL Care Spray",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Spray selador pós-coloração com magnólia e fito-queratina; fecha a cutícula, facilita a escovagem e intensifica o brilho da cor."
+    },
+    {
+     "nome": "REVITAL Shot",
+     "tamanhos": [
+      "50 ml"
+     ],
+     "uso": "Salão",
+     "descricao": "Espuma de tratamento intensivo para o corte no salão; deixa o cabelo pintado radiante e fácil de pentear."
+    }
+   ]
+  },
+  {
+   "slug": "nutri",
+   "nome": "NUTRI",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Brilho e elasticidade para cabelo seco",
+   "descricao": "Cuidado nutritivo para cabelo forte, seco ou quebradiço. Óleos de jojoba e de macadâmia prensados a frio, semelhantes aos lípidos naturais da pele e do cabelo, ajudam a reter a hidratação e dão um toque sedoso.",
+   "ingredientes": [
+    "Óleo de jojoba",
+    "Óleo de macadâmia"
+   ],
+   "produtos": [
+    {
+     "nome": "NUTRI Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo nutritivo com óleos de macadâmia e jojoba prensados a frio, para cabelo seco, espesso ou com tendência a quebrar."
+    },
+    {
+     "nome": "NUTRI Mask",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Máscara intensiva com óleo de jojoba que protege o cabelo danificado da perda de humidade e deixa sensação sedosa imediata. Deixar atuar 5 a 10 minutos, idealmente com calor."
+    },
+    {
+     "nome": "NUTRI Elixir",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Óleo capilar multiusos (pré-shampoo, pós-lavagem ou só nas pontas) que nutre, protege do calor do secador e dá brilho. Muito concentrado; usar em pequena quantidade."
+    },
+    {
+     "nome": "NUTRI Shine Spray",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Óleo capilar em spray, leve e sem peso, que dá brilho e suavidade extraordinários graças ao óleo de jojoba."
+    }
+   ]
+  },
+  {
+   "slug": "refresh",
+   "nome": "REFRESH",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Frescura e vitalidade para cabelo e corpo",
+   "descricao": "Frescura máxima para cabelo e corpo, com chá verde, mentol, gengibre e cafeína.",
+   "ingredientes": [
+    "Chá verde",
+    "Mentol",
+    "Gengibre",
+    "Cafeína"
+   ],
+   "produtos": [
+    {
+     "nome": "REFRESH Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo de limpeza profunda com chá verde e cafeína; estimula a circulação do couro cabeludo e fortalece o cabelo."
+    },
+    {
+     "nome": "REFRESH Body Wash",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Gel de banho refrescante com chá verde e gengibre; estimula a circulação e deixa a pele com sensação de frescura."
+    }
+   ]
+  },
+  {
+   "slug": "ice-blond",
+   "nome": "ICE BLOND",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Loiros frios, sem amarelo",
+   "descricao": "Neutraliza os tons amarelos e mantém o loiro claro e frio. Para cabelo descolorado ou naturalmente loiro, e também para cabelo branco e grisalho.",
+   "ingredientes": [
+    "Pigmentos violeta neutralizantes"
+   ],
+   "produtos": [
+    {
+     "nome": "ICE BLOND Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo matizador que neutraliza reflexos amarelos em cabelo branco, loiro ou grisalho, sem pesar. Deixar atuar cerca de 3 minutos."
+    },
+    {
+     "nome": "ICE BLOND Mask",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Máscara matizadora intensiva para todos os tons loiros e cabelo branco ou grisalho; prolonga o efeito gelado. Deixar atuar cerca de 10 minutos."
+    },
+    {
+     "nome": "ICE BLOND Fluid",
+     "tamanhos": [
+      "125 ml"
+     ],
+     "descricao": "Fluido leve de acabamento com pigmentos matizadores e proteção térmica; neutraliza tons amarelos e dá brilho e lisura ao cabelo descolorado."
+    }
+   ]
+  },
+  {
+   "slug": "sun",
+   "nome": "SUN",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Proteção e regeneração no verão",
+   "descricao": "Protege o cabelo do sol, do sal, do cloro e do vento, e devolve hidratação ao cabelo baço e desidratado. Com extrato de folha de agave e pantenol.",
+   "ingredientes": [
+    "Extrato de folha de agave",
+    "Pantenol"
+   ],
+   "produtos": [
+    {
+     "nome": "SUN Shampoo",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Shampoo com pantenol e agave que limpa areia e sal do cabelo e dá um impulso de hidratação no verão."
+    },
+    {
+     "nome": "SUN Mask",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Máscara reparadora com açúcar de agave que melhora a estrutura do cabelo castigado pelo sol, devolvendo vitalidade e elasticidade."
+    },
+    {
+     "nome": "SUN Care Spray",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Spray protetor com pantenol, ideal para a praia; protege da exposição solar, sal e vento, e facilita a escovagem."
+    },
+    {
+     "nome": "SUN Care Set",
+     "tamanhos": [
+      "3 x 100 ml"
+     ],
+     "descricao": "Conjunto SUN para o cuidado completo do cabelo no verão."
+    },
+    {
+     "nome": "SUN Scalp Protect Spray FPS 15",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Spray protetor para o couro cabeludo com filtros UVA/UVB e FPS 15, leve e não oleoso; ideal para a risca e zonas mais expostas ao sol."
+    }
+   ]
+  },
+  {
+   "slug": "pure",
+   "nome": "PURE",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Shampoo em pó, sem água e sem plástico",
+   "descricao": "Shampoo em pó sem água: ganha espuma cremosa no duche. Embalagem 100% em papel. 40 g equivalem a cerca de 250 ml de shampoo líquido.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "PURE Shampoo",
+     "tamanhos": [
+      "40 g"
+     ],
+     "descricao": "Primeiro shampoo GLYNT sem água, em pó, com extrato de centáurea; sem conservantes e em embalagem 100% papel. Ativa-se com água nas mãos até formar espuma cremosa."
+    }
+   ]
+  },
+  {
+   "slug": "derma",
+   "nome": "DERMA",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Equilíbrio do couro cabeludo",
+   "descricao": "Cuidado para couro cabeludo com comichão, descamação, secura ou oleosidade. Ingredientes calmantes e anticaspa ajudam o couro cabeludo a regular-se.",
+   "ingredientes": [
+    "Extrato de casca de salgueiro",
+    "Zinco",
+    "Ácido salicílico",
+    "Extrato de raiz de bardana"
+   ],
+   "produtos": [
+    {
+     "nome": "DERMA Shampoo",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Shampoo suave que reduz o excesso de sebo e combate caspa e irritações do couro cabeludo."
+    },
+    {
+     "nome": "DERMA E.F.A. Lotion",
+     "tamanhos": [
+      "50 ml"
+     ],
+     "descricao": "Loção de massagem com óleo de semente de uva e lecitina; alivia a tensão do couro cabeludo e pode proteger durante tratamentos de cor."
+    },
+    {
+     "nome": "DERMA Ginkgo Energeticum",
+     "tamanhos": [
+      "30 ml",
+      "100 ml"
+     ],
+     "descricao": "Tónico energizante com ginkgo biloba e biotina que estimula a irrigação da raiz, prevenindo irritação e queda."
+    },
+    {
+     "nome": "DERMA Tonic",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Tónico com ácido salicílico e octopirox contra a caspa, e zinco contra a vermelhidão; aplica-se sem enxaguar."
+    }
+   ]
+  },
+  {
+   "slug": "trijuven",
+   "nome": "TRIJUVEN©",
+   "grupo": "Cuidado capilar",
+   "subtitulo": "Terapia de rejuvenescimento capilar em 3 passos",
+   "descricao": "Terapia que reconstrói a fibra capilar por dentro e por fora, para cabelo envelhecido, danificado ou fragilizado pela cor e pelo calor. Os passos 1 e 2 são feitos no salão; o passo 3 prolonga o resultado em casa.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "TRIJUVEN© Step 1 & Step 2",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Tratamento de rejuvenescimento capilar com microproteína: o passo 1 junta-se à mistura de cor/descoloração (ou aplica-se isolado), o passo 2 é a emulsão de microproteína aplicada depois de enxaguar a cor.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TRIJUVEN© Step 3",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Emulsão complementar para uso em casa que prolonga o efeito de rejuvenescimento do tratamento TRIJUVEN© feito em salão."
+    },
+    {
+     "nome": "TRIJUVEN© Smoothing Water",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Fluido de ação rápida (10 segundos) que dá brilho e maciez imediatos a qualquer tipo de cabelo, com efeito antifrisado."
+    }
+   ]
+  },
+  {
+   "slug": "smooth",
+   "nome": "SMOOTH",
+   "grupo": "Styling",
+   "subtitulo": "Liso, sedoso e com brilho",
+   "descricao": "Para um acabamento liso e um brilho sedoso: protege do calor, suaviza, facilita o pentear e dá elasticidade.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "MALIBU Smoothing Cream",
+     "tamanhos": [
+      "125 ml"
+     ],
+     "descricao": "Creme alisador antifrisado que dá brilho sedoso; protege do calor antes da chapa ou secador, ou usa-se como acabamento leve."
+    },
+    {
+     "nome": "BREEZE Smoothing Spray",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Spray alisador antifrisado e antiestático, ideal para cabelo ondulado ou espesso; protege do calor do secador ou de ferramentas de calor."
+    },
+    {
+     "nome": "KONA Wax Stick",
+     "tamanhos": [
+      "25 g"
+     ],
+     "descricao": "Stick de cera compacta para controlar rapidamente fios rebeldes, com aplicação precisa a partir da raiz."
+    }
+   ]
+  },
+  {
+   "slug": "style-effect",
+   "nome": "STYLE EFFECT",
+   "grupo": "Styling",
+   "subtitulo": "Textura e forma para cada corte",
+   "descricao": "Produtos que realçam a textura e a forma de qualquer corte, com fixações de leve a forte e acabamentos de mate sedoso a brilho intenso.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "PEARL Gloss Gel",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Gel modelador extra-forte com efeito perolado brilhante; ideal para looks molhados e riscas bem definidas."
+    },
+    {
+     "nome": "SPIDER Cream",
+     "tamanhos": [
+      "85 ml"
+     ],
+     "descricao": "Creme moldável elástico que dá fixação leve e realça a textura em cabelo curto a médio."
+    },
+    {
+     "nome": "GRACE Texture Paste",
+     "tamanhos": [
+      "20 ml",
+      "85 ml"
+     ],
+     "descricao": "Pasta texturizante fosca que dá volume e definição com fixação controlada; remodela-se ao longo do dia."
+    },
+    {
+     "nome": "STEELER Pomade",
+     "tamanhos": [
+      "85 ml"
+     ],
+     "descricao": "Pomada à base de água, com fixação extra-forte e acabamento brilhante; funciona também em cabelo húmido."
+    },
+    {
+     "nome": "JELLY Extreme Styler",
+     "tamanhos": [
+      "125 ml"
+     ],
+     "descricao": "Fluido de design reflexivo com fixação extra-forte, ideal para riscas marcadas, undercuts e looks molhados."
+    },
+    {
+     "nome": "MAT Modeler",
+     "tamanhos": [
+      "85 ml"
+     ],
+     "descricao": "Cera de volume extra-forte com sílica e cera de abelha; dá volume mesmo a cabelo fino, com acabamento fosco."
+    }
+   ]
+  },
+  {
+   "slug": "dry-texture",
+   "nome": "DRY TEXTURE",
+   "grupo": "Styling",
+   "subtitulo": "Volume e textura com acabamento mate",
+   "descricao": "Para looks leves, arejados e naturais, com acabamento mate e empoado. Dão volume e aderência para um cabelo mais cheio e descontraído.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "BLIZZARD Dry Shampoo",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Shampoo seco que refresca o cabelo em segundos; as partículas absorvem resíduos e o gengibre reforça o efeito refrescante."
+    },
+    {
+     "nome": "NEVIS Dry Shampoo Foam",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Espuma seca com amido de arroz e pantenol; desengordura suavemente e dá volume sem deixar resíduos."
+    },
+    {
+     "nome": "YUMA Volume Powder",
+     "tamanhos": [
+      "6 g"
+     ],
+     "descricao": "Pó texturizante que dá corpo ao cabelo fino e aligeira o cabelo espesso, para um acabamento moderno e volume instantâneo."
+    },
+    {
+     "nome": "KHAMSIN Invisible Spray",
+     "tamanhos": [
+      "300 ml"
+     ],
+     "descricao": "Spray transparente que cria volume e estrutura sem pesar, com acabamento sedoso e matificado."
+    },
+    {
+     "nome": "VENICE Sea Salt Spray",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Spray com sal marinho real para ondas de praia e texturas desfeitas instantâneas."
+    },
+    {
+     "nome": "BORA Paste",
+     "tamanhos": [
+      "85 ml"
+     ],
+     "descricao": "Pasta em pó que dá volume texturizado e efeito fosco ao cabelo fino, ideal para comprimentos curtos a pelo queixo."
+    }
+   ]
+  },
+  {
+   "slug": "curls",
+   "nome": "CURLS",
+   "grupo": "Styling",
+   "subtitulo": "Definição para caracóis e ondas",
+   "descricao": "Para caracóis naturais e ondas modeladas: mais definição, elasticidade e brilho.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "ELASTIC Curl Spray",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Gel-spray de brilho para caracóis e ondas com mais definição e elasticidade; ideal antes do uso de ferro de encaracolar."
+    },
+    {
+     "nome": "DEFINE Curl Cream",
+     "tamanhos": [
+      "125 ml"
+     ],
+     "descricao": "Creme que define caracóis muito frisados sem os endurecer, deixando-os macios, brilhantes e bem definidos."
+    },
+    {
+     "nome": "CARIBBEAN Spray Wax",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Cera em spray que define caracóis, acalma ondas naturais e controla cabelo rebelde."
+    }
+   ]
+  },
+  {
+   "slug": "blowdry-airdry",
+   "nome": "BLOWDRY | AIRDRY",
+   "grupo": "Styling",
+   "subtitulo": "Para brushing, rolos e secagem ao ar",
+   "descricao": "Dão fixação, elasticidade e corpo; alguns reduzem o tempo de secagem. Para brushings expressivos ou looks suaves que secam ao ar.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "ROK Root Lifting Foam",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Espuma volumizadora para a raiz, com efeito imediato em cabelo seco ou toalha-seco."
+    },
+    {
+     "nome": "VELVET Mousse Soft",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Mousse de fixação flexível e natural com condicionador integrado; ideal para cabelo espesso ou mais difícil de controlar."
+    },
+    {
+     "nome": "VELVET Mousse Strong",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Mousse de fixação forte que dá volume na raiz sem apelmaçar, ideal para cabelo fino."
+    },
+    {
+     "nome": "ALPHA Setting Lotion",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Loção clássica de brushing que dá elasticidade e força, seca rapidamente e não deixa resíduos; base ideal para rolos."
+    },
+    {
+     "nome": "VITA Blowdry Cream",
+     "tamanhos": [
+      "125 ml"
+     ],
+     "descricao": "Creme de brushing hidratante que combina cuidado e volume, com acabamento natural e sem apelmaçar."
+    }
+   ]
+  },
+  {
+   "slug": "sprays",
+   "nome": "SPRAYS",
+   "grupo": "Styling",
+   "subtitulo": "Acabamento e fixação",
+   "descricao": "Lacas de acabamento para fixar o look final, dar textura, volume e brilho, da fixação leve à extra forte.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "MERAK Dynamic Spray",
+     "tamanhos": [
+      "300 ml"
+     ],
+     "descricao": "Spray de fixação natural e dinâmica que dá estabilidade, corpo e brilho; seca em segundos sem deixar resíduos."
+    },
+    {
+     "nome": "VENTO Texture Spray",
+     "tamanhos": [
+      "300 ml"
+     ],
+     "descricao": "Spray de fixação forte para criar textura e fixar o look final, com pulverização fina e perfume subtil."
+    },
+    {
+     "nome": "MISTRAL Build up Spray",
+     "tamanhos": [
+      "300 ml"
+     ],
+     "descricao": "Spray de fixação extra-forte para dar volume na raiz; ideal para updos e penteados volumosos."
+    },
+    {
+     "nome": "SCIROCCO Lac Spray",
+     "tamanhos": [
+      "150 ml"
+     ],
+     "descricao": "Spray pump de fixação firme e brilho intenso, sem propulsor (reutilizável); ideal para destacar secções do cabelo."
+    }
+   ]
+  },
+  {
+   "slug": "shadows",
+   "nome": "SHADOWS",
+   "grupo": "Coloração profissional",
+   "subtitulo": "Sistema de coloração profissional",
+   "descricao": "Sistema de coloração profissional GLYNT: colorações permanentes, tonalizações intensivas, gloss líquido e sistema de loiros. Com menos tubos cobre-se uma gama muito vasta de tons, o que reduz stock e desperdício. As ferramentas digitais SHADOWS (assistente de fórmulas e calculadora de quantidades) ajudam o colorista a criar tons à medida com rigor.",
+   "ingredientes": [],
+   "profissional": true,
+   "produtos": [
+    {
+     "nome": "SHADOWS Coloração Permanente",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Coloração em creme permanente, com cobertura uniforme e brilho intenso.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Soft Permanent",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Tonalização intensiva para reflexos e brilho com menor agressividade.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Mix Tones",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Tons de mistura para corrigir, intensificar ou criar nuances à medida.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Liquid Colour Gloss",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Gloss líquido que dá força de cor e brilho.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Brilliant Eyes",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Coloração para sobrancelhas e pestanas, em Black, Blue Black, Graphite, Brown e Light Brown.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Liquid Colour Gloss Clear Tone",
+     "tamanhos": [
+      "500 ml"
+     ],
+     "descricao": "Tom transparente do gloss líquido, para dar brilho e diluir a cor.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Liquid Colour Gloss Developer",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Revelador para o gloss líquido SHADOWS.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "Cream Oxydant 6%",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Oxidante em creme a 6% para a coloração SHADOWS.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "Cream Oxydant 9%",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Oxidante em creme a 9% para a coloração SHADOWS.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "Cream Oxydant 12%",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Oxidante em creme a 12% para a coloração SHADOWS.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Energizer 2%",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Ativador a 2% para a tonalização SHADOWS.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Colour Ex",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Remove manchas de coloração da pele.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS Thickener Additive",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Aditivo para engrossar a mistura de cor.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "SHADOWS pH Transformer Additive",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Aditivo que ajusta o pH da mistura de cor.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "MAGNUM BLOND",
+     "tamanhos": [
+      "450 g"
+     ],
+     "descricao": "Pó descolorante GLYNT.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "PLATINUM BLOND",
+     "tamanhos": [
+      "450 g"
+     ],
+     "descricao": "Pó descolorante GLYNT para loiros platinados.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "ULTRALIFT Developer 3%",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Revelador a 3% para descoloração.",
+     "uso": "Salão"
+    }
+   ]
+  },
+  {
+   "slug": "mangala",
+   "nome": "MANGALA",
+   "grupo": "Coloração profissional",
+   "subtitulo": "Tratamento tonalizante: cuidado e cor num só passo",
+   "descricao": "Refresca a cor entre visitas ao salão, intensifica um tom ou acrescenta uma nuance subtil. Aplica-se como um condicionador, depois do shampoo, durante 5 a 15 minutos. Não precisa de mistura. 11 tons, que o salão pode também combinar numa fórmula personalizada.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "MANGALA Snow",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Neutraliza o amarelo em loiros claros, com efeito prateado."
+    },
+    {
+     "nome": "MANGALA Platin Blond",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Brilho platinado frio em cabelos claros."
+    },
+    {
+     "nome": "MANGALA Beige Blond",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Reflexo bege suave no loiro."
+    },
+    {
+     "nome": "MANGALA Sun Blond",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Calor dourado e solar no loiro."
+    },
+    {
+     "nome": "MANGALA Rosegold",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Reflexo rose gold em cabelos claros."
+    },
+    {
+     "nome": "MANGALA Aurora",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Rosa pastel em cabelos claros; tom bago em cabelos escuros."
+    },
+    {
+     "nome": "MANGALA Copper",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Do loiro acobreado ao cobre intenso."
+    },
+    {
+     "nome": "MANGALA Fire Red",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Vermelho intenso e brilhante."
+    },
+    {
+     "nome": "MANGALA Cherry",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Cereja intenso com reflexos frios; bordeaux em tons escuros."
+    },
+    {
+     "nome": "MANGALA Brunette",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Intensifica os reflexos castanhos quentes."
+    },
+    {
+     "nome": "MANGALA Espresso",
+     "tamanhos": [
+      "200 ml",
+      "1000 ml"
+     ],
+     "descricao": "Castanho escuro frio e saturado, com brilho."
+    },
+    {
+     "nome": "MANGALA Stones Shampoo",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Shampoo de cuidado da cor da linha MANGALA."
+    }
+   ]
+  },
+  {
+   "slug": "sun-tan",
+   "nome": "SUN TAN",
+   "grupo": "Pele",
+   "subtitulo": "Bronzeado sem sol",
+   "descricao": "Um tom bronzeado durante todo o ano, sem exposição UV.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "SUN Face Tan Water",
+     "tamanhos": [
+      "30 ml"
+     ],
+     "descricao": "Autobronzeador para rosto, pescoço e decote."
+    },
+    {
+     "nome": "SUN Body Tan Mousse",
+     "tamanhos": [
+      "200 ml"
+     ],
+     "descricao": "Mousse autobronzeadora para o corpo."
+    }
+   ]
+  },
+  {
+   "slug": "sensitive",
+   "nome": "SENSITIVE",
+   "grupo": "Pele",
+   "subtitulo": "Cuidado para pele sensível",
+   "descricao": "Linha suave para pele sensível, com óleos de jojoba e de meadowfoam que protegem o manto ácido e a barreira da pele. Pensada também para as mãos de quem trabalha no salão.",
+   "ingredientes": [
+    "Óleo de jojoba",
+    "Óleo de meadowfoam"
+   ],
+   "produtos": [
+    {
+     "nome": "SENSITIVE Shower Gel",
+     "tamanhos": [
+      "250 ml"
+     ],
+     "descricao": "Gel de limpeza para pele seca e sensível."
+    },
+    {
+     "nome": "SENSITIVE Jojoba Fluid",
+     "tamanhos": [
+      "100 ml"
+     ],
+     "descricao": "Óleo para pele seca e sensível."
+    },
+    {
+     "nome": "SENSITIVE Hand & Nail Balm",
+     "tamanhos": [
+      "125 ml"
+     ],
+     "descricao": "Creme de mãos para mãos secas e sensíveis."
+    },
+    {
+     "nome": "SENSITIVE Eye Cream",
+     "tamanhos": [
+      "15 ml"
+     ],
+     "descricao": "Creme de olhos para pele seca e sensível."
+    }
+   ]
+  },
+  {
+   "slug": "ondulacao",
+   "nome": "Ondulação permanente",
+   "grupo": "Técnico",
+   "subtitulo": "BiPhas, TRI-PERM e TWISTER",
+   "descricao": "Sistemas GLYNT de ondulação permanente para o salão: BiPhas, TRI-PERM (versões soft para cabelo sensível) e TWISTER, para volume na raiz.",
+   "ingredientes": [],
+   "profissional": true,
+   "produtos": [
+    {
+     "nome": "BiPhas Basis 0+",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Loção de ondulação BiPhas para cabelo forte ou difícil de ondular.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "BiPhas Basis 1+",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Loção de ondulação BiPhas para cabelo normal.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "BiPhas Basis 2+",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Loção de ondulação BiPhas para cabelo poroso ou pintado.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "BiPhas Activator",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Ativador do sistema BiPhas.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "BiPhas Neutraliser",
+     "tamanhos": [
+      "500 ml"
+     ],
+     "descricao": "Fixador do sistema BiPhas.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TRI-PERM Soft 0 sensitive",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Ondulação suave TRI-PERM para cabelo natural resistente.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TRI-PERM Soft 1 sensitive",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Ondulação suave TRI-PERM para cabelo normal.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TRI-PERM Soft 2 sensitive",
+     "tamanhos": [
+      "Uso profissional"
+     ],
+     "descricao": "Ondulação suave TRI-PERM para cabelo pintado ou sensibilizado.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TRI-PERM Neutraliser",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Fixador do sistema TRI-PERM.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TWISTER Root Lift Gel",
+     "tamanhos": [
+      "500 ml"
+     ],
+     "descricao": "Gel para ondulação na raiz, para volume duradouro.",
+     "uso": "Salão"
+    },
+    {
+     "nome": "TWISTER Express Neutraliser",
+     "tamanhos": [
+      "1000 ml"
+     ],
+     "descricao": "Fixador rápido do sistema TWISTER.",
+     "uso": "Salão"
+    }
+   ]
+  },
+  {
+   "slug": "ferramentas",
+   "nome": "Ferramentas",
+   "grupo": "Ferramentas",
+   "subtitulo": "Secadores profissionais para o salão",
+   "descricao": "Ferramentas elétricas profissionais com a assinatura GLYNT, para um brushing rápido, leve e com brilho.",
+   "ingredientes": [],
+   "produtos": [
+    {
+     "nome": "Gamma+ XCELL Secador",
+     "tamanhos": [
+      "1 unidade"
+     ],
+     "uso": "Salão",
+     "descricao": "Secador profissional ultraleve (290 g) com motor digital de 110.000 rpm e apenas 1400 a 1600 W. Tecnologia de iões contra a eletricidade estática, 12 combinações de temperatura e velocidade com ecrã LED, 4 bocais e difusor incluídos."
+    }
+   ]
+  }
+ ],
+ "montra": [
+  "revital/revital-shampoo",
+  "hydro/hydro-conditioner",
+  "style-effect/pearl-gloss-gel",
+  "mangala/mangala-rosegold"
+ ],
+ "alternateName": [
+  "GLYNT Haircare",
+  "GLYNT Professional",
+  "Glynt"
+ ],
+ "pesquisas": [
+  "GLYNT Portugal",
+  "comprar GLYNT",
+  "distribuidor GLYNT Portugal",
+  "GLYNT SHADOWS",
+  "GLYNT MANGALA",
+  "produtos GLYNT para cabeleireiro"
+ ],
+ "faq": [
+  [
+   "De onde é a GLYNT?",
+   "A GLYNT é uma marca profissional alemã, criada em 1954, com cuidado capilar, styling e coloração SHADOWS para salões."
+  ],
+  [
+   "A GLYNT é cara?",
+   "A GLYNT é premium em qualidade e resultados, mas acessível face à qualidade que demonstra. É uma das melhores opções para rentabilizar o serviço e a revenda no salão."
   ]
+ ],
+ "ferramentasDigitais": [
+  {
+   "titulo": "Digital Mixing Corner",
+   "descricao": "Página central da GLYNT com acesso às calculadoras de fórmulas SHADOWS® e Liquid Colour Gloss.",
+   "url": "https://www.glynt.com/en/professionals/services-digital-tools/digital-mixing-corner",
+   "icone": "mistura"
+  },
+  {
+   "titulo": "SHADOWS® Formula Assistant",
+   "descricao": "Sugere a fórmula de coloração SHADOWS® mais indicada a partir do tom desejado, da base natural e da percentagem de brancos.",
+   "url": "https://www.glynt.com/en/professionals/shadows-formula-assistant/",
+   "icone": "assistente"
+  },
+  {
+   "titulo": "SHADOWS® Formula Calculator",
+   "descricao": "Calcula as gramagens exatas de cada componente para preparar a mistura de coloração SHADOWS®.",
+   "url": "https://www.glynt.com/professionals/shadows-mengenrechner/",
+   "icone": "balanca"
+  },
+  {
+   "titulo": "SHADOWS® Liquid Colour Gloss Calculator",
+   "descricao": "Calcula as gramagens exatas para preparar a mistura de glossing SHADOWS® Liquid Colour Gloss.",
+   "url": "https://www.glynt.com/professionals/shadows-liquids-mengenrechner/",
+   "icone": "gota"
+  }
+ ],
+ "selos": [
+  {
+   "icone": "glynt-vegan",
+   "titulo": "Vegan",
+   "texto": "Com poucas exceções, as fórmulas GLYNT são vegan."
+  },
+  {
+   "icone": "glynt-dermatologico",
+   "titulo": "Dermatologicamente testado",
+   "texto": "Fórmulas testadas e classificadas como muito bem toleradas."
+  },
+  {
+   "icone": "glynt-saloes",
+   "titulo": "Escolha n.º 1 dos salões",
+   "texto": "Vendida só em salões, por mais de 15.000 cabeleireiros."
+  }
+ ],
+ "descricaoGrupos": {
+  "Cuidado capilar": "Shampoos, condicionadores, máscaras e tratamentos para cada tipo de cabelo e couro cabeludo.",
+  "Styling": "Fixação, textura, volume, caracóis e acabamento.",
+  "Coloração profissional": "Coloração SHADOWS, tonalizantes MANGALA, oxidantes e descolorantes.",
+  "Pele": "Cuidado do corpo, pele sensível e autobronzeadores.",
+  "Técnico": "Ondulação permanente.",
+  "Ferramentas": "Secadores profissionais."
+ },
+ "catalogos": [
+  {
+   "titulo": "Catálogo GLYNT Haircare & Styling",
+   "descricao": "Todas as linhas de cuidado, coloração e styling GLYNT em português, com ingredientes, modo de uso e benefícios de cada produto.",
+   "ficheiro": "/assets/catalogos/glynt-haircare-styling-pt.pdf",
+   "idioma": "Português",
+   "paginas": 36,
+   "tamanho": "2,4 MB"
+  }
+ ]
 }

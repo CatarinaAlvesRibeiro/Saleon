@@ -85,24 +85,28 @@ eleventyExcludeFromCollections: true
 
     <section class="bloco" id="lista">
       <h2 class="bloco__titulo"><span>{{ icone("lista") }}</span>A minha encomenda</h2>
-      <p class="bloco__texto">Junta produtos ao longo da semana e envia tudo de uma vez.</p>
+      <p class="bloco__texto">Toca em <strong>+</strong> nos produtos que queres. Não pagas nada agora: enviamos-te a proposta com preços e condições antes de faturar.</p>
+      <div class="marcas-chips" data-marcas role="tablist" aria-label="Escolher marca"></div>
+      <ul class="montra" data-montra></ul>
+      <button type="button" class="montra-mais" data-montra-mais hidden>Ver mais produtos</button>
+      <p class="bloco__sub">Procuras um produto concreto?</p>
       <label class="procura"><span class="escondido">Procurar produto</span><input type="search" data-procura placeholder="Procurar produto…" autocomplete="off"></label>
       <ul class="produtos" data-resultados></ul>
       <div data-recomenda hidden>
         <p class="bloco__sub">Quem encomenda isto, costuma juntar</p>
         <ul class="produtos" data-recomenda-lista></ul>
       </div>
-      <div class="cesto">
-        <p class="bloco__sub">Lista de encomenda</p>
-        <p class="vazio" data-vazia>A lista está vazia. Procura um produto e junta-o.</p>
+      <div class="cesto" id="pedido">
+        <p class="bloco__sub">O meu pedido</p>
+        <p class="vazio" data-vazia>Ainda não juntaste produtos. Toca em + num produto acima.</p>
         <ul class="produtos produtos--cesto" data-itens></ul>
         <form name="encomenda-membro" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-encomenda hidden>
           <input type="hidden" name="form-name" value="encomenda-membro">
           <p class="escondido"><label>Não preencher <input name="bot-field"></label></p>
           <input type="hidden" name="salao"><input type="hidden" name="email"><input type="hidden" name="lista">
           <label class="campo">Nota para a SALE.ON (opcional)<textarea name="nota" rows="2"></textarea></label>
-          <button class="botao-cheio" type="submit">Enviar encomenda</button>
-          <p class="nota">A SALE.ON confirma a encomenda, os preços e a entrega por email.</p>
+          <button class="botao-cheio" type="submit">Enviar pedido de encomenda</button>
+          <p class="nota">Sem pagamento agora. A SALE.ON confirma disponibilidade, preços e entrega por email antes de faturar.</p>
         </form>
         <p class="aviso aviso--ok" data-ok hidden>Encomenda enviada. Entramos em contacto para confirmar.</p>
       </div>
@@ -168,6 +172,7 @@ eleventyExcludeFromCollections: true
     </footer>
   </div>
 </main>
+<a class="pedido-flutuante" href="#pedido" data-pedido-flutuante hidden>Ver o meu pedido · <b data-pedido-total>0</b></a>
 <script src="/assets/js/membros.js?v={{ versao }}" defer></script>
 </body>
 </html>

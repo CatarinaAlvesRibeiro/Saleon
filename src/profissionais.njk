@@ -24,12 +24,26 @@ permalink: /profissionais/
     </ul>
   </div>
 </section>
-<section class="secao secao--clara">
+{% if site.primeiraEncomenda.ativa %}
+<section class="secao secao--escura primeira" id="primeira-encomenda" style="--c: #2A2724">
+  <div class="envolve duas-colunas">
+    <div class="texto-longo">
+      <p class="sobretitulo">Ainda não trabalhas com a SALE.ON?</p>
+      <h2>{{ site.primeiraEncomenda.oferta }}</h2>
+      <p>Para salões e barbearias que ainda não conhecem as nossas marcas. Começa com uma primeira encomenda pensada para o teu salão.</p>
+      <div class="botoes"><a class="botao botao--claro" href="?campanha=primeira-encomenda#pedido" data-campanha="primeira-encomenda">Quero a minha primeira encomenda</a></div>
+    </div>
+    <ul class="lista-visto">{% for pt in site.primeiraEncomenda.pontos %}<li>{{ pt }}</li>{% endfor %}</ul>
+  </div>
+</section>
+{% endif %}
+<section class="secao secao--clara" id="pedido">
   <div class="envolve formulario-envolve">
     <h2>Pedir condições profissionais</h2>
     <p>Respondemos em 48 horas úteis.</p>
     <form name="profissionais" method="POST" action="/obrigado/" data-netlify="true" netlify-honeypot="bot-field" class="formulario" data-prefill>
       <input type="hidden" name="form-name" value="profissionais">
+      <input type="hidden" name="campanha" data-param="campanha">
       <p class="escondido"><label>Não preencher <input name="bot-field"></label></p>
       <label>Nome do salão ou barbearia<input name="salao" required></label>
       <label>O teu nome<input name="nome" required autocomplete="name"></label>

@@ -1022,3 +1022,27 @@ body:not(.aprender-aberto) .video__capa--vimeo iframe { display: none; }
 .campanha-membro__acoes { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 12px; }
 
 
+
+/* Formações: frase de impacto, ocupação real e presença */
+.lista-calendario__texto { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; flex: 1 1 320px; }
+.lista-calendario__data::after { content: " —"; font-weight: 400; }
+.lista-calendario__gancho, .ocupacao { flex-basis: 100%; }
+.lista-calendario__gancho { font-size: .92em; opacity: .8; line-height: 1.45; }
+.ocupacao { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; max-width: 360px; }
+.ocupacao__barra { height: 6px; border-radius: 999px; background: rgba(255,255,255,.18); overflow: hidden; }
+.ocupacao__barra i { display: block; height: 100%; border-radius: inherit; background: #E8A48F; }
+.ocupacao--quente .ocupacao__barra i { background: #F07A5A; }
+.ocupacao__texto { font-size: .85em; }
+.ocupacao--quente .ocupacao__texto { color: #F6B39F; font-weight: 600; }
+.ao-vivo { display: inline-flex; align-items: center; gap: 8px; font-size: .9em; margin: 0 0 18px; color: #F6B39F; }
+.ao-vivo::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #4CD07D; box-shadow: 0 0 0 4px rgba(76,208,125,.2); }
+.ao-vivo[hidden] { display: none; }
+
+/* Etiqueta lateral: primeira encomenda (acompanha a navegação) */
+.etiqueta-lateral { position: fixed; right: 0; top: 50%; z-index: 55; transform: translateY(-50%); writing-mode: vertical-rl; transform-origin: center; display: flex; align-items: center; gap: 10px; padding: 18px 10px; border-radius: 14px 0 0 14px; background: #A8432C; color: #fff; font: 700 12.5px/1 "DM Sans", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; box-shadow: -6px 8px 24px rgba(0,0,0,.18); }
+.etiqueta-lateral span { padding: 6px 4px; border-radius: 8px; background: rgba(255,255,255,.18); }
+.etiqueta-lateral:hover { background: #95391f; color: #fff; }
+@media (prefers-reduced-motion: no-preference) { .etiqueta-lateral { animation: etiquetaEntra .6s ease 1.2s both; } }
+@keyframes etiquetaEntra { from { transform: translate(100%, -50%); } to { transform: translate(0, -50%); } }
+.etiqueta-lateral__mais { font-style: normal; }
+.caixa-modelo { margin: 18px 0; padding: 18px 20px; border-radius: 14px; background: #F1ECE5; font-size: .95em; }

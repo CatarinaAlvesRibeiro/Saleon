@@ -126,3 +126,22 @@ a { color: inherit; text-decoration: none; }
 .procura--topo input { display: block; width: 100%; padding: 15px 18px 15px 46px; font: inherit; font-size: 16px; border: 0; border-radius: 999px; background: var(--papel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231C1A1F' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E") 16px center / 20px no-repeat; color: var(--tinta); outline: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 .chips a { padding: 10px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; background: rgba(250,248,245,.12); border: 1px solid rgba(250,248,245,.22); }
+
+/* Montra de produtos na encomenda (área de cliente) */
+.marcas-chips { display: flex; gap: 8px; overflow-x: auto; margin: 0 -18px 12px; padding: 0 18px 4px; scrollbar-width: none; }
+.marcas-chips::-webkit-scrollbar { display: none; }
+.marcas-chips button { flex: 0 0 auto; padding: 9px 14px; border-radius: 999px; border: 1px solid rgba(250,248,245,.3); background: transparent; color: var(--papel); font: 600 13px/1 "Arimo", Arial, sans-serif; cursor: pointer; }
+.marcas-chips button[aria-selected="true"] { background: var(--papel); color: var(--tinta); border-color: var(--papel); }
+.montra { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (min-width: 640px) { .montra { grid-template-columns: repeat(3, 1fr); } }
+.montra li { position: relative; display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: rgba(250,248,245,.08); border: 1px solid transparent; }
+.montra li.na-lista { border-color: var(--cobre-claro); }
+.montra img { width: 100%; aspect-ratio: 1; object-fit: contain; background: var(--papel); display: block; }
+.montra__nome { padding: 9px 10px 12px; font-size: 13px; line-height: 1.3; font-weight: 600; }
+.montra__nome small { display: block; font-weight: 400; opacity: .65; font-size: 11.5px; margin-top: 2px; }
+.montra__mais { position: absolute; top: 8px; right: 8px; width: 38px; height: 38px; border-radius: 50%; border: 0; background: var(--cobre); color: #fff; font: 700 20px/1 "Arimo", Arial, sans-serif; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+.na-lista .montra__mais { font-size: 15px; background: var(--papel); color: var(--tinta); }
+.montra-mais { display: block; width: 100%; margin-top: 12px; min-height: 46px; border-radius: 14px; border: 1px solid rgba(250,248,245,.35); background: transparent; color: var(--papel); font: 700 13px/1 "Arimo", Arial, sans-serif; cursor: pointer; }
+.montra-mais[hidden] { display: none; }
+.pedido-flutuante { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 30; padding: 14px 22px; border-radius: 999px; background: var(--cobre); color: #fff; font: 700 14px/1 "Arimo", Arial, sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.4); white-space: nowrap; }
+.pedido-flutuante[hidden] { display: none; }

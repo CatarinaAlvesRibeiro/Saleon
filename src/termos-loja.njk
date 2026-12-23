@@ -11,56 +11,86 @@ permalink: /termos-loja/
   <div class="envolve">
     {{ m.migalhas([{nome: "Termos da Loja", url: "/termos-loja/"}]) }}
     <h1>Termos e Condições da Loja Online</h1>
-    <p class="heroi__lead">Última atualização: novembro de 2026</p>
+    <p class="heroi__lead">Última atualização: dezembro de 2026</p>
   </div>
 </section>
 <section class="secao">
   <div class="envolve">
     <div class="texto-longo">
-      <p>Estes Termos e Condições regem a compra de produtos através da loja online disponível em {{ site.url }}/loja/, operada por <strong>{{ site.razaoSocial }}</strong>, NIF {{ site.nif }}, com sede em {{ site.morada.rua }}, {{ site.morada.codigoPostal }} {{ site.morada.localidade }}, Portugal ("SALE.ON", "nós").</p>
-      <p>Ao efetuar uma encomenda através deste website, aceitas os termos descritos nesta página.</p>
+      <h2>1. Quem somos</h2>
+      <p>A loja online disponível em {{ site.url }}/loja/ é operada por <strong>{{ site.razaoSocial }}</strong>, NIF {{ site.nif }}, com sede em {{ site.morada.rua }}, {{ site.morada.codigoPostal }} {{ site.morada.localidade }}, Portugal ("SALE.ON", "nós").</p>
+      <p>Contactos: <a href="mailto:{{ site.emailLoja }}">{{ site.emailLoja }}</a> e a nossa <a href="/contacto/">página de contacto</a>.</p>
+      <p>Ao fazer uma encomenda na loja online, aceitas estes Termos e Condições. Estes termos aplicam-se às compras feitas por consumidores na loja online. As encomendas de salões e barbearias feitas através da equipa comercial ou da área de cliente seguem as condições comerciais acordadas com cada cliente profissional (ver ponto 11).</p>
 
-      <h2>1. Produtos disponíveis para venda online</h2>
-      <p>A loja online da SALE.ON disponibiliza para venda direta os produtos das marcas <strong>CALECIM®</strong> (gama capilar) e <strong>Graham Hill</strong>. As restantes marcas representadas pela SALE.ON (GLYNT, O&amp;M, PAHI) destinam-se a uso e venda em salões profissionais parceiros, não estando disponíveis para compra direta neste website; contacta-nos para mais informação sobre como adquiri-las.</p>
+      <h2>2. Produtos à venda online</h2>
+      <p>Na loja online vendemos diretamente ao público os produtos CALECIM® (gama capilar) e Graham Hill. As restantes marcas representadas pela SALE.ON (GLYNT, O&amp;M, TAKUMI e PAHI) destinam-se a uso e venda em salões profissionais e não estão à venda ao público na loja online.</p>
+      <p>As imagens dos produtos são ilustrativas. Podem existir pequenas diferenças de cor ou de embalagem em relação ao produto entregue, sem alteração das suas características.</p>
 
-      <h2>2. Preços</h2>
-      <p>Todos os preços apresentados na loja estão expressos em euros (€) e incluem o IVA à taxa legal em vigor, salvo indicação em contrário. Os custos de envio, quando aplicáveis, são indicados antes da finalização da compra, no processo de checkout. A SALE.ON reserva-se o direito de alterar os preços em qualquer momento, sem efeitos retroativos sobre encomendas já confirmadas.</p>
+      <h2>3. Preços</h2>
+      <p>Os preços estão em euros (€) e incluem IVA à taxa legal em vigor. Os portes de envio, quando existam, são indicados antes de confirmares a encomenda. O preço a pagar é sempre o que aparece no resumo final da encomenda.</p>
 
-      <h2>3. Processo de encomenda e pagamento</h2>
-      <p>A encomenda é efetuada através do processo de checkout disponível na loja online. O pagamento é processado de forma segura pela <strong>Stripe</strong>, que aceita os métodos de pagamento indicados no momento da compra (cartão de crédito/débito e outros meios disponíveis). A SALE.ON não tem acesso aos dados completos do teu cartão.</p>
-      <p>A encomenda só é considerada confirmada após a confirmação do pagamento. Receberás um email de confirmação com os detalhes da encomenda.</p>
+      <h2>4. Encomenda</h2>
+      <p>Escolhes os produtos, indicas os dados de entrega e faturação e confirmas a encomenda. Depois de confirmada, recebes um email com o resumo. A encomenda fica concluída quando o pagamento é confirmado, salvo no pagamento por transferência bancária (ver ponto 5).</p>
 
-      <h2>4. Entrega</h2>
-      <p>As encomendas são entregues no endereço indicado no momento da compra. Os prazos e custos de entrega são apresentados no checkout antes da confirmação da compra e podem variar em função do destino e do transportador utilizado. A SALE.ON não se responsabiliza por atrasos causados por terceiros (transportadoras) ou por erros no endereço de entrega fornecido pelo cliente.</p>
+      <h2>5. Pagamento</h2>
+      <p>Os métodos de pagamento disponíveis são os indicados no checkout no momento da compra, e podem incluir:</p>
+      <ul>
+        <li><strong>MB WAY</strong>: pagamento imediato através da app MB WAY.</li>
+        <li><strong>Klarna</strong>: pagamento a prestações ou pagamento posterior, de acordo com as condições da Klarna. A Klarna decide a aprovação e pode fazer uma verificação de crédito. As condições do serviço são as da Klarna, que conheces antes de confirmar.</li>
+        <li><strong>Transferência bancária</strong>: enviamos-te os dados bancários no email de confirmação. A encomenda é expedida depois de recebermos o pagamento. Se não recebermos o pagamento em 3 dias úteis, a encomenda é cancelada.</li>
+        <li><strong>Cartão de débito ou crédito</strong>.</li>
+      </ul>
+      <p>Os pagamentos online são processados por prestadores de pagamento certificados. A SALE.ON não vê nem guarda os dados completos do teu cartão ou da tua conta.</p>
+      <p>A fatura é emitida em nome e com o NIF que indicares na encomenda e enviada por email.</p>
 
-      <h2>5. Direito de livre resolução (devolução)</h2>
-      <p>Nos termos do Decreto-Lei n.º 24/2014, tens o direito de resolver o contrato de compra sem necessidade de indicar motivo, no prazo de <strong>14 dias</strong> a contar da data de receção do produto.</p>
-      <p>Para exercer este direito, contacta-nos através de <a href="mailto:{{ site.emailLoja }}">{{ site.emailLoja }}</a>, indicando o número da encomenda. O produto deve ser devolvido na sua embalagem original, não usado e em condições de ser revendido. Os custos de devolução são, salvo indicação em contrário, da responsabilidade do cliente.</p>
-      <p>Após a receção e verificação do produto devolvido, procederemos ao reembolso do valor pago, utilizando o mesmo método de pagamento da compra original, no prazo máximo de 14 dias.</p>
-      <p><strong>Exceções ao direito de devolução:</strong> por razões de higiene e segurança, produtos que tenham sido abertos, usados ou cuja embalagem de proteção de higiene tenha sido retirada não podem ser devolvidos, salvo em caso de defeito do produto.</p>
+      <h2>6. Entrega</h2>
+      <p>Expedimos as encomendas em <strong>3 a 5 dias úteis</strong> após a confirmação do pagamento, para moradas em Portugal Continental. Para as Regiões Autónomas, o prazo e os portes são indicados antes da confirmação da encomenda.</p>
+      <p>Quando a encomenda sair, enviamos-te a informação de expedição. Se a entrega não for possível por ausência ou morada incorreta, a transportadora deixa um aviso ou entra em contacto contigo.</p>
+      <p>Ao receberes a encomenda, verifica a embalagem. Se estiver danificada, regista essa indicação junto da transportadora e contacta-nos (ver ponto 8).</p>
 
-      <h2>6. Produtos com defeito ou não conformes</h2>
-      <p>Se receberes um produto danificado, com defeito ou diferente do que encomendaste, contacta-nos no prazo de 48 horas através de <a href="mailto:{{ site.emailLoja }}">{{ site.emailLoja }}</a>, com fotografias do produto e da embalagem, para procedermos à substituição ou reembolso, sem custos adicionais para ti.</p>
+      <h2>7. Direito de livre resolução (devolução)</h2>
+      <p>Nos termos do Decreto-Lei n.º 24/2014, de 14 de fevereiro, tens <strong>14 dias</strong> a contar da data em que recebes os produtos para desistir da compra, sem indicar motivo.</p>
+      <p>Para isso, envia-nos uma declaração clara (por email para <a href="mailto:{{ site.emailLoja }}">{{ site.emailLoja }}</a>), por exemplo com o modelo abaixo. Depois tens 14 dias para nos devolver os produtos. Os custos da devolução são da tua responsabilidade.</p>
+      <p>Reembolsamos todos os pagamentos recebidos, incluindo os portes de envio standard, no prazo de 14 dias a contar da tua comunicação, pelo mesmo meio de pagamento. Podemos esperar pela receção dos produtos (ou pela prova de envio) antes de reembolsar.</p>
+      <p><strong>Exceção:</strong> por razões de saúde e higiene, não podem ser devolvidos produtos de cosmética e higiene que tenham sido abertos ou cujo selo tenha sido retirado depois da entrega.</p>
+      <p>Respondes pela perda de valor dos produtos que resulte de manipulação além do necessário para verificar a sua natureza e características.</p>
+      <div class="caixa-modelo">
+        <p><strong>Modelo de formulário de livre resolução</strong> (só preencher se quiseres desistir da compra)</p>
+        <p>Para: {{ site.razaoSocial }}, {{ site.morada.rua }}, {{ site.morada.codigoPostal }} {{ site.morada.localidade }}, {{ site.emailLoja }}<br>
+        Pela presente comunico que desisto do contrato de compra dos seguintes bens: …<br>
+        Encomendado em … / recebido em …<br>
+        Nome: …<br>
+        Morada: …<br>
+        Assinatura (só no caso de envio em papel): …<br>
+        Data: …</p>
+      </div>
 
-      <h2>7. Garantia</h2>
-      <p>Os produtos vendidos beneficiam da garantia legal aplicável aos bens de consumo, nos termos da legislação portuguesa em vigor.</p>
+      <h2>8. Produtos danificados, com defeito ou diferentes</h2>
+      <p>Se receberes um produto danificado, com defeito ou diferente do encomendado, contacta-nos o mais depressa possível, de preferência nas 48 horas seguintes, para <a href="mailto:{{ site.emailLoja }}">{{ site.emailLoja }}</a>, com fotografias do produto e da embalagem. Sem custos para ti, substituímos o produto ou devolvemos o valor pago.</p>
 
-      <h2>8. Disponibilidade dos produtos</h2>
-      <p>Apesar dos nossos melhores esforços para manter a informação de stock atualizada, pode ocorrer indisponibilidade de algum produto após a encomenda. Nesse caso, contactar-te-emos para propor uma alternativa, um prazo de entrega diferido ou o reembolso integral do valor pago.</p>
+      <h2>9. Garantia</h2>
+      <p>Os produtos têm a garantia legal de conformidade prevista no Decreto-Lei n.º 84/2021, de 18 de outubro: <strong>3 anos</strong> a contar da entrega. Em produtos com prazo de validade, a conformidade é avaliada dentro desse prazo e de acordo com as condições de utilização e conservação indicadas na embalagem.</p>
 
-      <h2>9. Dados pessoais</h2>
-      <p>O tratamento dos teus dados pessoais no âmbito de uma compra é feito nos termos descritos na nossa <a href="/privacidade/">Política de Privacidade</a>.</p>
+      <h2>10. Disponibilidade</h2>
+      <p>Se um produto ficar indisponível depois da tua encomenda, contactamos-te para propor uma alternativa ou devolver o valor pago desse produto.</p>
 
-      <h2>10. Resolução de litígios</h2>
-      <p>Em caso de litígio de consumo, podes recorrer a uma entidade de Resolução Alternativa de Litígios (RAL). Podes consultar a lista de entidades disponíveis e mais informação no <a href="https://www.consumidor.gov.pt" rel="noopener">Portal do Consumidor</a> ou na Plataforma Europeia de Resolução de Litígios em Linha, em <a href="https://ec.europa.eu/consumers/odr" rel="noopener">ec.europa.eu/consumers/odr</a>. Podes também apresentar a tua reclamação através do Livro de Reclamações Eletrónico, em <a href="https://www.livroreclamacoes.pt" rel="noopener">livroreclamacoes.pt</a>.</p>
+      <h2>11. Clientes profissionais (salões e barbearias)</h2>
+      <p>Os pedidos de encomenda feitos através da equipa comercial da SALE.ON ou da área de cliente não envolvem pagamento no momento do pedido. A SALE.ON confirma disponibilidade, preços, condições de pagamento e entrega antes de faturar. Estas vendas são entre profissionais e regem-se pelas condições comerciais acordadas com cada cliente. O direito de livre resolução do ponto 7 aplica-se apenas a consumidores.</p>
 
-      <h2>11. Lei aplicável e foro competente</h2>
-      <p>Estes termos são regidos pela lei portuguesa. Para a resolução de qualquer litígio emergente destes termos, é competente o foro da comarca de residência do consumidor, nos termos da lei aplicável.</p>
+      <h2>12. Dados pessoais</h2>
+      <p>Tratamos os teus dados para processar a encomenda, nos termos da nossa <a href="/privacidade/">Política de Privacidade</a>.</p>
 
-      <h2>12. Contactos</h2>
-      <p>Para qualquer questão sobre a loja online, encomendas ou devoluções, contacta-nos através de <a href="mailto:{{ site.emailLoja }}">{{ site.emailLoja }}</a> ou através da página de <a href="/contacto/">contacto</a>.</p>
+      <h2>13. Reclamações e resolução de litígios</h2>
+      <p>Podes apresentar uma reclamação no <a href="https://www.livroreclamacoes.pt" rel="noopener">Livro de Reclamações Eletrónico</a>.</p>
+      <p>Em caso de litígio de consumo, podes recorrer a uma entidade de Resolução Alternativa de Litígios de consumo (RAL), nomeadamente o CNIACC, Centro Nacional de Informação e Arbitragem de Conflitos de Consumo (<a href="https://www.cniacc.pt" rel="noopener">www.cniacc.pt</a>). A lista completa de entidades RAL está disponível no <a href="https://www.consumidor.gov.pt" rel="noopener">Portal do Consumidor</a>.</p>
 
-      <p class="nota">Esta página tem caráter informativo geral e não substitui aconselhamento jurídico.</p>
+      <h2>14. Lei aplicável</h2>
+      <p>Estes termos regem-se pela lei portuguesa, sem prejuízo dos direitos que a lei do teu país de residência te garanta enquanto consumidor.</p>
+
+      <h2>15. Alterações</h2>
+      <p>Podemos atualizar estes termos. Aplica-se a versão em vigor no momento da tua encomenda.</p>
+
+      <p class="nota-legal">Esta página tem caráter informativo e não substitui aconselhamento jurídico.</p>
     </div>
   </div>
 </section>

@@ -112,7 +112,29 @@
     const rec = [...urls].map((u) => produtos.find((p) => p.u === u)).filter(Boolean);
     $("[data-recomenda]").hidden = rec.length === 0;
     $("[data-recomenda-lista]").innerHTML = rec.slice(0, 4).map((p) => linha(p, `<button type="button" class="juntar" data-juntar="${p.u}">Juntar</button>`)).join("");
+    montra();
+    const total = lista.reduce((t, x) => t + x.q, 0), pf = $("[data-pedido-flutuante]");
+    if (pf) { pf.hidden = total === 0; $("[data-pedido-total]").textContent = total + (total === 1 ? " produto" : " produtos"); }
   };
+  // --- Montra: produtos visíveis por marca, com "+" para juntar ---
+  let marcaAtiva = null, montraTodos = false;
+  const MARCAS_FORA = ["TAKUMI & PAHI"]; // mobiliário é por orçamento
+  const montra = () => {
+    const caixa = $("[data-montra]"); if (!caixa || !produtos.length) return;
+    const marcas = [...new Set(produtos.map((p) => p.m))].filter((m) => !MARCAS_FORA.includes(m));
+    if (!marcaAtiva) marcaAtiva = marcas[0];
+    $("[data-marcas]").innerHTML = marcas.map((m) => `<button type="button" role="tab" data-marca="${esc(m)}" aria-selected="${m === marcaAtiva}">${esc(m)}</button>`).join("");
+    const daMarca = produtos.filter((p) => p.m === marcaAtiva);
+    const ver = montraTodos ? daMarca : daMarca.slice(0, 12);
+    const qtd = Object.fromEntries(lista.map((x) => [x.u, x.q]));
+    caixa.innerHTML = ver.map((p) => `<li${qtd[p.u] ? ' class="na-lista"' : ""}><img src="${p.i || ""}" alt="" loading="lazy"><span class="montra__nome">${esc(p.n)}<small>${esc(p.l)}</small></span><button type="button" class="montra__mais" data-juntar="${p.u}" aria-label="Juntar ${esc(p.n)}">${qtd[p.u] ? qtd[p.u] : "+"}</button></li>`).join("");
+    const mais = $("[data-montra-mais]"); mais.hidden = montraTodos || daMarca.length <= 12;
+    mais.textContent = `Ver os ${daMarca.length} produtos ${marcaAtiva}`;
+  };
+  document.addEventListener("click", (e) => {
+    const m = e.target.closest("[data-marca]"); if (m) { marcaAtiva = m.dataset.marca; montraTodos = false; montra(); }
+    if (e.target.closest("[data-montra-mais]")) { montraTodos = true; montra(); }
+  });
   const alertas = () => {
     const a = [];
     if (ultima) { const dias = Math.floor((Date.now() - ultima.quando) / 864e5); a.push(`A tua última encomenda foi ${dias === 0 ? "hoje" : "há " + dias + (dias === 1 ? " dia" : " dias")} (${ultima.itens} ${ultima.itens === 1 ? "produto" : "produtos"}). Confirma se ainda tens stock.`); }

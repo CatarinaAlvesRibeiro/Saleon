@@ -39,3 +39,18 @@ body.pg-capa { padding-bottom: 0; }
 
 /* 4. Logótipo da marca mais contido no topo da página */
 .abertura__logo { max-height: 64px; width: auto; max-width: 75%; }
+
+/* Formações em cartões (estilo reserva) */
+.lista-calendario { padding: 0; }
+.lista-calendario__item { display: grid !important; grid-template-columns: 58px 1fr; gap: 6px 14px !important; padding: 16px !important; margin-bottom: 12px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); list-style: none; }
+.lista-calendario__item::before { display: none !important; }
+.lista-calendario__texto { display: contents; }
+.lista-calendario__data { grid-row: 1 / span 3; align-self: start; text-align: center; padding: 8px 4px; border-radius: 12px; background: rgba(232,164,143,.16); color: #F6B39F; font-size: 14px; line-height: 1.15; text-transform: uppercase; }
+.lista-calendario__data::after { content: none !important; }
+.lista-calendario__titulo { font-weight: 700; font-size: 16px; line-height: 1.25; }
+.lista-calendario__gancho { font-size: 14px; }
+.ocupacao { grid-column: 2; }
+.lista-calendario__item .botao { grid-column: 1 / -1; width: 100%; text-align: center; margin-top: 6px; min-height: 46px; display: grid; place-items: center; }
+.etiqueta-lateral { top: auto; bottom: calc(96px + env(safe-area-inset-bottom)); transform: none; padding: 12px 7px; font-size: 11px; gap: 6px; animation: none !important; }
+.etiqueta-lateral__mais { display: none; }
+.etiqueta-lateral span { background: none; padding: 0; }

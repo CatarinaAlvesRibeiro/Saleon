@@ -188,3 +188,23 @@ document.querySelectorAll("a[data-formacao]").forEach((a) => {
 });
 
 
+
+// Academy: quantas pessoas estão a ver o calendário agora (contagem real, só aparece se houver outras pessoas).
+(function () {
+  var el = document.querySelector("[data-ao-vivo]");
+  if (!el || !window.fetch) return;
+  var id;
+  try { id = sessionStorage.getItem("saleon-vis"); } catch (e) {}
+  if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); try { sessionStorage.setItem("saleon-vis", id); } catch (e) {} }
+  function sinal() {
+    if (document.hidden) return;
+    fetch("/.netlify/functions/presenca", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pagina: el.getAttribute("data-ao-vivo"), id: id }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        var outras = (d.agora || 0) - 1;
+        el.hidden = outras < 1;
+        el.textContent = outras === 1 ? "Mais 1 pessoa está a ver estas formações agora." : "Mais " + outras + " pessoas estão a ver estas formações agora.";
+      }).catch(function () {});
+  }
+  sinal(); setInterval(sinal, 45000);
+})();
