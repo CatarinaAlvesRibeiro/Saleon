@@ -83,3 +83,4 @@
   .hm-tabs svg { width: 23px; height: 23px; }
   .hm-tabs a.hm-tabs__cliente span { width: 44px; height: 30px; border-radius: 999px; display: grid; place-items: center; background: var(--cobre); color: #fff; }
 }
+@media (max-width: 760px) { .hm .formacoes__gancho { display: block; margin-top: 5px; font-style: normal; font-size: 13px; line-height: 1.4; opacity: .82; } .hm .hm-formacoes li a { align-items: flex-start; } .hm .hm-formacoes__ir { align-self: center; } }

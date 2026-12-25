@@ -56,3 +56,21 @@ body.pg-capa { padding-bottom: 0; }
 .etiqueta-lateral span { background: none; padding: 0; }
 .kits { grid-template-columns: 1fr !important; }
 .kit { aspect-ratio: 4 / 5; }
+
+/* Cartões de categoria: só o nome, legível */
+.grupo-cartao { aspect-ratio: 1 / 1; }
+.grupo-cartao__desc, .grupo-cartao__n { display: none; }
+.grupo-cartao::after { background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,.72) 100%); }
+.grupo-cartao__texto { left: 14px; right: 14px; bottom: 14px; }
+.grupo-cartao__nome { font-family: "DM Sans", Arial, sans-serif; font-size: 17px; font-weight: 700; text-transform: none; letter-spacing: 0; line-height: 1.15; }
+
+/* Cartões de linha (gamas): imagem até à margem, sem espaço vazio */
+.linha-cartao { padding: 0 !important; gap: 0 !important; height: auto; }
+.linha-cartao .montra, .linha-cartao .cena, .linha-cartao > img { margin: 0 !important; border-radius: 0 !important; width: 100%; }
+.linha-cartao__texto { padding: 10px 12px 12px !important; gap: 2px !important; flex: 0 0 auto !important; }
+.linha-cartao__nome { font-family: "DM Sans", Arial, sans-serif !important; font-size: 15px !important; font-weight: 700 !important; text-transform: none !important; letter-spacing: 0 !important; line-height: 1.2; }
+.linha-cartao__n { font-size: 12.5px; font-weight: 600; }
+.grelha--linhas { align-items: start; }
+
+/* Welcome Boxes: texto legível sobre a imagem */
+.kit::before { background: linear-gradient(180deg, rgba(0,0,0,0) 20%, color-mix(in srgb, var(--c) 70%, #000) 62%, color-mix(in srgb, var(--c) 55%, #000) 100%) !important; }
