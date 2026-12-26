@@ -409,6 +409,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
       <div class="cartao"><b>Para levar para casa</b><div data-casa style="display:flex;flex-direction:column;gap:10px"></div></div>
       <button type="button" class="cta cobre">Guardar ficha e enviar rotina</button>
       <button type="button" class="sec">Agendar a próxima visita · 4 semanas</button>
+      <a class="sec" href="/previa/clientes/" style="text-decoration:none">Ver todas as fichas na área de cliente</a>
     </div>
   </div>
 </section>
@@ -483,6 +484,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     $('[data-nav]').hidden=pro||!$('.ecra.on').hasAttribute('data-com-nav'); window.scrollTo(0,0);
   })});
 
+  if(/modo=pro/.test(location.search)){var bp=$('[data-modo="pro"]');if(bp)bp.click();}
   // Ícones simples para as opções
   var I={
     liso:'<path d="M8 3v18M12 3v18M16 3v18"/>',

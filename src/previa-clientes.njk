@@ -1,0 +1,321 @@
+---
+permalink: /previa/clientes/
+eleventyExcludeFromCollections: true
+---
+{#- Protótipo do separador "Clientes" da área de cliente (CRM dos salões ligado ao HairID). Página escondida, sem indexação, dados de exemplo. -#}
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Área de cliente · Clientes · protótipo</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FBF6F3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#FBF6F3;--tinta:#1C1A1F;--cinza:#6B6470;--cobre:#A8432C;--rosa:#FCEFEA;--linha:#EEE6E0;--verde:#3E7C6B;--verde2:#E3EFE9;--sombra:0 8px 26px rgba(60,35,30,.08)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;background:var(--fundo);color:var(--tinta);font-family:"DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input{font-family:inherit;color:inherit}
+a{color:var(--cobre)}
+.it{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;color:var(--cobre);font-size:1.12em}
+.selo{display:block;background:var(--tinta);color:#E8A48F;font-size:10.5px;font-weight:700;padding:5px 10px;text-align:center;letter-spacing:.12em}
+.topo{position:sticky;top:0;z-index:6;background:rgba(251,246,243,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+.topo .in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.topo img{width:78px;display:block}
+.topo .salao{font-size:12.5px;font-weight:700;color:var(--cinza);text-align:right;line-height:1.3}
+.menu{max-width:1100px;margin:0 auto;padding:0 12px 10px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.menu button{flex:0 0 auto;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--linha);background:#fff;font-size:13px;font-weight:700;cursor:pointer;color:var(--cinza);display:inline-flex;align-items:center;gap:6px}
+.menu button.on{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.menu .n{min-width:20px;height:20px;border-radius:999px;background:var(--cobre);color:#fff;font-size:11px;display:inline-grid;place-items:center;padding:0 5px}
+main{max-width:1100px;margin:0 auto;padding:18px 16px 60px}
+.vista{display:none;flex-direction:column;gap:16px}.vista.on{display:flex}
+h1{margin:0;font-size:27px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+h2{margin:0;font-size:18px;font-weight:800}
+.txt{margin:0;font-size:14.5px;line-height:1.5;color:var(--cinza)}
+.olho{margin:0;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--cobre)}
+.cartao{background:#fff;border-radius:24px;padding:16px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:12px}
+.grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.grelha2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;align-items:start}
+.kpi{background:#fff;border-radius:22px;padding:14px 16px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:4px;border:0;text-align:left;cursor:pointer}
+.kpi b{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.kpi span{font-size:13px;color:var(--cinza);line-height:1.3}
+.kpi small{font-size:11.5px;font-weight:700;color:var(--verde)}
+.linha{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--linha)}
+.linha:first-of-type{border-top:0}
+.av{width:42px;height:42px;border-radius:50%;flex:0 0 42px;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(140deg,#E8A48F,#A8432C)}
+.linha .meio{flex:1 1 auto;min-width:0}
+.linha .meio b{display:block;font-size:14.5px}
+.linha .meio small{display:block;font-size:12.5px;color:var(--cinza);line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.et{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--rosa);color:var(--cobre);white-space:nowrap}
+.et.verde{background:var(--verde2);color:#2F6555}
+.et.cinza{background:#F1EEEC;color:var(--cinza)}
+.bt{min-height:40px;padding:0 14px;border-radius:999px;border:0;background:var(--tinta);color:#fff;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.bt.cobre{background:var(--cobre)}.bt.claro{background:#fff;color:var(--tinta);border:1.5px solid var(--linha)}
+.bt.grande{min-height:52px;font-size:15px;width:100%}
+.procura{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:0 16px;box-shadow:var(--sombra)}
+.procura input{flex:1 1 auto;border:0;outline:none;min-height:48px;font-size:16px;background:transparent}
+.filtros{display:flex;gap:6px;flex-wrap:wrap}
+.filtros button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--linha);background:#fff;font-size:12.5px;font-weight:700;cursor:pointer;color:var(--cinza)}
+.filtros button.on{background:var(--rosa);color:var(--cobre);border-color:#F0CFC4}
+.clicavel{cursor:pointer;border:0;background:transparent;width:100%;text-align:left;padding:10px 0}
+.voltar{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;font-weight:700;font-size:14px;cursor:pointer;color:var(--cinza);padding:6px 0;min-height:44px}
+.cab-ficha{display:flex;gap:14px;align-items:center}
+.cab-ficha .av{width:60px;height:60px;flex-basis:60px;font-size:20px}
+.fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fotos figure{margin:0;display:flex;flex-direction:column;gap:5px}
+.fotos .fx{aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:#EFE6E0}
+.fotos img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.fotos figcaption{font-size:11.5px;font-weight:700;color:var(--cinza);text-align:center}
+.visita{border-left:2px solid var(--linha);padding:2px 0 12px 14px;position:relative}
+.visita:before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--cobre)}
+.visita b{display:block;font-size:14px}.visita small{display:block;font-size:12.5px;color:var(--cinza);line-height:1.45}
+.visita code{font-family:inherit;font-size:12px;background:#F6F1EE;border-radius:8px;padding:2px 6px}
+.prod{display:flex;gap:10px;align-items:center}
+.prod .im{flex:0 0 46px;height:54px;border-radius:12px;background:#F7EEE9;display:grid;place-items:center}
+.prod .im img{max-width:38px;max-height:48px;object-fit:contain}
+.prod .meio{flex:1 1 auto}.prod .meio b{display:block;font-size:13.5px}.prod .meio small{font-size:12px;color:var(--cinza)}
+.qtd{display:flex;align-items:center;gap:6px}
+.qtd button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--linha);background:#fff;font-size:16px;font-weight:800;cursor:pointer}
+.qtd span{min-width:22px;text-align:center;font-weight:800}
+.aviso{display:flex;gap:10px;align-items:flex-start;background:var(--rosa);border-radius:18px;padding:12px 14px;font-size:13px;line-height:1.45}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--tinta);color:#fff;border-radius:999px;padding:12px 18px;font-size:13.5px;font-weight:700;transition:all .3s;z-index:20;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.qr{width:120px;height:120px;border-radius:14px;background:#fff;border:1px solid var(--linha);display:grid;grid-template-columns:repeat(9,1fr);padding:10px;gap:2px}
+.qr i{background:var(--tinta);border-radius:1px}.qr i.v{background:transparent}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<span class="selo">PROTÓTIPO · ÁREA DE CLIENTE · DADOS DE EXEMPLO</span>
+<header class="topo">
+  <div class="in"><img src="/assets/img/logos/saleon.svg" alt="SALE.ON"><div class="salao">[NOME DO SALÃO]<br><span style="font-weight:500">Área de cliente</span></div></div>
+  <nav class="menu" aria-label="Separadores">
+    <button type="button" class="on" data-v="painel">Painel</button>
+    <button type="button" data-v="pedidos">Novos pedidos <span class="n" data-npedidos>3</span></button>
+    <button type="button" data-v="clientes">Clientes</button>
+    <button type="button" data-v="lembretes">A voltar <span class="n" data-nlembretes>4</span></button>
+    <button type="button" data-v="precisar">O que vais precisar</button>
+    <button type="button" data-v="qr">QR do salão</button>
+  </nav>
+</header>
+
+<main>
+  <!-- Painel -->
+  <section class="vista on" data-vista="painel">
+    <p class="olho">Clientes · HairID Pro</p>
+    <h1>Bom dia. <span class="it">Hoje tens 3 pedidos novos.</span></h1>
+    <div class="grelha">
+      <button type="button" class="kpi" data-ir="clientes"><b data-k-clientes>48</b><span>clientes com ficha</span><small>+6 este mês</small></button>
+      <button type="button" class="kpi" data-ir="pedidos"><b data-k-pedidos>3</b><span>novos pedidos por responder</span><small>2 pelo teu QR · 1 da SALE.ON</small></button>
+      <button type="button" class="kpi" data-ir="lembretes"><b>4</b><span>clientes a voltar esta semana</span><small>Envia o lembrete</small></button>
+      <button type="button" class="kpi" data-ir="precisar"><b>11</b><span>produtos recomendados para casa</span><small>Repõe o stock</small></button>
+    </div>
+    <div class="grelha2">
+      <div class="cartao"><h2>Últimas visitas</h2><div data-ultimas></div></div>
+      <div class="cartao">
+        <h2>Este mês</h2>
+        <div class="linha"><span class="meio"><b>Taxa de regresso</b><small>Clientes que voltaram no prazo recomendado</small></span><span class="et verde">62%</span></div>
+        <div class="linha"><span class="meio"><b>Venda para casa</b><small>Clientes que levaram pelo menos 1 produto</small></span><span class="et verde">41%</span></div>
+        <div class="linha"><span class="meio"><b>Serviço mais feito</b><small>Tratamento de couro cabeludo GLYNT DERMA</small></span><span class="et cinza">14×</span></div>
+        <p class="txt" style="font-size:12.5px">Os números são só do teu salão. A SALE.ON vê apenas totais agregados, nunca as fichas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Novos pedidos -->
+  <section class="vista" data-vista="pedidos">
+    <p class="olho">Novos pedidos</p>
+    <h1>Clientes que <span class="it">querem marcar.</span></h1>
+    <p class="txt">Chegam pelo QR do teu salão ou encaminhados pela SALE.ON, para a tua zona. Aceita para criar a ficha e contactar a cliente.</p>
+    <div class="cartao" data-lista-pedidos></div>
+  </section>
+
+  <!-- Clientes -->
+  <section class="vista" data-vista="clientes">
+    <p class="olho">Clientes</p>
+    <h1>As tuas <span class="it">fichas.</span></h1>
+    <label class="procura"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Procurar cliente" aria-label="Procurar cliente" data-procura></label>
+    <div class="filtros" data-filtros>
+      <button type="button" class="on" data-f="todas">Todas</button><button type="button" data-f="cor">Com coloração</button><button type="button" data-f="couro">Couro cabeludo</button><button type="button" data-f="atraso">Em atraso</button>
+    </div>
+    <div class="cartao" data-lista-clientes></div>
+  </section>
+
+  <!-- Ficha -->
+  <section class="vista" data-vista="ficha">
+    <button type="button" class="voltar" data-ir="clientes"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>Clientes</button>
+    <div class="cab-ficha"><span class="av" data-f-av></span><div><h1 data-f-nome style="font-size:24px"></h1><p class="txt" data-f-sub style="font-size:13.5px"></p></div></div>
+    <div class="grelha2">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="cartao" style="background:var(--tinta);color:#fff">
+          <span class="olho" style="color:#E8A48F">HairID</span>
+          <b data-f-hairid style="font-size:19px;line-height:1.25"></b>
+          <div class="filtros" data-f-tags></div>
+        </div>
+        <div class="cartao"><h2>Evolução</h2><div class="fotos" data-f-fotos></div></div>
+        <div class="cartao"><h2>Para casa</h2><div data-f-casa style="display:flex;flex-direction:column;gap:10px"></div></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="cartao"><h2>Histórico</h2><div data-f-hist></div></div>
+        <div class="cartao">
+          <h2>Próxima visita</h2>
+          <p class="txt" data-f-prox></p>
+          <button type="button" class="bt cobre grande" data-lembrar>Enviar lembrete à cliente</button>
+          <a class="bt claro grande" href="/previa/hairid-2/?modo=pro" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Nova visita no HairID Pro</a>
+        </div>
+        <div class="aviso"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8432C" stroke-width="2" style="flex:0 0 20px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Ficha do salão. Consentimento da cliente para fotografias registado a <b data-f-cons></b>. A cliente pode pedir para apagar os dados a qualquer momento.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A voltar -->
+  <section class="vista" data-vista="lembretes">
+    <p class="olho">A voltar esta semana</p>
+    <h1>Clientes no prazo <span class="it">do próximo tratamento.</span></h1>
+    <p class="txt">Calculado a partir do último serviço e da rotina recomendada. Um toque envia o lembrete com o link de marcação.</p>
+    <div class="cartao" data-lista-lembretes></div>
+  </section>
+
+  <!-- O que vais precisar -->
+  <section class="vista" data-vista="precisar">
+    <p class="olho">O que vais precisar</p>
+    <h1>Produtos recomendados <span class="it">às tuas clientes.</span></h1>
+    <p class="txt">Soma do que o HairID recomendou para casa e dos serviços marcados nas próximas 4 semanas. Ajusta as quantidades e passa para a encomenda.</p>
+    <div class="cartao" data-lista-precisar></div>
+    <button type="button" class="bt cobre grande" data-juntar-pedido>Passar para a minha encomenda</button>
+    <p class="txt" style="font-size:12.5px;text-align:center">Vai para o pedido da área de cliente. Não pagas nada agora: a equipa comercial confirma contigo.</p>
+  </section>
+
+  <!-- QR -->
+  <section class="vista" data-vista="qr">
+    <p class="olho">QR do salão</p>
+    <h1>As tuas clientes fazem o HairID <span class="it">e a ficha chega aqui.</span></h1>
+    <div class="grelha2">
+      <div class="cartao" style="align-items:center;text-align:center">
+        <div class="qr" data-qr aria-label="Código QR de exemplo" role="img"></div>
+        <b>hairid.saleon.pt/s/[código do salão]</b>
+        <p class="txt" style="font-size:13px">Exemplo. O código real é gerado para cada salão.</p>
+        <button type="button" class="bt" data-copiar>Copiar link</button>
+      </div>
+      <div class="cartao">
+        <h2>Onde usar</h2>
+        <div class="linha"><span class="meio"><b>Espelho e balcão</b><small>Autocolante com QR, fornecido pela SALE.ON</small></span></div>
+        <div class="linha"><span class="meio"><b>Instagram e WhatsApp</b><small>Link na bio e na mensagem de confirmação de marcação</small></span></div>
+        <div class="linha"><span class="meio"><b>Na cadeira</b><small>A cliente faz o diagnóstico enquanto espera pela cor</small></span></div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var IMG='/assets/img/fotos/hairid-scan.webp';
+  var P={derma:['GLYNT DERMA Shampoo','/assets/img/produtos/glynt/derma-shampoo.webp'],tonic:['GLYNT DERMA Tonic','/assets/img/produtos/glynt/derma-tonic.webp'],hydro:['GLYNT HYDRO Conditioner','/assets/img/produtos/glynt/hydro-conditioner.webp'],mask:['GLYNT REVITAL Mask','/assets/img/produtos/glynt/revital-mask.webp']};
+  var clientes=[
+    {id:1,nome:'Ana M.',hairid:'Ondulado, fio médio, raiz oleosa',tags:['Loiro 9','Com coloração','Couro cabeludo'],f:['cor','couro'],ultima:'12 dez.',prox:'até 9 jan.',estado:'em dia',casa:['derma','tonic','hydro'],cons:'26 dez. 2026',
+     hist:[['12 dez.','Tratamento de couro cabeludo GLYNT DERMA + madeixas','Fórmula: O&M 9N + 9G, 20 vol, 35 min'],['3 nov.','Primeira visita · HairID pela app','Levou DERMA Shampoo e Tonic']]},
+    {id:2,nome:'Joana R.',hairid:'Liso, fio fino, pontas secas',tags:['Castanho 5','Natural','Pontas'],f:[],ultima:'28 nov.',prox:'esta semana',estado:'a voltar',casa:['hydro','mask'],cons:'28 nov. 2026',
+     hist:[['28 nov.','Ritual de reparação GLYNT REVITAL + corte','Recomendado repetir em 4 semanas']]},
+    {id:3,nome:'Inês P.',hairid:'Encaracolado, fio grosso, couro cabeludo seco',tags:['Castanho 3','Couro cabeludo'],f:['couro'],ultima:'21 nov.',prox:'em atraso 5 dias',estado:'atraso',casa:['derma','mask'],cons:'21 nov. 2026',
+     hist:[['21 nov.','Tratamento de couro cabeludo GLYNT DERMA','Couro cabeludo seco, sem descamação']]},
+    {id:4,nome:'Marta S.',hairid:'Ondulado, fio médio, brancos 20%',tags:['Castanho 6','Com coloração'],f:['cor'],ultima:'2 dez.',prox:'esta semana',estado:'a voltar',casa:['hydro'],cons:'2 dez. 2026',
+     hist:[['2 dez.','Coloração O&M, cobertura de brancos','Fórmula: O&M 6N + 6.3, 20 vol, 35 min'],['4 out.','Coloração O&M','Fórmula: O&M 6N, 20 vol']]},
+    {id:5,nome:'Sofia L.',hairid:'Liso, fio médio, raiz oleosa',tags:['Loiro 8','Com coloração','Couro cabeludo'],f:['cor','couro'],ultima:'30 nov.',prox:'esta semana',estado:'a voltar',casa:['derma','tonic'],cons:'30 nov. 2026',
+     hist:[['30 nov.','Tratamento de couro cabeludo + matização','Levou DERMA Tonic']]},
+    {id:6,nome:'Rita C.',hairid:'Crespo, fio grosso, pontas secas',tags:['Preto 2','Natural','Pontas'],f:[],ultima:'19 dez.',prox:'até 16 jan.',estado:'em dia',casa:['mask','hydro'],cons:'19 dez. 2026',
+     hist:[['19 dez.','Ritual de reparação GLYNT REVITAL','Primeira visita · veio pelo QR do salão']]}
+  ];
+  var pedidos=[
+    {nome:'Carla T.',via:'QR do salão',hairid:'Ondulado, raiz oleosa, loiro 8',serv:'Tratamento de couro cabeludo GLYNT DERMA',quando:'há 2 horas'},
+    {nome:'Beatriz F.',via:'QR do salão',hairid:'Liso, pontas secas, natural',serv:'Ritual de reparação GLYNT REVITAL',quando:'ontem'},
+    {nome:'Cliente da tua zona',via:'Encaminhado pela SALE.ON',hairid:'Encaracolado, couro cabeludo sensível',serv:'Tratamento de couro cabeludo GLYNT DERMA',quando:'ontem'}
+  ];
+  function ini(n){return n.split(' ').map(function(x){return x[0]}).join('').slice(0,2).toUpperCase();}
+  function toast(t){var e=$('[data-toast]');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('on')},2600);}
+  function esc(t){var d=document.createElement('span');d.textContent=t;return d.innerHTML;}
+  function ver(v){
+    $$('.vista').forEach(function(x){x.classList.toggle('on',x.dataset.vista===v)});
+    $$('.menu button').forEach(function(b){b.classList.toggle('on',b.dataset.v===v||(v==='ficha'&&b.dataset.v==='clientes'))});
+    window.scrollTo(0,0);
+  }
+  $$('.menu button').forEach(function(b){b.onclick=function(){ver(b.dataset.v)}});
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-ir]');if(t)ver(t.dataset.ir);});
+
+  function linhaCliente(c){
+    var et=c.estado==='atraso'?'<span class="et">Em atraso</span>':c.estado==='a voltar'?'<span class="et">A voltar</span>':'<span class="et verde">Em dia</span>';
+    return '<button type="button" class="linha clicavel" data-ficha="'+c.id+'"><span class="av">'+ini(c.nome)+'</span><span class="meio"><b>'+esc(c.nome)+'</b><small>'+esc(c.hairid)+' · última visita '+c.ultima+'</small></span>'+et+'</button>';
+  }
+  function desenharUltimas(){$('[data-ultimas]').innerHTML=clientes.slice().sort(function(a,b){return b.id-a.id}).slice(0,4).map(linhaCliente).join('');}
+  var filtro='todas';
+  function desenharClientes(){
+    var q=($('[data-procura]').value||'').toLowerCase();
+    var l=clientes.filter(function(c){
+      if(q&&c.nome.toLowerCase().indexOf(q)<0&&c.hairid.toLowerCase().indexOf(q)<0)return false;
+      if(filtro==='atraso')return c.estado==='atraso';
+      if(filtro!=='todas')return c.f.indexOf(filtro)>=0;
+      return true;
+    });
+    $('[data-lista-clientes]').innerHTML=l.length?l.map(linhaCliente).join(''):'<p class="txt">Nenhuma cliente encontrada.</p>';
+    $('[data-k-clientes]').textContent=42+clientes.length;
+  }
+  $('[data-procura]').addEventListener('input',desenharClientes);
+  $$('[data-filtros] button').forEach(function(b){b.onclick=function(){filtro=b.dataset.f;$$('[data-filtros] button').forEach(function(x){x.classList.toggle('on',x===b)});desenharClientes();}});
+
+  var atual=null;
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-ficha]');if(!t)return;
+    var c=clientes.filter(function(x){return x.id==t.dataset.ficha})[0];if(!c)return;atual=c;
+    $('[data-f-av]').textContent=ini(c.nome);$('[data-f-nome]').textContent=c.nome;
+    $('[data-f-sub]').textContent='Última visita '+c.ultima+' · próxima '+c.prox;
+    $('[data-f-hairid]').textContent=c.hairid;
+    $('[data-f-tags]').innerHTML=c.tags.map(function(x){return '<span class="et" style="background:rgba(255,255,255,.12);color:#fff">'+esc(x)+'</span>'}).join('');
+    var fotos=c.hist.slice().reverse().map(function(h,i){return '<figure><div class="fx"><img src="'+IMG+'" alt="Fotografia de '+h[0]+'" style="filter:saturate('+(0.75+i*0.25)+')"></div><figcaption>'+h[0]+'</figcaption></figure>'}).join('');
+    $('[data-f-fotos]').innerHTML=fotos+'<figure><div class="fx" style="border:2px dashed #D9CEC7;background:transparent;display:grid;place-items:center;font-size:11.5px;color:#6B6470;text-align:center;padding:6px">Na próxima visita</div><figcaption>'+c.prox+'</figcaption></figure>';
+    $('[data-f-casa]').innerHTML=c.casa.map(function(k){return '<div class="prod"><span class="im"><img src="'+P[k][1]+'" alt=""></span><span class="meio"><b>'+P[k][0]+'</b><small>Recomendado pelo HairID</small></span></div>'}).join('');
+    $('[data-f-hist]').innerHTML=c.hist.map(function(h){return '<div class="visita"><b>'+h[0]+' · '+esc(h[1])+'</b><small>'+esc(h[2]).replace(/(Fórmula: )(.*)/,'$1<code>$2</code>')+'</small></div>'}).join('');
+    $('[data-f-prox]').textContent='Recomendada '+c.prox+', para manter o tratamento do couro cabeludo e a cor.';
+    $('[data-f-cons]').textContent=c.cons;
+    ver('ficha');
+  });
+  $('[data-lembrar]').onclick=function(){toast('Lembrete enviado a '+(atual?atual.nome:'cliente')+' (protótipo)');};
+
+  function desenharPedidos(){
+    var box=$('[data-lista-pedidos]');
+    if(!pedidos.length){box.innerHTML='<p class="txt">Sem pedidos por responder.</p>';}
+    else box.innerHTML=pedidos.map(function(p,i){return '<div class="linha" style="flex-wrap:wrap"><span class="av">'+ini(p.nome)+'</span><span class="meio"><b>'+esc(p.nome)+' <span class="et '+(p.via.indexOf('QR')>=0?'verde':'cinza')+'" style="margin-left:4px">'+p.via+'</span></b><small>'+esc(p.hairid)+'</small><small>Pediu: '+esc(p.serv)+' · '+p.quando+'</small></span><span style="display:flex;gap:6px;margin-left:auto"><button type="button" class="bt claro" data-recusar="'+i+'">Recusar</button><button type="button" class="bt cobre" data-aceitar="'+i+'">Aceitar</button></span></div>'}).join('');
+    $('[data-npedidos]').textContent=pedidos.length;$('[data-npedidos]').hidden=!pedidos.length;$('[data-k-pedidos]').textContent=pedidos.length;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-aceitar]'),r=e.target.closest('[data-recusar]');
+    if(a){var p=pedidos.splice(+a.dataset.aceitar,1)[0];clientes.push({id:clientes.length+10,nome:p.nome==='Cliente da tua zona'?'Nova cliente':p.nome,hairid:p.hairid,tags:['Novo pedido'],f:[],ultima:'—',prox:'a marcar',estado:'a voltar',casa:['derma'],cons:'26 dez. 2026',hist:[['26 dez.','Pedido aceite · '+p.serv,'Contactar a cliente para marcar']]});desenharPedidos();desenharClientes();desenharUltimas();toast('Ficha criada. Contacta a cliente para marcar.');}
+    if(r){pedidos.splice(+r.dataset.recusar,1);desenharPedidos();toast('Pedido devolvido à SALE.ON para outro salão.');}
+  });
+
+  function desenharLembretes(){
+    var l=clientes.filter(function(c){return c.estado!=='em dia'});
+    $('[data-lista-lembretes]').innerHTML=l.map(function(c){return '<div class="linha"><span class="av">'+ini(c.nome)+'</span><span class="meio"><b>'+esc(c.nome)+'</b><small>'+esc(c.hist[0][1])+' · '+c.prox+'</small></span><button type="button" class="bt cobre" data-enviar="'+esc(c.nome)+'">Lembrar</button></div>'}).join('');
+    $('[data-nlembretes]').textContent=l.length;
+  }
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-enviar]');if(b){b.textContent='Enviado';b.disabled=true;b.className='bt claro';toast('Lembrete enviado a '+b.dataset.enviar+' (protótipo)');}});
+
+  var precisar=[['derma',4,'3 clientes + stock de revenda'],['tonic',3,'2 clientes + 1 tratamento marcado'],['hydro',2,'3 clientes'],['mask',2,'2 rituais REVITAL marcados']];
+  function desenharPrecisar(){
+    $('[data-lista-precisar]').innerHTML=precisar.map(function(p,i){return '<div class="prod"><span class="im"><img src="'+P[p[0]][1]+'" alt=""></span><span class="meio"><b>'+P[p[0]][0]+'</b><small>'+p[2]+'</small></span><span class="qtd"><button type="button" aria-label="Menos" data-menos="'+i+'">−</button><span>'+p[1]+'</span><button type="button" aria-label="Mais" data-mais="'+i+'">+</button></span></div>'}).join('');
+  }
+  document.addEventListener('click',function(e){var m=e.target.closest('[data-menos]'),p=e.target.closest('[data-mais]');if(m){var i=+m.dataset.menos;precisar[i][1]=Math.max(0,precisar[i][1]-1);desenharPrecisar();}if(p){var j=+p.dataset.mais;precisar[j][1]++;desenharPrecisar();}});
+  $('[data-juntar-pedido]').onclick=function(){var n=precisar.reduce(function(a,p){return a+p[1]},0);toast(n+' produtos passados para a tua encomenda (protótipo)');};
+
+  // QR de exemplo (padrão decorativo)
+  var q=$('[data-qr]'),pad='111111101100000101101110101101110101100000101111111101000000000110101011010110101101011001011010111010110';
+  for(var i=0;i<81;i++){var c=document.createElement('i');if(pad[i%pad.length]!=='1')c.className='v';q.appendChild(c);}
+  $('[data-copiar]').onclick=function(){toast('Link copiado (exemplo)');};
+
+  desenharUltimas();desenharClientes();desenharPedidos();desenharLembretes();desenharPrecisar();
+})();
+</script>
+</body>
+</html>
