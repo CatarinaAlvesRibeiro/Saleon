@@ -156,6 +156,35 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 .serv i{width:8px;height:8px;border-radius:50%;background:var(--cobre);flex:0 0 8px}
 .serv b{display:block;font-size:14px}.serv small{font-size:12.5px;color:var(--cinza)}
 .alerta{display:flex;gap:12px;align-items:flex-start;background:#FBE9D6;border-radius:22px;padding:14px 16px;font-size:13.5px;line-height:1.45;color:#5A3209}
+/* Palco do início: telemóvel com cartões ligados ao cabelo */
+.palco{position:relative;height:590px;margin:4px -4px 0}
+.tel{position:absolute;left:13%;right:13%;top:2%;bottom:1%;border-radius:46px;overflow:hidden;border:7px solid #fff;box-shadow:0 0 0 1px #E6DED8,0 24px 50px rgba(60,35,30,.18);background:#ddd}
+.tel>img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.tel-topo{position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(180deg,rgba(28,26,31,.55),rgba(28,26,31,0))}
+.tel-tit{position:absolute;left:0;right:0;top:9%;margin:0;text-align:center;color:#fff;font-size:25px;line-height:1.12;font-weight:500;letter-spacing:-.02em;text-shadow:0 2px 12px rgba(0,0,0,.25);transition:opacity .4s}
+.tel-tit.troca{opacity:0}
+.tel-perg{position:absolute;left:12px;right:12px;bottom:12px;min-height:46px;border-radius:999px;background:rgba(255,255,255,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;font-weight:500}
+.tel-prods{position:absolute;left:0;right:0;bottom:70px;display:flex;gap:10px;padding:0 12px;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.palco.rotina .tel-prods{opacity:1;transform:none}
+.tel-prods .tp{flex:0 0 46%;background:#fff;border-radius:22px;padding:10px;display:flex;flex-direction:column;gap:2px;animation:desliza 9s linear infinite}
+.tel-prods .tp img{height:72px;object-fit:contain;align-self:center;margin-bottom:4px}
+.tel-prods small{font-size:11px;color:#8A8290;font-weight:700}
+.tel-prods b{font-size:12.5px;line-height:1.2;font-weight:600}
+@keyframes desliza{0%,15%{transform:translateX(0)}45%,60%{transform:translateX(-56%)}90%,100%{transform:translateX(-112%)}}
+.fios{position:absolute;inset:0;pointer-events:none}
+.fio{position:absolute;height:2px;background:#fff;border-radius:2px;transform-origin:0 50%;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .55s ease}
+.fio.on{}
+.alvo{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.3);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.alvo.on{transform:scale(1);animation:alvo 1.8s ease-in-out .4s infinite}
+@keyframes alvo{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}50%{box-shadow:0 0 0 9px rgba(255,255,255,0)}}
+.cx{position:absolute;width:44%;background:#fff;border-radius:26px;padding:12px 14px;box-shadow:0 14px 34px rgba(60,35,30,.16);display:flex;flex-direction:column;align-items:flex-start;gap:7px;opacity:0;transform:translateY(10px) scale(.96);transition:opacity .45s,transform .5s cubic-bezier(.2,.9,.3,1.2)}
+.cx.esq{left:0}.cx.dir{right:0}
+.cx.on{opacity:1;transform:none}
+.cx b{font-size:24px;line-height:1;font-weight:500;letter-spacing:-.03em}
+.cx .cc{display:inline-flex;align-items:center;gap:6px;background:#F1EEEC;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:600;color:#1C1A1F}
+.cx .cc.foco-c{background:#FCE6EC;color:#1C1A1F}.cx .cc.foco-c svg{color:#E0688A}
+.palco.rotina .cx,.palco.rotina .alvo{opacity:0;transform:scale(.9)}
+.palco.rotina .fio{opacity:0}
 /* Foco móvel com seta */
 .ponto{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:rgba(255,255,255,.75);box-shadow:0 0 0 3px rgba(255,255,255,.25)}
 .foco{position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;transition:left 1s cubic-bezier(.6,.05,.25,1),top 1s cubic-bezier(.6,.05,.25,1)}
@@ -180,7 +209,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 </style>
 </head>
 <body>
-<span class="selo">PROTÓTIPO · DADOS DE EXEMPLO</span>
+<span class="selo">PROTÓTIPO v2.4 · DADOS DE EXEMPLO</span>
 <div class="topo">
   <img src="/assets/img/logos/saleon.svg" alt="SALE.ON">
   <div class="modos"><button type="button" class="on" data-modo="app">App da cliente</button><button type="button" data-modo="pro">Salão (Pro)</button></div>
@@ -193,11 +222,28 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     <p class="olho" style="margin-top:6px">HairID by SALE.ON</p>
     <h1>O teu cabelo, <span class="it">lido com ciência.</span></h1>
     <p class="txt">Diagnóstico capilar em 2 minutos, com fotografia. Recebes o teu HairID, a rotina certa e um salão para o tratamento.</p>
-    <div class="scan">
-      <img src="/assets/img/fotos/hairid-scan.webp" alt="Fotografia de cabelo com pontos de análise">
-      <div class="grade" aria-hidden="true"></div>
-      <span class="ponto" style="left:52%;top:9%"></span><span class="ponto" style="left:86%;top:46%"></span><span class="ponto" style="left:80%;top:80%"></span><span class="ponto" style="left:30%;top:18%"></span>
-      <div class="foco" data-foco="inicio" aria-live="polite"><span class="anelf" aria-hidden="true"></span><div class="bal"><small data-f-zona>A analisar</small><b data-f-txt>…</b><span class="estado" data-f-est><i></i><span data-f-esttxt>A ler</span></span></div></div>
+    <div class="palco" data-palco aria-label="Exemplo de resultado do HairID">
+      <div class="tel">
+        <img src="/assets/img/fotos/hairid-scan.webp" alt="Fotografia de cabelo analisada">
+        <div class="tel-topo"></div>
+        <p class="tel-tit" data-tel-tit>O teu HairID<br>está pronto!</p>
+        <div class="tel-prods" aria-hidden="true">
+          <div class="tp"><img src="/assets/img/produtos/glynt/derma-shampoo.webp" alt=""><small>Lavar</small><b>GLYNT DERMA Shampoo</b></div>
+          <div class="tp"><img src="/assets/img/produtos/glynt/derma-tonic.webp" alt=""><small>Couro cabeludo</small><b>GLYNT DERMA Tonic</b></div>
+          <div class="tp"><img src="/assets/img/produtos/glynt/hydro-conditioner.webp" alt=""><small>Pontas</small><b>GLYNT HYDRO Conditioner</b></div>
+          <div class="tp"><img src="/assets/img/produtos/glynt/revital-mask.webp" alt=""><small>1 × semana</small><b>GLYNT REVITAL Mask</b></div>
+        </div>
+        <div class="tel-perg"><span>Pergunta ao HairID…</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9v6M12 6v12M16 9v6M4 11v2M20 11v2"/></svg></div>
+      </div>
+      <div class="fios" aria-hidden="true"></div>
+      <span class="alvo" style="left:80%;top:20%" data-a="0"></span>
+      <span class="alvo" style="left:17%;top:25%" data-a="1"></span>
+      <span class="alvo" style="left:77%;top:47%" data-a="2"></span>
+      <span class="alvo" style="left:80%;top:82%" data-a="3"></span>
+      <div class="cx dir" style="top:26%" data-c="0" data-de="66,26"><b>Oleosa</b><span class="cc foco-c"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Raiz · foco</span></div>
+      <div class="cx esq" style="top:42%" data-c="1" data-de="20,42"><b>Loiro 9</b><span class="cc">A tua cor</span></div>
+      <div class="cx esq" style="top:62%" data-c="2" data-de="44,68"><b>Ondulado</b><span class="cc">Fio médio</span></div>
+      <div class="cx dir" style="top:58%" data-c="3" data-de="74,72"><b>Secas</b><span class="cc foco-c"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Pontas · foco</span></div>
     </div>
     <div class="chips"><span class="chip"><i></i>Textura</span><span class="chip"><i></i>Couro cabeludo</span><span class="chip"><i></i>Pontas</span><span class="chip"><i></i>Cor</span><span class="chip"><i></i>Rotina</span></div>
     <button type="button" class="cta" data-ir="diagnostico">Começar o diagnóstico</button>
@@ -376,11 +422,38 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     setTimeout(function(){f.txt.textContent='A analisar…';f.txt.classList.remove('troca');},calmo?0:250);
     setTimeout(function(){f.txt.classList.add('troca');setTimeout(function(){f.txt.textContent=p.res;f.txt.classList.remove('troca');f.est.classList.add('feito');f.esttxt.textContent=p.est||'Identificado';if(cb)cb();},calmo?0:220);},calmo?100:1150);
   };
-  var focoInicio=new Foco($('[data-foco="inicio"]')),focoAn=new Foco($('[data-foco="analise"]'));
-  var pInicio=[{x:52,y:9,zona:'Couro cabeludo',res:'Raiz oleosa'},{x:86,y:46,zona:'Comprimento',res:'Sem brilho'},{x:80,y:80,zona:'Pontas',res:'Pontas secas'},{x:30,y:18,zona:'Cor',res:'Loiro nível 9',est:'Com coloração'}];
-  var iI=0,tI=null;
-  function cicloInicio(){if(!$('[data-ecra="inicio"]').classList.contains('on'))return;focoInicio.ir(pInicio[iI%pInicio.length]);iI++;}
-  cicloInicio();tI=setInterval(cicloInicio,calmo?3000:2600);
+  var focoAn=new Foco($('[data-foco="analise"]'));
+  // Início: os cartões aparecem um a um, ligados ao cabelo; depois mostra a rotina
+  var palco=$('[data-palco]'),tit=$('[data-tel-tit]'),tempos=[];
+  function limpa(){tempos.forEach(clearTimeout);tempos=[];}
+  function depois(ms,f){tempos.push(setTimeout(f,ms));}
+  function titulo(t){tit.classList.add('troca');depois(calmo?0:350,function(){tit.innerHTML=t;tit.classList.remove('troca');});}
+  var fios=[];
+  function tracar(){
+    var box=$('.fios',palco),W=palco.clientWidth,H=palco.clientHeight;box.innerHTML='';fios=[];
+    [0,1,2,3].forEach(function(i){
+      var c=$('[data-c="'+i+'"]',palco),a=$('[data-a="'+i+'"]',palco),d=c.dataset.de.split(',');
+      var x1=+d[0]/100*W,y1=+d[1]/100*H,x2=parseFloat(a.style.left)/100*W,y2=parseFloat(a.style.top)/100*H;
+      var dx=x2-x1,dy=y2-y1,len=Math.sqrt(dx*dx+dy*dy)-10,ang=Math.atan2(dy,dx)*180/Math.PI;
+      var f=document.createElement('span');f.className='fio';f.style.left=x1+'px';f.style.top=(y1-1)+'px';f.style.width=Math.max(len,0)+'px';
+      f.dataset.ang=ang;f.style.transform='rotate('+ang+'deg) scaleX(0)';box.appendChild(f);fios[i]=f;
+    });
+  }
+  function liga(i,on){var f=fios[i];if(f)f.style.transform='rotate('+f.dataset.ang+'deg) scaleX('+(on?1:0)+')';}
+  window.addEventListener('resize',function(){tracar();});
+  function cenaID(){
+    tracar();
+    palco.classList.remove('rotina');titulo('O teu HairID<br>está pronto!');
+    $$('[data-c],[data-a]',palco).forEach(function(e){e.classList.remove('on')});
+    [0,1,2,3].forEach(function(i){depois((calmo?0:500)+i*(calmo?0:900),function(){
+      $('[data-c="'+i+'"]',palco).classList.add('on');
+      depois(calmo?0:250,function(){liga(i,true);});
+      depois(calmo?0:700,function(){$('[data-a="'+i+'"]',palco).classList.add('on');});
+    });});
+    if(!calmo)depois(7200,cenaRotina);
+  }
+  function cenaRotina(){palco.classList.add('rotina');titulo('A tua rotina<br>SALE.ON:');depois(8500,cenaID);}
+  cenaID();
   var pAn=[{x:86,y:60,zona:'Textura e espessura',res:'Ondulado, fio médio'},{x:55,y:8,zona:'Couro cabeludo',res:'Raiz oleosa',est:'A tratar'},{x:80,y:84,zona:'Comprimento e pontas',res:'Pontas secas',est:'A tratar'},{x:28,y:22,zona:'Cor e reflexo',res:'Loiro nível 9',est:'Com coloração'},{x:50,y:50,zona:'Rotina SALE.ON',res:'4 produtos para ti',est:'Pronto'}];
   var hist=['inicio'];
   function mostrar(id){
