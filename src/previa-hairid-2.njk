@@ -169,13 +169,14 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 .tel-tit{position:absolute;left:0;right:0;top:6%;margin:0;text-align:center;color:#fff;font-size:17px;line-height:1.12;font-weight:500;letter-spacing:-.02em;text-shadow:0 2px 12px rgba(0,0,0,.25);transition:opacity .4s}
 .tel-tit.troca{opacity:0}
 .tel-perg{position:absolute;left:12px;right:12px;bottom:14px;min-height:40px;font-size:12.5px!important;border-radius:999px;background:rgba(255,255,255,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;font-weight:500}
-.tel-prods{position:absolute;left:0;right:0;bottom:64px;display:flex;gap:10px;padding:0 12px;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1);pointer-events:none}
-.palco.rotina .tel-prods{opacity:1;transform:none}
-.tel-prods .tp{flex:0 0 54%;background:#fff;border-radius:18px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;animation:desliza 9s linear infinite}
-.tel-prods .tp img{height:58px;object-fit:contain;align-self:center;margin-bottom:4px}
-.tel-prods small{font-size:10px;color:#8A8290;font-weight:700}
-.tel-prods b{font-size:11.5px;line-height:1.2;font-weight:600}
-@keyframes desliza{0%,15%{transform:translateX(0)}45%,60%{transform:translateX(-56%)}90%,100%{transform:translateX(-112%)}}
+.montra{position:absolute;left:0;right:0;top:60%;z-index:5;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .7s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.palco.rotina .montra{opacity:1;transform:none}
+.faixa{display:flex;gap:10px;width:max-content;animation:roda 22s linear infinite}
+@keyframes roda{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.faixa .tp{flex:0 0 118px;background:#fff;border-radius:16px;padding:8px 9px;display:flex;flex-direction:column;gap:2px;box-shadow:0 10px 24px rgba(60,35,30,.18)}
+.faixa .tp img{height:56px;object-fit:contain;align-self:center;margin-bottom:4px}
+.faixa small{font-size:9.5px;color:#8A8290;font-weight:700}
+.faixa b{font-size:11px;line-height:1.2;font-weight:600}
 .fios{position:absolute;inset:0;pointer-events:none}
 .fio{position:absolute;height:1px;background:#fff;border-radius:2px;transform-origin:0 50%;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .55s ease}
 .fio.on{}
@@ -217,7 +218,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 </style>
 </head>
 <body>
-<span class="selo">PROTÓTIPO v2.6 · DADOS DE EXEMPLO</span>
+<span class="selo">PROTÓTIPO v2.7 · DADOS DE EXEMPLO</span>
 <div class="topo">
   <img src="/assets/img/logos/saleon.svg" alt="SALE.ON">
   <div class="modos"><button type="button" class="on" data-modo="app">App da cliente</button><button type="button" data-modo="pro">Salão (Pro)</button></div>
@@ -236,14 +237,9 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
         <div class="dentro mov"><img src="/assets/img/fotos/hairid-palco.webp" alt="Modelo com cabelo loiro ondulado, analisado pelo HairID"></div>
         <div class="tel-topo"></div>
         <p class="tel-tit" data-tel-tit>O teu HairID<br>está pronto!</p>
-        <div class="tel-prods" aria-hidden="true">
-          <div class="tp"><img src="/assets/img/produtos/glynt/derma-shampoo.webp" alt=""><small>Lavar</small><b>GLYNT DERMA Shampoo</b></div>
-          <div class="tp"><img src="/assets/img/produtos/glynt/derma-tonic.webp" alt=""><small>Couro cabeludo</small><b>GLYNT DERMA Tonic</b></div>
-          <div class="tp"><img src="/assets/img/produtos/glynt/hydro-conditioner.webp" alt=""><small>Pontas</small><b>GLYNT HYDRO Conditioner</b></div>
-          <div class="tp"><img src="/assets/img/produtos/glynt/revital-mask.webp" alt=""><small>1 × semana</small><b>GLYNT REVITAL Mask</b></div>
-        </div>
         <div class="tel-perg"><span>Pergunta ao HairID…</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 9v6M12 6v12M16 9v6M4 11v2M20 11v2"/></svg></div>
       </div>
+      <div class="montra" aria-hidden="true"><div class="faixa"><div class="tp"><img src="/assets/img/produtos/glynt/derma-shampoo.webp" alt=""><small>Lavar</small><b>GLYNT DERMA Shampoo</b></div><div class="tp"><img src="/assets/img/produtos/glynt/derma-tonic.webp" alt=""><small>Couro cabeludo</small><b>GLYNT DERMA Tonic</b></div><div class="tp"><img src="/assets/img/produtos/glynt/hydro-conditioner.webp" alt=""><small>Pontas</small><b>GLYNT HYDRO Conditioner</b></div><div class="tp"><img src="/assets/img/produtos/glynt/revital-mask.webp" alt=""><small>1 × semana</small><b>GLYNT REVITAL Mask</b></div><div class="tp"><img src="/assets/img/produtos/glynt/derma-shampoo.webp" alt=""><small>Lavar</small><b>GLYNT DERMA Shampoo</b></div><div class="tp"><img src="/assets/img/produtos/glynt/derma-tonic.webp" alt=""><small>Couro cabeludo</small><b>GLYNT DERMA Tonic</b></div><div class="tp"><img src="/assets/img/produtos/glynt/hydro-conditioner.webp" alt=""><small>Pontas</small><b>GLYNT HYDRO Conditioner</b></div><div class="tp"><img src="/assets/img/produtos/glynt/revital-mask.webp" alt=""><small>1 × semana</small><b>GLYNT REVITAL Mask</b></div></div></div>
       <div class="pontos mov" aria-hidden="true">
         <div class="fios"></div>
         <span class="alvo" style="left:70%;top:20%" data-a="0"></span>
