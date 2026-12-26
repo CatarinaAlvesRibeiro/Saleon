@@ -156,6 +156,26 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 .serv i{width:8px;height:8px;border-radius:50%;background:var(--cobre);flex:0 0 8px}
 .serv b{display:block;font-size:14px}.serv small{font-size:12.5px;color:var(--cinza)}
 .alerta{display:flex;gap:12px;align-items:flex-start;background:#FBE9D6;border-radius:22px;padding:14px 16px;font-size:13.5px;line-height:1.45;color:#5A3209}
+/* Foco móvel com seta */
+.ponto{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:rgba(255,255,255,.75);box-shadow:0 0 0 3px rgba(255,255,255,.25)}
+.foco{position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;transition:left 1s cubic-bezier(.6,.05,.25,1),top 1s cubic-bezier(.6,.05,.25,1)}
+.foco .anelf{position:absolute;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 0 0 4px rgba(168,67,44,.55),0 6px 18px rgba(0,0,0,.25);animation:respira 1.6s ease-in-out infinite}
+.foco .anelf:after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#fff}
+@keyframes respira{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+.foco .bal{position:absolute;top:-26px;left:34px;min-width:150px;max-width:200px;background:#fff;border-radius:16px;padding:8px 12px;box-shadow:0 10px 26px rgba(0,0,0,.18);transition:left .5s ease,right .5s ease}
+.foco .bal:before{content:"";position:absolute;left:-7px;top:20px;width:14px;height:14px;background:#fff;transform:rotate(45deg);border-radius:2px}
+.foco.esq .bal{left:auto;right:34px}
+.foco.esq .bal:before{left:auto;right:-7px}
+.foco .bal small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#A8432C}
+.foco .bal b{display:block;font-size:14px;line-height:1.25;transition:opacity .25s}
+.foco .bal b.troca{opacity:0}
+.foco .bal .estado{display:flex;align-items:center;gap:6px;margin-top:3px;font-size:11.5px;font-weight:700;color:#6B6470}
+.foco .bal .estado i{width:7px;height:7px;border-radius:50%;background:#E0A25A;flex:0 0 7px}
+.foco .bal .estado.feito i{background:#3E7C6B}
+.foco.baixo .bal{top:-8px}
+.foco.baixo .bal:before{top:8px}
+.foco.cima .bal{top:auto;bottom:-14px}
+.foco.cima .bal:before{top:auto;bottom:12px}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.linha-scan{display:none}}
 </style>
 </head>
@@ -176,9 +196,8 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     <div class="scan">
       <img src="/assets/img/fotos/hairid-scan.webp" alt="Fotografia de cabelo com pontos de análise">
       <div class="grade" aria-hidden="true"></div>
-      <div class="marca" style="left:52%;top:9%"><span class="p"></span><span>Raiz oleosa</span></div>
-      <div class="marca esq" style="left:86%;top:46%"><span class="p"></span><span>Comprimento sem brilho</span></div>
-      <div class="marca esq" style="left:80%;top:80%"><span class="p"></span><span>Pontas secas</span></div>
+      <span class="ponto" style="left:52%;top:9%"></span><span class="ponto" style="left:86%;top:46%"></span><span class="ponto" style="left:80%;top:80%"></span><span class="ponto" style="left:30%;top:18%"></span>
+      <div class="foco" data-foco="inicio" aria-live="polite"><span class="anelf" aria-hidden="true"></span><div class="bal"><small data-f-zona>A analisar</small><b data-f-txt>…</b><span class="estado" data-f-est><i></i><span data-f-esttxt>A ler</span></span></div></div>
     </div>
     <div class="chips"><span class="chip"><i></i>Textura</span><span class="chip"><i></i>Couro cabeludo</span><span class="chip"><i></i>Pontas</span><span class="chip"><i></i>Cor</span><span class="chip"><i></i>Rotina</span></div>
     <button type="button" class="cta" data-ir="diagnostico">Começar o diagnóstico</button>
@@ -203,6 +222,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
       <img src="/assets/img/fotos/hairid-scan.webp" alt="Fotografia em análise" style="object-position:50% 20%">
       <div class="grade" aria-hidden="true"></div>
       <div class="linha-scan" aria-hidden="true"></div>
+      <div class="foco" data-foco="analise" aria-live="polite"><span class="anelf" aria-hidden="true"></span><div class="bal"><small data-f-zona>A analisar</small><b data-f-txt>…</b><span class="estado" data-f-est><i></i><span data-f-esttxt>A ler</span></span></div></div>
     </div>
     <h2>A ler o teu cabelo<span data-pontos>…</span></h2>
     <div class="passos" data-passos>
@@ -345,6 +365,23 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
   var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
   var P={derma:'/assets/img/produtos/glynt/derma-shampoo.webp',tonic:'/assets/img/produtos/glynt/derma-tonic.webp',hydro:'/assets/img/produtos/glynt/hydro-conditioner.webp',mask:'/assets/img/produtos/glynt/revital-mask.webp'};
   var calmo=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Foco móvel: anda pela fotografia e muda a identificação
+  function Foco(el){
+    this.el=el;this.zona=el.querySelector('[data-f-zona]');this.txt=el.querySelector('[data-f-txt]');this.est=el.querySelector('[data-f-est]');this.esttxt=el.querySelector('[data-f-esttxt]');
+  }
+  Foco.prototype.ir=function(p,cb){
+    var f=this;f.el.style.left=p.x+'%';f.el.style.top=p.y+'%';f.el.classList.toggle('esq',p.x>45);f.el.classList.toggle('baixo',p.y<20);f.el.classList.toggle('cima',p.y>70);
+    f.zona.textContent=p.zona;f.txt.classList.add('troca');f.est.classList.remove('feito');f.esttxt.textContent='A ler…';
+    setTimeout(function(){f.txt.textContent='A analisar…';f.txt.classList.remove('troca');},calmo?0:250);
+    setTimeout(function(){f.txt.classList.add('troca');setTimeout(function(){f.txt.textContent=p.res;f.txt.classList.remove('troca');f.est.classList.add('feito');f.esttxt.textContent=p.est||'Identificado';if(cb)cb();},calmo?0:220);},calmo?100:1150);
+  };
+  var focoInicio=new Foco($('[data-foco="inicio"]')),focoAn=new Foco($('[data-foco="analise"]'));
+  var pInicio=[{x:52,y:9,zona:'Couro cabeludo',res:'Raiz oleosa'},{x:86,y:46,zona:'Comprimento',res:'Sem brilho'},{x:80,y:80,zona:'Pontas',res:'Pontas secas'},{x:30,y:18,zona:'Cor',res:'Loiro nível 9',est:'Com coloração'}];
+  var iI=0,tI=null;
+  function cicloInicio(){if(!$('[data-ecra="inicio"]').classList.contains('on'))return;focoInicio.ir(pInicio[iI%pInicio.length]);iI++;}
+  cicloInicio();tI=setInterval(cicloInicio,calmo?3000:2600);
+  var pAn=[{x:86,y:60,zona:'Textura e espessura',res:'Ondulado, fio médio'},{x:55,y:8,zona:'Couro cabeludo',res:'Raiz oleosa',est:'A tratar'},{x:80,y:84,zona:'Comprimento e pontas',res:'Pontas secas',est:'A tratar'},{x:28,y:22,zona:'Cor e reflexo',res:'Loiro nível 9',est:'Com coloração'},{x:50,y:50,zona:'Rotina SALE.ON',res:'4 produtos para ti',est:'Pronto'}];
   var hist=['inicio'];
   function mostrar(id){
     $$('.ecra').forEach(function(e){e.classList.toggle('on',e.dataset.ecra===id)});
@@ -406,10 +443,11 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 
   function analisar(){
     var ps=$$('[data-passos] .passo');ps.forEach(function(p){p.classList.remove('on')});
-    var i=0,t=setInterval(function(){
-      if(i<ps.length){ps[i].classList.add('on');i++;}
-      else{clearInterval(t);setTimeout(function(){hist.pop();ir('perfil');},calmo?200:500);}
-    },calmo?150:650);
+    var i=0;
+    (function passo(){
+      if(i>=pAn.length){setTimeout(function(){if($('[data-ecra="analise"]').classList.contains('on')){hist.pop();ir('perfil');}},calmo?300:900);return;}
+      var k=i;focoAn.ir(pAn[k],function(){ps[k].classList.add('on');i++;setTimeout(passo,calmo?200:450);});
+    })();
   }
 
   // Rotina
