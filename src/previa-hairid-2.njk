@@ -194,6 +194,8 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 .cx .cc.foco-c{background:#FCE6EC;color:#1C1A1F}.cx .cc.foco-c svg{color:#E0688A}
 .palco.rotina .cx,.palco.rotina .alvo{opacity:0;transform:scale(.9)}
 .palco.rotina .fio{opacity:0}
+.destaques{margin:2px 0 0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;font-size:14px;font-weight:600;color:var(--cinza)}
+.destaques span+span:before{content:"·";margin:0 10px;color:var(--cobre);font-weight:800}
 /* Foco móvel com seta */
 .ponto{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:rgba(255,255,255,.75);box-shadow:0 0 0 3px rgba(255,255,255,.25)}
 .foco{position:absolute;left:50%;top:50%;width:0;height:0;z-index:3;transition:left 1s cubic-bezier(.6,.05,.25,1),top 1s cubic-bezier(.6,.05,.25,1)}
@@ -252,7 +254,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
       <div class="cx esq" style="top:56%" data-c="2" data-de="35,60"><b>Ondulado</b><span class="cc">Fio médio</span></div>
       <div class="cx dir" style="top:66%" data-c="3" data-de="74,75"><b>Secas</b><span class="cc foco-c"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Pontas · foco</span></div>
     </div>
-    <div class="chips"><span class="chip"><i></i>2 minutos</span><span class="chip"><i></i>Perfil HairID</span><span class="chip"><i></i>Rotina + salão</span></div>
+    <p class="destaques"><span>2 minutos</span><span>Perfil HairID</span><span>Rotina + salão</span></p>
     <button type="button" class="cta" data-ir="diagnostico">Fazer o diagnóstico</button>
     <p class="miudo">Diagnóstico cosmético. Não substitui uma avaliação médica: em caso de queda acentuada ou dor, fala com um dermatologista.</p>
   </section>
