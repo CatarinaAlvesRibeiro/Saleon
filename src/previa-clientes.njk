@@ -94,6 +94,8 @@ h2{margin:0;font-size:18px;font-weight:800}
 .assina canvas{display:block;width:100%;height:140px;touch-action:none}
 .assina span{position:absolute;left:14px;bottom:10px;font-size:11.5px;color:var(--cinza);pointer-events:none}
 .assina button{position:absolute;right:8px;top:8px;min-height:34px}
+.caixa{position:relative;display:block}
+.caixa select{appearance:none;-webkit-appearance:none;width:100%;min-height:50px;padding:0 44px 0 16px;border-radius:16px;border:1.5px solid #E6DCD5;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236B6470' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;font-size:16px;font-weight:600;color:var(--tinta)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--tinta);color:#fff;border-radius:999px;padding:12px 18px;font-size:13.5px;font-weight:700;transition:all .3s;z-index:20;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .qr{width:120px;height:120px;border-radius:14px;background:#fff;border:1px solid var(--linha);display:grid;grid-template-columns:repeat(9,1fr);padding:10px;gap:2px}
@@ -203,10 +205,10 @@ h2{margin:0;font-size:18px;font-weight:800}
         </div>
         <div class="cartao">
           <h2>Segurança do serviço</h2>
-          <div class="pergunta"><b>Já teve alergia ou reação a cosméticos, coloração ou outro produto?</b><div class="sn" data-sn="alergia"><button type="button">Sim</button><button type="button">Não</button></div><input type="text" class="campo-t" placeholder="Qual? (opcional)" data-se="alergia"></div>
-          <div class="pergunta"><b>Está grávida ou a amamentar?</b><div class="sn" data-sn="gravidez"><button type="button">Sim</button><button type="button">Não</button></div></div>
-          <div class="pergunta"><b>Toma alguma medicação que o salão deva conhecer antes de químicos?</b><div class="sn" data-sn="medicacao"><button type="button">Sim</button><button type="button">Não</button></div><input type="text" class="campo-t" placeholder="Qual? (opcional)" data-se="medicacao"></div>
-          <div class="pergunta"><b>Tem alguma condição do couro cabeludo acompanhada por um médico?</b><div class="sn" data-sn="medico"><button type="button">Sim</button><button type="button">Não</button></div></div>
+          <div class="pergunta"><b>Já teve alergia ou reação a cosméticos, coloração ou outro produto?</b><label class="caixa"><select data-sn="alergia" aria-label="Resposta"><option value="">Escolher…</option><option>Sim</option><option>Não</option></select></label><input type="text" class="campo-t" placeholder="Qual? (opcional)" data-se="alergia"></div>
+          <div class="pergunta"><b>Está grávida ou a amamentar?</b><label class="caixa"><select data-sn="gravidez" aria-label="Resposta"><option value="">Escolher…</option><option>Sim</option><option>Não</option></select></label></div>
+          <div class="pergunta"><b>Toma alguma medicação que o salão deva conhecer antes de químicos?</b><label class="caixa"><select data-sn="medicacao" aria-label="Resposta"><option value="">Escolher…</option><option>Sim</option><option>Não</option></select></label><input type="text" class="campo-t" placeholder="Qual? (opcional)" data-se="medicacao"></div>
+          <div class="pergunta"><b>Tem alguma condição do couro cabeludo acompanhada por um médico?</b><label class="caixa"><select data-sn="medico" aria-label="Resposta"><option value="">Escolher…</option><option>Sim</option><option>Não</option></select></label></div>
           <div class="aviso" data-aviso-seg hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8432C" stroke-width="2" style="flex:0 0 20px"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg><span>Faz teste de alergia 48 horas antes de qualquer coloração. Se houver acompanhamento médico, confirma com a cliente se pode fazer o serviço.</span></div>
         </div>
       </div>
@@ -381,11 +383,11 @@ h2{margin:0;font-size:18px;font-weight:800}
   $('[data-abre-anam]').onclick=abreAnam;
   $('[data-voltar-ficha]').onclick=function(){ver('ficha');};
   var resSeg={};
-  $$('[data-sn]').forEach(function(g){$$('button',g).forEach(function(b){b.onclick=function(){
-    resSeg[g.dataset.sn]=b.textContent;$$('button',g).forEach(function(x){x.classList.toggle('on',x===b)});
-    var e=$('[data-se="'+g.dataset.sn+'"]');if(e)e.hidden=b.textContent!=='Sim';
+  $$('[data-sn]').forEach(function(g){g.onchange=function(){
+    resSeg[g.dataset.sn]=g.value;
+    var e=$('[data-se="'+g.dataset.sn+'"]');if(e)e.hidden=g.value!=='Sim';
     $('[data-aviso-seg]').hidden=!(resSeg.alergia==='Sim'||resSeg.medico==='Sim'||resSeg.gravidez==='Sim'||resSeg.medicacao==='Sim');
-  }})});
+  }});
   $$('[data-se]').forEach(function(e){e.hidden=true});
   var cv=$('[data-assina]'),cx=null,desenha=false,pronto=false;
   function prepAssina(){

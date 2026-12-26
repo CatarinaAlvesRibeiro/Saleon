@@ -73,6 +73,17 @@ h2{margin:0;font-size:22px;line-height:1.15;font-weight:800;letter-spacing:-.01e
 .pil{min-height:44px;padding:0 15px;border-radius:999px;border:1.5px solid #E6DCD5;background:#fff;font-size:14px;font-weight:700;cursor:pointer}
 .pil.on{background:var(--rosa2);border-color:var(--cobre);color:var(--cobre)}
 .opc.compacto{min-height:92px}
+.caixa{position:relative;display:block}
+.caixa select{appearance:none;-webkit-appearance:none;width:100%;min-height:54px;padding:0 44px 0 18px;border-radius:18px;border:1.5px solid #E6DCD5;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236B6470' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;font-size:16px;font-weight:600;color:var(--tinta);box-shadow:0 2px 10px rgba(60,35,30,.04)}
+.caixa select:invalid,.caixa select option[value=""]{color:var(--cinza)}
+.caixa.multi summary{list-style:none;min-height:54px;padding:15px 44px 15px 18px;border-radius:18px;border:1.5px solid #E6DCD5;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236B6470' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;font-size:16px;font-weight:600;cursor:pointer;line-height:1.35}
+.caixa.multi summary::-webkit-details-marker{display:none}
+.caixa.multi summary.vazio{color:var(--cinza)}
+.caixa.multi[open] summary{border-color:var(--cobre);border-bottom-left-radius:0;border-bottom-right-radius:0}
+.dd-lista{border:1.5px solid var(--cobre);border-top:0;border-radius:0 0 18px 18px;background:#fff;padding:6px 8px 10px;display:flex;flex-direction:column}
+.dd-lista label{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 10px;font-size:15px;font-weight:600;border-radius:12px;cursor:pointer}
+.dd-lista label:hover{background:var(--rosa2)}
+.dd-lista input{width:20px;height:20px;accent-color:var(--cobre);margin:0}
 .aviso-med{display:flex;gap:10px;align-items:flex-start;background:#FBE9D6;border-radius:18px;padding:12px 14px;font-size:13.5px;line-height:1.45;color:#5A3209}
 .opc svg{color:var(--cobre)}
 .opc b{font-size:15.5px;display:block}
@@ -228,7 +239,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 </style>
 </head>
 <body>
-<span class="selo">PROTÓTIPO v2.9 · DADOS DE EXEMPLO</span>
+<span class="selo">PROTÓTIPO v3.0 · DADOS DE EXEMPLO</span>
 <div class="topo">
   <img src="/assets/img/logos/saleon.svg" alt="SALE.ON">
   <div class="modos"><button type="button" class="on" data-modo="app">App da cliente</button><button type="button" data-modo="pro">Salão (Pro)</button></div>
@@ -535,7 +546,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     {tema:'Fotografia',perg:'Agora, uma fotografia',ajuda:'Com boa luz e o cartão de cor SALE.ON ao lado, se o tiveres.',grupos:[
       {id:'foto',tipo:'tiles',op:[['Tirar fotografia','Recomendado','camara'],['Da galeria','Uma fotografia recente','galeria'],['Saltar','Só pelas respostas','saltar']]}]}
   ];
-  var q=0,resp={};
+  var q=0,resp={},aberto=null;
   function selQ(g){var v=resp[g.id];return g.multi?(v||[]):v;}
   function escolher(g,val){
     if(g.multi){var v=(resp[g.id]||[]).slice(),i=v.indexOf(val);
@@ -554,15 +565,30 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     p.grupos.forEach(function(g){
       var wrap=document.createElement('div');wrap.className='grupo';
       if(g.tit){var t=document.createElement('b');t.textContent=g.tit;if(g.multi){var sm=document.createElement('small');sm.textContent='(mais do que uma)';t.appendChild(sm);}wrap.appendChild(t);}
-      var cont=document.createElement('div');cont.className=g.tipo==='tiles'?'opcoes':'pilhas';
-      var s=selQ(g);
-      g.op.forEach(function(o){
-        var lab=typeof o==='string'?o:o[0],on=g.multi?s.indexOf(lab)>=0:s===lab;
-        var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',on);
-        if(g.tipo==='tiles'){b.className='opc'+(g.compacto?' compacto':'')+(on?' on':'');b.innerHTML=svg(o[2])+'<span><b></b><small></small></span>';b.querySelector('b').textContent=o[0];b.querySelector('small').textContent=o[1];}
-        else{b.className='pil'+(on?' on':'');b.textContent=lab;}
-        b.onclick=function(){escolher(g,lab)};cont.appendChild(b);
-      });
+      var cont,s=selQ(g);
+      if(g.tipo==='tiles'){
+        cont=document.createElement('div');cont.className='opcoes';
+        g.op.forEach(function(o){
+          var lab=o[0],on=g.multi?s.indexOf(lab)>=0:s===lab;
+          var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',on);
+          b.className='opc'+(g.compacto?' compacto':'')+(on?' on':'');b.innerHTML=svg(o[2])+'<span><b></b><small></small></span>';b.querySelector('b').textContent=o[0];b.querySelector('small').textContent=o[1];
+          b.onclick=function(){escolher(g,lab)};cont.appendChild(b);
+        });
+      } else if(!g.multi){
+        cont=document.createElement('label');cont.className='caixa';
+        var se=document.createElement('select');se.setAttribute('aria-label',g.tit||p.perg);
+        se.innerHTML='<option value="">Escolher…</option>'+g.op.map(function(o){return '<option'+(s===o?' selected':'')+'></option>'}).join('');
+        Array.prototype.forEach.call(se.options,function(op,i){if(i>0){op.textContent=g.op[i-1];op.value=g.op[i-1];}});
+        se.onchange=function(){resp[g.id]=se.value||undefined;aberto=null;desenharQ();};
+        cont.appendChild(se);
+      } else {
+        cont=document.createElement('details');cont.className='caixa multi';if(aberto===g.id)cont.open=true;
+        var sm=document.createElement('summary');sm.textContent=s.length?s.join(', '):'Escolher…';if(!s.length)sm.className='vazio';cont.appendChild(sm);
+        var lista=document.createElement('div');lista.className='dd-lista';
+        g.op.forEach(function(o){var l=document.createElement('label');var c=document.createElement('input');c.type='checkbox';c.checked=s.indexOf(o)>=0;c.onchange=function(){aberto=g.id;escolher(g,o)};l.appendChild(c);l.appendChild(document.createTextNode(' '+o));lista.appendChild(l);});
+        cont.appendChild(lista);
+        cont.addEventListener('toggle',function(){if(!cont.open&&aberto===g.id)aberto=null;});
+      }
       wrap.appendChild(cont);
       if(g.id==='medico'&&resp.medico==='Sim'){var av=document.createElement('div');av.className='aviso-med';av.innerHTML='<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A4B0F" stroke-width="2" style="flex:0 0 20px"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg><span>Obrigado. Não precisas de dizer qual. A tua rotina vai ser suave e o salão confirma contigo antes de qualquer serviço. Segue sempre as indicações do teu médico.</span>';wrap.appendChild(av);}
       if(g.id==='queixa'&&(resp.queixa||[]).some(function(x){return x==='Queda'||x==='Falhas ou entradas'})&&resp.inicio==='De repente'){var av2=document.createElement('div');av2.className='aviso-med';av2.innerHTML='<span>Queda que começou de repente ou falhas no cabelo devem ser vistas por um dermatologista. O HairID ajuda nos cuidados do dia a dia, mas não substitui essa avaliação.</span>';box.appendChild(wrap);wrap.appendChild(av2);return;}
@@ -570,7 +596,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
     });
     $('[data-q-seguinte]').textContent=q===n-1?'Analisar':'Continuar';
   }
-  $('[data-q-seguinte]').onclick=function(){if(q<perguntas.length-1){q++;desenharQ();window.scrollTo(0,0);}else ir('analise');};
+  $('[data-q-seguinte]').onclick=function(){aberto=null;if(q<perguntas.length-1){q++;desenharQ();window.scrollTo(0,0);}else ir('analise');};
   desenharQ();
 
   function analisar(){
