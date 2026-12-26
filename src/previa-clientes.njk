@@ -80,6 +80,20 @@ h2{margin:0;font-size:18px;font-weight:800}
 .qtd button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--linha);background:#fff;font-size:16px;font-weight:800;cursor:pointer}
 .qtd span{min-width:22px;text-align:center;font-weight:800}
 .aviso{display:flex;gap:10px;align-items:flex-start;background:var(--rosa);border-radius:18px;padding:12px 14px;font-size:13px;line-height:1.45}
+.pergunta{display:flex;flex-direction:column;gap:8px;padding:10px 0;border-top:1px solid var(--linha)}
+.pergunta:first-of-type{border-top:0}
+.pergunta b{font-size:14px;line-height:1.35}
+.sn{display:flex;gap:6px}
+.sn button{min-height:40px;min-width:64px;padding:0 14px;border-radius:999px;border:1.5px solid var(--linha);background:#fff;font-weight:700;font-size:13.5px;cursor:pointer}
+.sn button.on{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.campo-t{width:100%;min-height:44px;padding:10px 14px;border-radius:14px;border:1.5px solid #E6DCD5;background:#fff;font-size:16px;font-family:inherit;resize:vertical}
+.campo-l{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700}
+.ck{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.4;cursor:pointer}
+.ck input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--cobre);flex:0 0 20px}
+.assina{position:relative;border:1.5px dashed #D9CEC7;border-radius:16px;background:#fff}
+.assina canvas{display:block;width:100%;height:140px;touch-action:none}
+.assina span{position:absolute;left:14px;bottom:10px;font-size:11.5px;color:var(--cinza);pointer-events:none}
+.assina button{position:absolute;right:8px;top:8px;min-height:34px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--tinta);color:#fff;border-radius:999px;padding:12px 18px;font-size:13.5px;font-weight:700;transition:all .3s;z-index:20;max-width:90vw;text-align:center}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .qr{width:120px;height:120px;border-radius:14px;background:#fff;border:1px solid var(--linha);display:grid;grid-template-columns:repeat(9,1fr);padding:10px;gap:2px}
@@ -162,10 +176,57 @@ h2{margin:0;font-size:18px;font-weight:800}
         <div class="cartao">
           <h2>Próxima visita</h2>
           <p class="txt" data-f-prox></p>
+          <button type="button" class="bt grande" data-abre-anam>Anamnese e termo</button>
           <button type="button" class="bt cobre grande" data-lembrar>Enviar lembrete à cliente</button>
           <a class="bt claro grande" href="/previa/hairid-2/?modo=pro" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Nova visita no HairID Pro</a>
         </div>
         <div class="aviso"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8432C" stroke-width="2" style="flex:0 0 20px"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg><span>Ficha do salão. Consentimento da cliente para fotografias registado a <b data-f-cons></b>. A cliente pode pedir para apagar os dados a qualquer momento.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anamnese -->
+  <section class="vista" data-vista="anamnese">
+    <button type="button" class="voltar" data-voltar-ficha><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>Ficha da cliente</button>
+    <p class="olho">Anamnese · <span data-a-nome>Ana M.</span></p>
+    <h1>Antes do serviço, <span class="it">no salão.</span></h1>
+    <p class="txt">O resto do diagnóstico já veio da app. Aqui ficam só os pontos de segurança para o serviço, o teste de mecha e o termo assinado.</p>
+    <div class="grelha2">
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="cartao">
+          <h2>Da app HairID</h2>
+          <div class="linha"><span class="meio"><b>O que incomoda</b><small>Oleosidade, falta de brilho · há 3 a 12 meses, aos poucos</small></span></div>
+          <div class="linha"><span class="meio"><b>Cabelo</b><small>Ondulado, comprimento médio, fio médio</small></span></div>
+          <div class="linha"><span class="meio"><b>Couro cabeludo e fio</b><small>Raiz oleosa · comprimento seco</small></span></div>
+          <div class="linha"><span class="meio"><b>Química (6 meses)</b><small>Coloração, descoloração</small></span></div>
+          <div class="linha"><span class="meio"><b>Rotina</b><small>Lava dia sim, dia não · usa secador às vezes</small></span></div>
+        </div>
+        <div class="cartao">
+          <h2>Segurança do serviço</h2>
+          <div class="pergunta"><b>Já teve alergia ou reação a cosméticos, coloração ou outro produto?</b><div class="sn" data-sn="alergia"><button type="button">Sim</button><button type="button">Não</button></div><input type="text" class="campo-t" placeholder="Qual? (opcional)" data-se="alergia"></div>
+          <div class="pergunta"><b>Está grávida ou a amamentar?</b><div class="sn" data-sn="gravidez"><button type="button">Sim</button><button type="button">Não</button></div></div>
+          <div class="pergunta"><b>Toma alguma medicação que o salão deva conhecer antes de químicos?</b><div class="sn" data-sn="medicacao"><button type="button">Sim</button><button type="button">Não</button></div><input type="text" class="campo-t" placeholder="Qual? (opcional)" data-se="medicacao"></div>
+          <div class="pergunta"><b>Tem alguma condição do couro cabeludo acompanhada por um médico?</b><div class="sn" data-sn="medico"><button type="button">Sim</button><button type="button">Não</button></div></div>
+          <div class="aviso" data-aviso-seg hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A8432C" stroke-width="2" style="flex:0 0 20px"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18h.01"/></svg><span>Faz teste de alergia 48 horas antes de qualquer coloração. Se houver acompanhamento médico, confirma com a cliente se pode fazer o serviço.</span></div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div class="cartao">
+          <h2>Teste de mecha</h2>
+          <label class="campo-l">Data<input type="date" class="campo-t" value="2026-12-26"></label>
+          <label class="campo-l">Produto e procedimento<input type="text" class="campo-t" placeholder="Ex.: O&amp;M 9N + 9G, 20 vol"></label>
+          <label class="campo-l">Resultado<input type="text" class="campo-t" placeholder="Ex.: sem reação, cor uniforme"></label>
+          <label class="campo-l">Trabalho a executar<textarea class="campo-t" rows="2" placeholder="Ex.: tratamento de couro cabeludo GLYNT DERMA + retoque de raiz"></textarea></label>
+          <label class="campo-l">Manutenção aconselhada<input type="text" class="campo-t" placeholder="Ex.: DERMA Tonic 3 × por semana, voltar em 4 semanas"></label>
+        </div>
+        <div class="cartao">
+          <h2>Termo de responsabilidade</h2>
+          <p class="txt" style="font-size:13px">Declaro que as informações que prestei são verdadeiras e que fui informada das contraindicações dos serviços e produtos. Comprometo-me a seguir as indicações de manutenção e autorizo a realização do serviço descrito.</p>
+          <label class="ck"><input type="checkbox" checked> Autorizo o registo de fotografias de antes e depois na minha ficha, só para acompanhar a evolução.</label>
+          <label class="ck"><input type="checkbox"> Autorizo o salão a usar as minhas fotografias na sua comunicação (opcional).</label>
+          <div class="assina"><canvas data-assina aria-label="Assinatura da cliente"></canvas><span>Assinatura da cliente</span><button type="button" class="bt claro" data-limpa>Limpar</button></div>
+          <button type="button" class="bt cobre grande" data-guarda-anam>Guardar anamnese na ficha</button>
+        </div>
       </div>
     </div>
   </section>
@@ -314,6 +375,30 @@ h2{margin:0;font-size:18px;font-weight:800}
   for(var i=0;i<81;i++){var c=document.createElement('i');if(pad[i%pad.length]!=='1')c.className='v';q.appendChild(c);}
   $('[data-copiar]').onclick=function(){toast('Link copiado (exemplo)');};
 
+
+  // Anamnese
+  function abreAnam(){ $('[data-a-nome]').textContent=atual?atual.nome:'Ana M.'; ver('anamnese'); prepAssina(); }
+  $('[data-abre-anam]').onclick=abreAnam;
+  $('[data-voltar-ficha]').onclick=function(){ver('ficha');};
+  var resSeg={};
+  $$('[data-sn]').forEach(function(g){$$('button',g).forEach(function(b){b.onclick=function(){
+    resSeg[g.dataset.sn]=b.textContent;$$('button',g).forEach(function(x){x.classList.toggle('on',x===b)});
+    var e=$('[data-se="'+g.dataset.sn+'"]');if(e)e.hidden=b.textContent!=='Sim';
+    $('[data-aviso-seg]').hidden=!(resSeg.alergia==='Sim'||resSeg.medico==='Sim'||resSeg.gravidez==='Sim'||resSeg.medicacao==='Sim');
+  }})});
+  $$('[data-se]').forEach(function(e){e.hidden=true});
+  var cv=$('[data-assina]'),cx=null,desenha=false,pronto=false;
+  function prepAssina(){
+    if(pronto)return;pronto=true;var r=cv.getBoundingClientRect(),dpr=window.devicePixelRatio||1;
+    cv.width=r.width*dpr;cv.height=r.height*dpr;cx=cv.getContext('2d');cx.scale(dpr,dpr);cx.lineWidth=2.2;cx.lineCap='round';cx.strokeStyle='#1C1A1F';
+    function pt(e){var b=cv.getBoundingClientRect();return [e.clientX-b.left,e.clientY-b.top];}
+    cv.addEventListener('pointerdown',function(e){desenha=true;var p=pt(e);cx.beginPath();cx.moveTo(p[0],p[1]);cv.setPointerCapture(e.pointerId);});
+    cv.addEventListener('pointermove',function(e){if(!desenha)return;var p=pt(e);cx.lineTo(p[0],p[1]);cx.stroke();});
+    cv.addEventListener('pointerup',function(){desenha=false;});
+  }
+  $('[data-limpa]').onclick=function(){if(cx)cx.clearRect(0,0,cv.width,cv.height);};
+  $('[data-guarda-anam]').onclick=function(){toast('Anamnese e termo guardados na ficha (protótipo)');ver('ficha');};
+  if(/anamnese/.test(location.search)){atual=clientes[0];setTimeout(function(){var b=$('[data-ficha="1"]');if(b)b.click();abreAnam();},50);}
   desenharUltimas();desenharClientes();desenharPedidos();desenharLembretes();desenharPrecisar();
 })();
 </script>
