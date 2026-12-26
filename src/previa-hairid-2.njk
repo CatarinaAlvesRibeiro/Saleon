@@ -161,12 +161,12 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 .mov{position:absolute;inset:0;transform-origin:52% 30%;animation:vive 14s ease-in-out infinite alternate}
 @keyframes vive{0%{transform:scale(1) translate(0,0) rotate(0)}35%{transform:scale(1.035) translate(-1%,-.6%) rotate(-.6deg)}70%{transform:scale(1.05) translate(.8%,-1.2%) rotate(.5deg)}100%{transform:scale(1.025) translate(-.4%,.4%) rotate(-.2deg)}}
 .fora img,.dentro img{width:100%;height:100%;object-fit:cover;display:block}
-.fora{opacity:.5;filter:saturate(.7);-webkit-mask-image:radial-gradient(ellipse 58% 48% at 52% 42%,#000 50%,transparent 100%);mask-image:radial-gradient(ellipse 58% 48% at 52% 42%,#000 50%,transparent 100%)}
-.tel{position:absolute;left:19%;right:19%;top:3%;bottom:2%;border-radius:40px;overflow:hidden;outline:6px solid #fff;outline-offset:-6px;box-shadow:0 0 0 1px #E6DED8,0 24px 50px rgba(60,35,30,.18);background:#ddd}
+.fora{opacity:.92;filter:saturate(.92);-webkit-mask-image:radial-gradient(ellipse 72% 62% at 52% 42%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 62% at 52% 42%,#000 62%,transparent 100%)}
+.tel{position:absolute;left:19%;right:19%;top:3%;bottom:2%;border-radius:40px;overflow:hidden;outline:3px solid #fff;outline-offset:-3px;box-shadow:0 18px 40px rgba(60,35,30,.22);background:#ddd}
 .dentro{inset:auto;left:-30.645%;top:-3.158%;width:161.29%;height:105.263%}
 .pontos{z-index:3}
 .tel-topo{position:absolute;inset:0 0 auto 0;height:34%;background:linear-gradient(180deg,rgba(28,26,31,.55),rgba(28,26,31,0))}
-.tel-tit{position:absolute;left:0;right:0;top:6%;margin:0;text-align:center;color:#fff;font-size:20px;line-height:1.12;font-weight:500;letter-spacing:-.02em;text-shadow:0 2px 12px rgba(0,0,0,.25);transition:opacity .4s}
+.tel-tit{position:absolute;left:0;right:0;top:6%;margin:0;text-align:center;color:#fff;font-size:17px;line-height:1.12;font-weight:500;letter-spacing:-.02em;text-shadow:0 2px 12px rgba(0,0,0,.25);transition:opacity .4s}
 .tel-tit.troca{opacity:0}
 .tel-perg{position:absolute;left:12px;right:12px;bottom:14px;min-height:40px;font-size:12.5px!important;border-radius:999px;background:rgba(255,255,255,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;font-weight:500}
 .tel-prods{position:absolute;left:0;right:0;bottom:64px;display:flex;gap:10px;padding:0 12px;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1);pointer-events:none}
@@ -177,19 +177,19 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 .tel-prods b{font-size:11.5px;line-height:1.2;font-weight:600}
 @keyframes desliza{0%,15%{transform:translateX(0)}45%,60%{transform:translateX(-56%)}90%,100%{transform:translateX(-112%)}}
 .fios{position:absolute;inset:0;pointer-events:none}
-.fio{position:absolute;height:1.5px;background:#fff;border-radius:2px;transform-origin:0 50%;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .55s ease}
+.fio{position:absolute;height:1px;background:#fff;border-radius:2px;transform-origin:0 50%;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .55s ease}
 .fio.on{}
-.alvo{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.3);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.alvo{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.3);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
 .alvo.on{transform:scale(1);animation:alvo 1.8s ease-in-out .4s infinite}
 @keyframes alvo{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}50%{box-shadow:0 0 0 9px rgba(255,255,255,0)}}
-.cx{position:absolute;z-index:4;width:36%;background:#fff;border-radius:20px;padding:9px 11px;box-shadow:0 12px 28px rgba(60,35,30,.16);display:flex;flex-direction:column;align-items:flex-start;gap:5px;opacity:0;transform:translateY(10px) scale(.96);transition:opacity .45s,transform .5s cubic-bezier(.2,.9,.3,1.2)}
-.cx.esq{left:4%}.cx.dir{right:4%}
+.cx{position:absolute;z-index:4;width:30%;background:#fff;border-radius:16px;padding:7px 9px;box-shadow:0 10px 24px rgba(60,35,30,.18);display:flex;flex-direction:column;align-items:flex-start;gap:4px;opacity:0;transform:translateY(10px) scale(.96);transition:opacity .45s,transform .5s cubic-bezier(.2,.9,.3,1.2)}
+.cx.esq{left:5%}.cx.dir{right:5%}
 .cx.on{animation:flutua 4.5s ease-in-out .6s infinite}
 .cx[data-c="1"].on{animation-duration:5.2s}.cx[data-c="2"].on{animation-duration:4.8s;animation-delay:1s}.cx[data-c="3"].on{animation-duration:5.6s}
 @keyframes flutua{0%,100%{translate:0 0}50%{translate:0 -5px}}
 .cx.on{opacity:1;transform:none}
-.cx b{font-size:17px;line-height:1;font-weight:500;letter-spacing:-.02em}
-.cx .cc{display:inline-flex;align-items:center;gap:4px;background:#F1EEEC;border-radius:999px;padding:4px 8px;font-size:10.5px;font-weight:600;color:#1C1A1F}
+.cx b{font-size:14px;line-height:1;font-weight:500;letter-spacing:-.02em}
+.cx .cc{display:inline-flex;align-items:center;gap:3px;background:#F1EEEC;border-radius:999px;padding:3px 7px;font-size:9.5px;font-weight:600;color:#1C1A1F}
 .cx .cc.foco-c{background:#FCE6EC;color:#1C1A1F}.cx .cc.foco-c svg{color:#E0688A}
 .palco.rotina .cx,.palco.rotina .alvo{opacity:0;transform:scale(.9)}
 .palco.rotina .fio{opacity:0}
@@ -217,7 +217,7 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
 </style>
 </head>
 <body>
-<span class="selo">PROTÓTIPO v2.5 · DADOS DE EXEMPLO</span>
+<span class="selo">PROTÓTIPO v2.6 · DADOS DE EXEMPLO</span>
 <div class="topo">
   <img src="/assets/img/logos/saleon.svg" alt="SALE.ON">
   <div class="modos"><button type="button" class="on" data-modo="app">App da cliente</button><button type="button" data-modo="pro">Salão (Pro)</button></div>
@@ -251,10 +251,10 @@ label.campo input{min-height:52px;padding:0 16px;border-radius:18px;border:1.5px
         <span class="alvo" style="left:76%;top:52%" data-a="2"></span>
         <span class="alvo" style="left:63%;top:84%" data-a="3"></span>
       </div>
-      <div class="cx dir" style="top:26%" data-c="0" data-de="64,26"><b>Oleosa</b><span class="cc foco-c"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Raiz · foco</span></div>
-      <div class="cx dir" style="top:45%" data-c="1" data-de="72,45"><b>Loiro 9</b><span class="cc">A tua cor</span></div>
-      <div class="cx esq" style="top:56%" data-c="2" data-de="36,61"><b>Ondulado</b><span class="cc">Fio médio</span></div>
-      <div class="cx dir" style="top:66%" data-c="3" data-de="70,77"><b>Secas</b><span class="cc foco-c"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Pontas · foco</span></div>
+      <div class="cx dir" style="top:26%" data-c="0" data-de="67,26"><b>Oleosa</b><span class="cc foco-c"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Raiz · foco</span></div>
+      <div class="cx dir" style="top:45%" data-c="1" data-de="74,45"><b>Loiro 9</b><span class="cc">A tua cor</span></div>
+      <div class="cx esq" style="top:56%" data-c="2" data-de="35,60"><b>Ondulado</b><span class="cc">Fio médio</span></div>
+      <div class="cx dir" style="top:66%" data-c="3" data-de="74,75"><b>Secas</b><span class="cc foco-c"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>Pontas · foco</span></div>
     </div>
     <div class="chips"><span class="chip"><i></i>Textura</span><span class="chip"><i></i>Couro cabeludo</span><span class="chip"><i></i>Pontas</span><span class="chip"><i></i>Cor</span><span class="chip"><i></i>Rotina</span></div>
     <button type="button" class="cta" data-ir="diagnostico">Começar o diagnóstico</button>
