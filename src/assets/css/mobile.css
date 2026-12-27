@@ -73,4 +73,5 @@ body.pg-capa { padding-bottom: 0; }
 .grelha--linhas { align-items: start; }
 
 /* Welcome Boxes: texto legível sobre a imagem */
-.kit::before { background: linear-gradient(180deg, rgba(0,0,0,0) 20%, color-mix(in srgb, var(--c) 70%, #000) 62%, color-mix(in srgb, var(--c) 55%, #000) 100%) !important; }
+.kit::before { background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 44%, color-mix(in srgb, var(--c) 72%, #000) 58%, color-mix(in srgb, var(--c) 55%, #000) 100%) !important; }
+.kit__foto { height: 58%; }
