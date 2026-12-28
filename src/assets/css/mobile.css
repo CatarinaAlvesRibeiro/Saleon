@@ -3,9 +3,9 @@
 /* 1. Barra de navegação em baixo */
 .tabs-mobile { display: grid !important; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; grid-template-columns: repeat(5, 1fr); padding: 8px 6px calc(8px + env(safe-area-inset-bottom)); background: rgba(28,26,31,.95); border-top: 1px solid rgba(250,248,245,.12); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .tabs-mobile a { display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 48px; justify-content: center; font: 600 11px/1.1 "Arimo", Arial, sans-serif; color: #FAF8F5; opacity: .72; text-decoration: none; }
-.tabs-mobile a.ativo { opacity: 1; color: #E8A48F; }
+.tabs-mobile a.ativo { opacity: 1; color: #D4A491; }
 .tabs-mobile svg { width: 23px; height: 23px; }
-.tabs-mobile__cliente span { width: 44px; height: 30px; border-radius: 999px; display: grid; place-items: center; background: #A8432C; color: #fff; }
+.tabs-mobile__cliente span { width: 44px; height: 30px; border-radius: 999px; display: grid; place-items: center; background: #A0604B; color: #fff; }
 .tabs-mobile__cliente span svg { width: 19px; height: 19px; }
 .tabs-mobile a.tabs-mobile__cliente { opacity: 1; }
 body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
@@ -45,7 +45,7 @@ body.pg-capa { padding-bottom: 0; }
 .lista-calendario__item { display: grid !important; grid-template-columns: 58px 1fr; gap: 6px 14px !important; padding: 16px !important; margin-bottom: 12px; border-radius: 18px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); list-style: none; }
 .lista-calendario__item::before { display: none !important; }
 .lista-calendario__texto { display: contents; }
-.lista-calendario__data { grid-row: 1 / span 3; align-self: start; text-align: center; padding: 8px 4px; border-radius: 12px; background: rgba(232,164,143,.16); color: #F6B39F; font-size: 14px; line-height: 1.15; text-transform: uppercase; }
+.lista-calendario__data { grid-row: 1 / span 3; align-self: start; text-align: center; padding: 8px 4px; border-radius: 12px; background: rgba(212,164,145,.16); color: #DDB3A2; font-size: 14px; line-height: 1.15; text-transform: uppercase; }
 .lista-calendario__data::after { content: none !important; }
 .lista-calendario__titulo { font-weight: 700; font-size: 16px; line-height: 1.25; }
 .lista-calendario__gancho { font-size: 14px; }

@@ -1,7 +1,7 @@
 /* Estilo "app" partilhado: página de links e área de cliente (telemóvel primeiro). */
 @font-face { font-family: "Arimo"; src: url(/assets/fonts/arimo-latin-wght-normal.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: "Cormorant"; src: url(/assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2"); font-weight: 500; font-style: italic; font-display: swap; }
-:root { --tinta: #1C1A1F; --papel: #FAF8F5; --areia: #F1ECE5; --cobre: #A8432C; --cobre-claro: #E8A48F; --raio: 22px; }
+:root { --tinta: #1C1A1F; --papel: #FAF8F5; --areia: #F1ECE5; --cobre: #A0604B; --cobre-claro: #D4A491; --raio: 22px; }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { font-family: "Arimo", Arial, sans-serif; color: var(--papel); background: var(--tinta); -webkit-font-smoothing: antialiased; min-height: 100vh; }
@@ -64,7 +64,7 @@ a { color: inherit; text-decoration: none; }
 .botao-cheio:hover { background: #95391f; }
 .botao-cheio:disabled { opacity: .7; }
 .nota { font-size: 12.5px; line-height: 1.5; opacity: .72; margin: 12px 0 0; }
-.aviso { margin: 12px 0 0; padding: 11px 14px; border-radius: 12px; background: rgba(232,164,143,.18); color: var(--papel); font-size: 14px; }
+.aviso { margin: 12px 0 0; padding: 11px 14px; border-radius: 12px; background: rgba(212,164,145,.18); color: var(--papel); font-size: 14px; }
 .aviso--ok { background: rgba(120,190,140,.22); }
 .aviso[hidden] { display: none; }
 .barra { display: flex; align-items: center; justify-content: space-between; margin-bottom: 26px; }
@@ -74,7 +74,7 @@ a { color: inherit; text-decoration: none; }
 .ola__sobre { margin: 0 0 6px; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; color: var(--cobre-claro); }
 .ola h1 { margin: 0; font-size: 30px; line-height: 1.1; font-weight: 700; }
 .ola__sub { margin: 4px 0 0; font-family: "Cormorant", Georgia, serif; font-style: italic; font-size: 24px; color: var(--cobre-claro); }
-.alerta { margin: 0 0 16px; padding: 14px 16px; border-radius: 16px; background: rgba(232,164,143,.16); border: 1px solid rgba(232,164,143,.35); font-size: 14px; line-height: 1.45; }
+.alerta { margin: 0 0 16px; padding: 14px 16px; border-radius: 16px; background: rgba(212,164,145,.16); border: 1px solid rgba(212,164,145,.35); font-size: 14px; line-height: 1.45; }
 .alerta ul { margin: 0; padding: 0; list-style: none; }
 .atalhos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 22px; }
 .atalhos a { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 6px 14px; border-radius: 18px; background: rgba(250,248,245,.1); border: 1px solid rgba(250,248,245,.18); font-size: 13px; font-weight: 600; text-align: center; }

@@ -5,7 +5,7 @@
   body.pg-capa { background: #1C1A1F; color: #FAF8F5; }
   body.pg-capa > header.topo, body.pg-capa > footer.rodape, body.pg-capa .ajuda, body.pg-capa > .whatsapp { display: none !important; }
   body.pg-capa #conteudo > *:not(.hm):not(.popup-campanha):not(link):not(script) { display: none !important; }
-  .hm { display: block; --tinta: #1C1A1F; --papel: #FAF8F5; --areia: #F1ECE5; --cobre: #A8432C; --cobre-claro: #E8A48F; --raio: 22px; color: var(--papel); font-family: "Arimo", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  .hm { display: block; --tinta: #1C1A1F; --papel: #FAF8F5; --areia: #F1ECE5; --cobre: #A0604B; --cobre-claro: #D4A491; --raio: 22px; color: var(--papel); font-family: "Arimo", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
   .hm-botao__icone { flex: 0 0 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(250,248,245,.14); }
   .hm-botao__icone svg { width: 20px; height: 20px; }
   .hm-botao__texto { flex: 1; }
